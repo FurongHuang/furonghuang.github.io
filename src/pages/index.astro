@@ -13,7 +13,6 @@ import {
   profile,
   selectedRecognition
 } from "../data/site";
-import { alumni, currentPhdStudents } from "../data/people";
 
 const works = publicationData.works as any[];
 const worksFor = (titles: readonly string[]) => titles
@@ -48,7 +47,6 @@ const selectedWorkSignificance: Record<string, string> = {
   "WAVES: Benchmarking the Robustness of Image Watermarks": "Created a standardized stress-testing benchmark for comparing image-watermark robustness under diverse attacks.",
   "PropensityBench: Evaluating Latent Safety Risks in Large Language Models via an Agentic Approach": "Reveals latent safety risks through agentic evaluations that go beyond single-turn model testing."
 };
-const alumniDestinationCount = new Set(alumni.map((person) => person.destination?.split(" · ")[0]).filter(Boolean)).size;
 ---
 
 <BaseLayout>
@@ -58,9 +56,9 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
         {profile.researchFocus}<span class="topic-divider"> · </span>
         <span class="hero-organizations"><span>{profile.institution}</span> · <span>{profile.company.name}</span></span>
       </p>
-      <h1>People and AI agents <em>working together.</em></h1>
+      <h1>What if the best AI system <em>is a team?</em></h1>
       <p class="hero-intro">
-        Furong Huang studies collective intelligence. Her research asks how people and AI agents can combine what they know, challenge each other’s reasoning, and learn from the decisions they make together.
+        I’m Furong Huang. I study how people and specialized AI agents can design experiments together and catch mistakes each would miss alone. A breakthrough in one lab should give scientists everywhere a new way to pursue their questions.
       </p>
       <ul class="hero-identity" aria-label="Furong Huang’s current roles">
         <li>
@@ -87,27 +85,20 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
         <img src="/assets/bodyshot.webp" alt="Furong Huang" width="1200" height="1600" fetchpriority="high" />
       </div>
       <div class="portrait-caption">
-        <span>Research question</span>
-        <strong>When can a team outperform its strongest member?</strong>
+        <span>{profile.name}</span>
+        <strong><q cite={profile.company.launchPosts.linkedin}>I want my students, and the next generation of scientists, to choose their research out of wonder, not fear.</q></strong>
       </div>
     </div>
-  </section>
-
-  <section class="shell metrics-strip homepage-metrics" aria-label="Furong Lab at a glance">
-    <div class="metric"><strong>{distinctWorkCount}</strong><span>Distinct scholarly works</span></div>
-    <div class="metric"><strong>{currentPhdStudents.length}</strong><span>Current Ph.D. students</span></div>
-    <div class="metric"><strong>{alumni.length}</strong><span>Lab alumni</span></div>
-    <div class="metric"><strong>{alumniDestinationCount}</strong><span>Alumni destinations</span></div>
   </section>
 
   <section class="shell section">
     <div class="section-heading">
       <div>
         <p class="eyebrow">Research at UMD</p>
-        <h2>What makes collective intelligence possible?</h2>
+        <h2>When does a team see what one model misses?</h2>
       </div>
       <p>
-        Furong Lab studies how agents predict the consequences of an action, decide when to ask for help, and catch errors before they spread through a team.
+        Imagine one agent proposes an experiment and a second spots a missing control. When can we count on that second opinion? My lab studies how agents gather evidence, divide the work, and correct each other’s mistakes.
       </p>
     </div>
     <ResearchMap />
@@ -120,13 +111,13 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
         <h2>From learning theory to collective intelligence.</h2>
       </div>
       <p>
-        These projects range from the mathematics of learning to robots that learn from human demonstrations and AI agents that check one another’s work.
+        I started in learning theory, trying to understand what we can infer from limited observations. Today my students and I ask what a robot can learn from one demonstration and what happens when AI reviewers learn from one another.
       </p>
     </div>
     <div class="featured-work-group">
       <div class="featured-work-heading">
-        <div><p class="eyebrow">Current research</p><h3>How agents learn from feedback.</h3></div>
-        <p>Feedback can come from a person demonstrating a task, a robot testing its plan, or an AI reviewer questioning a scientific claim.</p>
+        <div><p class="eyebrow">Current research</p><h3>How do we know when an agent has learned?</h3></div>
+        <p>We change the wording of a theorem, move a robot into a new scene, or ask a model to judge an unfamiliar idea. Each test reveals something different about what transfers.</p>
       </div>
       <div class="paper-grid featured-paper-grid">
         {frontierWorks.map((paper) => <PaperCard paper={paper} significance={selectedWorkSignificance[paper.title]} />)}
@@ -134,8 +125,8 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
     </div>
     <div class="featured-work-group">
       <div class="featured-work-heading">
-        <div><p class="eyebrow">Signature contributions</p><h3>Ideas and systems with lasting reach.</h3></div>
-        <p>Foundational results, widely used benchmarks, and representative systems across optimization, multimodal intelligence, AI safety, robotics, and content provenance.</p>
+        <div><p class="eyebrow">Selected contributions</p><h3>Where do learning systems fail?</h3></div>
+        <p>These papers examine why optimization can stall, why a model can misread an image, and how to test whether a safeguard holds up under pressure.</p>
       </div>
       <div class="paper-grid featured-paper-grid">
         {impactWorks.map((paper) => <PaperCard paper={paper} significance={selectedWorkSignificance[paper.title]} />)}
@@ -150,12 +141,11 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
     <div class="shell section">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Selected recognition</p>
-          <h2>Recognition for research that connects rigor with impact.</h2>
+        <p class="eyebrow">Recognition</p>
+        <h2>Selected awards and grants.</h2>
         </div>
         <p>
-          Selected awards and grants from the{" "}
-          <a class="inline-link" href="/Furong_Huang_CV.pdf">complete CV</a>.
+          See the full list in my <a class="inline-link" href="/Furong_Huang_CV.pdf">CV</a>.
         </p>
       </div>
       <div class="content-grid recognition-grid">
@@ -173,19 +163,20 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
   <section class="shell section homepage-about">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">About Furong</p>
-        <h2>Furong Huang at UMD and All Purpose.</h2>
+        <p class="eyebrow">About Furong Huang</p>
+        <h2>Why I work in academia and at All Purpose.</h2>
       </div>
       <p>
-        Furong Huang is a tenured associate professor of computer science at the University of Maryland, where her lab studies machine learning, robotics, and AI safety.
-        She co-founded <a class="inline-link" href={profile.company.url}>{profile.company.name}</a>,
-        where she serves as chief scientific officer (CSO) and works on infrastructure for people and AI agents to collaborate at scale.
+        At the University of Maryland, I’m a tenured associate professor of computer science. My students and I pursue questions that will still matter after the next model release.
+        I co-founded <a class="inline-link" href={profile.company.url}>{profile.company.name}</a> to build infrastructure that lets people choose a team of AI agents for a task, guide their work, and change the team as better models emerge. As chief scientific officer, I want academic researchers to help set the agenda.
+        My hope is that AI takes on more of the repetitive work of daily life so people have more time to create, explore, and care for one another.
+        <span class="founding-story">Read why I co-founded All Purpose on <a class="inline-link" href={profile.company.launchPosts.linkedin}>LinkedIn</a> or <a class="inline-link" href={profile.company.launchPosts.x}>X</a>.</span>
       </p>
     </div>
     <div class="content-grid">
       <article class="content-card">
         <p class="eyebrow">UMD affiliations</p>
-        <h3>An interdisciplinary academic home.</h3>
+        <h3>My academic home.</h3>
         <div class="profile-link-list">
           {affiliations.map((affiliation) => <a href={affiliation.href}>{affiliation.label} <span>↗</span></a>)}
         </div>
@@ -194,13 +185,13 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
         <p class="eyebrow">Academic path</p>
         <h3>Before joining UMD in 2017.</h3>
         <p>
-          Furong was a postdoctoral researcher at{" "}
+          I was a postdoctoral researcher at{" "}
           <a class="inline-link" href="https://www.microsoft.com/en-us/research/lab/microsoft-research-new-york/labs/">Microsoft Research New York City</a>,
           mentored by <a class="inline-link" href="https://www.microsoft.com/en-us/research/people/jcl/">John Langford</a> and{" "}
           <a class="inline-link" href="https://www.microsoft.com/en-us/research/people/schapire/">Robert Schapire</a>.
         </p>
         <p>
-          She earned her Ph.D. at UC Irvine with{" "}
+          I earned my Ph.D. at UC Irvine with{" "}
           <a class="inline-link" href="https://www.cms.caltech.edu/people/anima">Anima Anandkumar</a>, working on high-dimensional learning and tensor methods.
         </p>
       </article>
@@ -216,7 +207,7 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
   <section class="shell section">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Latest signals</p>
+        <p class="eyebrow">Furong Lab at UMD</p>
         <h2>News from the lab.</h2>
       </div>
       <p>Recent talks, publications, student milestones, and recognition from across Furong Lab.</p>
@@ -238,8 +229,8 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
   <section class="shell section">
     <div class="cta">
       <p class="eyebrow" style="color: white">Research at the University of Maryland</p>
-      <h2>Study collective intelligence with Furong Lab.</h2>
-      <p>Prospective students can find open opportunities and submit a research inquiry on the Join page. Please use the form for inquiries instead of emailing Furong directly.</p>
+      <h2>What question keeps you thinking?</h2>
+      <p>Interested in joining my lab? Use the research inquiry form on the Join page to tell us what you want to find out and how you would test your idea.</p>
       <div class="button-row">
         <a class="button" href="/join/">Read how to join <span>→</span></a>
         <a class="button" href="/people/">Meet the group</a>

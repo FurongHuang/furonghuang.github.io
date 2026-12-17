@@ -55,12 +55,12 @@ const researchEvolution = [
 ];
 ---
 
-<BaseLayout title={`${profile.researchFocus} — Furong Lab`} description="Furong Lab at the University of Maryland studies collective intelligence through world models, reasoning control, and trustworthy self-improvement.">
+<BaseLayout title={`${profile.researchFocus} — Furong Lab`} description="Furong Lab at the University of Maryland studies when teams of AI agents can solve problems more reliably, safely, and efficiently than a single model.">
   <section class="shell page-hero research-hero">
     <p class="eyebrow">Research at the University of Maryland</p>
     <h1>{profile.researchFocus}</h1>
     <p>
-      A second agent can catch a mistake or repeat it. Furong Lab studies what makes the difference. We ask how people and AI agents can reason from different evidence, coordinate their actions, and learn from the outcome.
+      A new model can change the best way to solve a problem overnight. How should we choose a team of agents, divide the work, and decide when a person needs to step in? At Furong Lab, we study when collaboration improves the result, what it costs, and which risks it introduces.
     </p>
   </section>
 
@@ -75,7 +75,7 @@ const researchEvolution = [
         <h2 id="research-evolution-title">From individual decisions to collective intelligence.</h2>
       </div>
       <p>
-        Our early work asked how a model can recover structure from noisy data. Today we also ask how a group can make reliable decisions when each member sees only part of the picture.
+        We began by asking how to recover hidden structure from noisy observations. Today we study how people and agents can reach a better decision when each sees only part of the evidence.
       </p>
     </div>
     <ol class="research-evolution" aria-label="Evolution of Furong Huang's research program">
@@ -137,8 +137,8 @@ const researchEvolution = [
 
   <section class="shell section">
     <div class="section-heading">
-      <div><p class="eyebrow">Research in the world</p><h2>Methods become meaningful through where they are used.</h2></div>
-      <p>The lab’s theoretical and systems work has reached problems in science, infrastructure, finance, content integrity, and embodied intelligence.</p>
+      <div><p class="eyebrow">Applications</p><h2>What changes outside the lab?</h2></div>
+      <p>A scientist evaluating a hypothesis and a robot acting in a crowded room need different kinds of evidence. The setting determines what an agent should check before it acts.</p>
     </div>
     <div class="content-grid application-grid">
       {applicationAreas.map((application) => (
@@ -152,8 +152,8 @@ const researchEvolution = [
 
   <section class="shell section">
     <div class="section-heading">
-      <div><p class="eyebrow">Representative projects</p><h2>Systems, evidence, and open research artifacts.</h2></div>
-      <p>Project pages bring together papers, code, demonstrations, and the visual evidence behind the research.</p>
+      <div><p class="eyebrow">Representative projects</p><h2>How we test our ideas.</h2></div>
+      <p>Explore the experiments behind each project through papers, code, and demonstrations.</p>
     </div>
     <div class="project-grid featured-project-grid">
       {representativeProjects.map((project) => <ProjectCard project={project} />)}
@@ -170,7 +170,7 @@ const researchEvolution = [
         {legacyProjects.map((project) => <ProjectCard project={project} />)}
       </div>
       <div class="section-heading foundation-paper-heading" style="margin-top: 5rem">
-        <div><p class="eyebrow">Foundational papers</p><h2>Methods beneath the modern systems.</h2></div>
+        <div><p class="eyebrow">Foundational papers</p><h2>What can we prove about learning?</h2></div>
         <p>Selected contributions trace a path from nonconvex optimization and latent-structure recovery to adversarial training, robust sequential decisions, and provable defenses.</p>
       </div>
       <div class="paper-grid foundational-paper-grid">

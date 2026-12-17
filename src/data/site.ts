@@ -8,7 +8,11 @@ export const profile = {
   company: {
     name: "All Purpose",
     title: "Co-Founder & Chief Scientific Officer",
-    url: "https://allpurpose.com/"
+    url: "https://allpurpose.com/",
+    launchPosts: {
+      linkedin: "https://www.linkedin.com/posts/furong-huang_allpurpose-share-7538600239482732545-sfIA/",
+      x: "https://x.com/furongh/status/2132839156015358052"
+    }
   },
   location: "Brendan Iribe Center",
   scholar: "https://scholar.google.com/citations?hl=en&user=13yyuCcAAAAJ",

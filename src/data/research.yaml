@@ -22,8 +22,8 @@ pillars:
     number: "01"
     title: World models
     shortTitle: World models
-    subtitle: Learn what can happen
-    description: How can a robot predict what will happen next from watching a person perform a task? We study how agents model physical and digital environments and transfer what they learn to new situations.
+    subtitle: Predict what an action will change
+    description: A person can show a robot how to open a drawer, but the robot has a different body. We study which parts of the demonstration help it predict how the drawer will move when it acts.
     href: /research/#world-models
     topics:
       - label: Embodied AI
@@ -34,7 +34,7 @@ pillars:
         href: /research/sequential-decision-making/
     featuredArea:
       title: Embodied AI
-      description: World models become tangible when agents must understand space, bodies, state, and consequences. Explore representative systems, videos, code, and papers.
+      description: We use videos of people and robots to study which patterns of motion transfer across bodies, viewpoints, and environments.
       href: /research/embodied-ai/
       image: /assets/projects/mu0-teaser-still.webp
       imageAlt: Human and robot interaction traces modeled by μ0
@@ -43,8 +43,8 @@ pillars:
     number: "02"
     title: Reasoning control
     shortTitle: Reasoning control
-    subtitle: Decide how to think
-    description: We study when an agent should spend more time reasoning, gather new evidence, or ask another agent to check its work.
+    subtitle: Decide when to bring in another agent
+    description: Given the same time and computing budget, should one model keep searching or should a specialist check its reasoning? We study how the answer depends on the task and the evidence available.
     href: /research/#reasoning-control
     topics:
       - label: AI Agents
@@ -64,8 +64,8 @@ pillars:
     number: "03"
     title: Trustworthy self-improvement
     shortTitle: Trustworthy AI
-    subtitle: Learn from failure
-    description: When one agent makes a mistake, others may repeat it. We study how to detect failures early, intervene, and use feedback to make future decisions safer.
+    subtitle: Catch mistakes before they spread
+    description: Several agents can agree because they share the same blind spot. We study how to detect the first error, give people a chance to intervene, and help the team learn from the correction.
     href: /research/#self-improvement
     topics:
       - label: AI Safety
@@ -520,8 +520,8 @@ areas:
     pillar: reasoning-control
     title: Agentic workflows
     kicker: Divide work among agents
-    question: Which agent should handle each part of a task, and what information should pass between them?
-    intro: We study how agents divide a task, route questions to specialized models, and reuse earlier reasoning as the task changes.
+    question: When a better specialist becomes available, which parts of a team’s workflow should change?
+    intro: We study how to match models to different parts of a problem, decide what information they need from one another, and reuse useful work across tasks.
     methods:
       - Workflow optimization
       - Precompute and reuse

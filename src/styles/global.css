@@ -328,11 +328,32 @@ button.button { cursor: pointer; }
 }
 
 .hero-identity {
-  margin-bottom: 1.6rem;
-  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 3.5rem;
+  margin: 1.65rem 0 1rem;
+  padding: 0;
+  list-style: none;
+  color: var(--teal-dark);
   font-size: 0.86rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.hero-identity a {
+  display: grid;
+  grid-template-rows: 2rem auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero-identity img {
+  height: auto;
+}
+
+.hero-identity a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .hero-copy > .social-links {

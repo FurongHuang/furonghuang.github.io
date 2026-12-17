@@ -3,6 +3,12 @@ export const profile = {
   labName: "Furong Lab",
   title: "Associate Professor of Computer Science",
   institution: "University of Maryland",
+  facultyUrl: "https://www.cs.umd.edu/people/furongh",
+  company: {
+    name: "All Purpose",
+    title: "Co-Founder & Chief Scientific Officer",
+    url: "https://allpurpose.com/"
+  },
   location: "Brendan Iribe Center",
   scholar: "https://scholar.google.com/citations?hl=en&user=13yyuCcAAAAJ",
   x: "https://twitter.com/furongh",

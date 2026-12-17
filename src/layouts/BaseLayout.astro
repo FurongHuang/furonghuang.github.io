@@ -44,12 +44,11 @@ const structuredData = {
   name: profile.name,
   url: new URL("/", siteUrl).href,
   image: new URL("/assets/bodyshot.webp", siteUrl).href,
-  jobTitle: profile.title,
-  affiliation: {
-    "@type": "CollegeOrUniversity",
-    name: profile.institution,
-    url: "https://www.umd.edu/"
-  },
+  jobTitle: [profile.title, profile.company.title],
+  affiliation: [
+    { "@type": "CollegeOrUniversity", name: profile.institution, url: "https://www.umd.edu/" },
+    { "@type": "Organization", name: profile.company.name, url: profile.company.url }
+  ],
   sameAs: [profile.scholar, profile.x, profile.linkedin, profile.youtube, profile.github, profile.huggingface]
 };
 const desktopLinks = [

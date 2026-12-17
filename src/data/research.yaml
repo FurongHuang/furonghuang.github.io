@@ -23,7 +23,7 @@ pillars:
     title: World models
     shortTitle: World models
     subtitle: Learn what can happen
-    description: Represent physical and digital environments so agents can predict consequences, transfer across embodiments, and plan beyond direct experience.
+    description: How can a robot predict what will happen next from watching a person perform a task? We study how agents model physical and digital environments and transfer what they learn to new situations.
     href: /research/#world-models
     topics:
       - label: Embodied AI
@@ -44,7 +44,7 @@ pillars:
     title: Reasoning control
     shortTitle: Reasoning control
     subtitle: Decide how to think
-    description: "Treat inference as a control problem: allocate computation, collaboration, evidence, and verification where they improve decisions most."
+    description: We study when an agent should spend more time reasoning, gather new evidence, or ask another agent to check its work.
     href: /research/#reasoning-control
     topics:
       - label: AI Agents
@@ -55,7 +55,7 @@ pillars:
         href: /research/agentic-workflows/
     featuredArea:
       title: AI Agents
-      description: Agents turn reasoning into purposeful behavior by planning, using tools, verifying progress, and recovering when an initial strategy fails.
+      description: One agent proposes a plan, another checks it, and the first revises its approach. When does that exchange improve the result?
       href: /research/ai-agents/
       image: /assets/projects/agentic-critical-training.png
       imageAlt: Agentic Critical Training system overview
@@ -65,7 +65,7 @@ pillars:
     title: Trustworthy self-improvement
     shortTitle: Trustworthy AI
     subtitle: Learn from failure
-    description: Build closed-loop systems that discover failures, intervene before they unfold, and convert uncertainty and hard examples into safer behavior.
+    description: When one agent makes a mistake, others may repeat it. We study how to detect failures early, intervene, and use feedback to make future decisions safer.
     href: /research/#self-improvement
     topics:
       - label: AI Safety
@@ -376,9 +376,9 @@ areas:
   - slug: ai-agents
     pillar: reasoning-control
     title: AI Agents
-    kicker: Turn models into purposeful systems
-    question: How can an agent decide what to do, verify its progress, and recover when the first plan fails?
-    intro: We develop agents that couple reasoning with action, critique, experimentation, and safety evaluation—especially where success requires long-horizon coordination.
+    kicker: Learn from critique and action
+    question: When should an agent revise its plan, test it with a tool, or ask another agent for help?
+    intro: We study how agents use feedback from tools, experiments, and other agents to check their progress and recover when a plan fails.
     methods:
       - Planning and verification
       - Tool use
@@ -450,8 +450,8 @@ areas:
     pillar: reasoning-control
     title: Test-time compute
     kicker: Spend computation where it changes the answer
-    question: How should a model allocate search, steering, and collaboration at inference time?
-    intro: "We treat decoding as a control problem: use rewards, value estimates, lightweight interventions, and multiple models to guide generation without retraining the base model."
+    question: When does consulting another model help more than spending the same compute on a longer search?
+    intro: We study how rewards, value estimates, and feedback from other models can guide generation at inference time without retraining the base model.
     methods:
       - Reward-guided decoding
       - Early-step steering
@@ -519,9 +519,9 @@ areas:
   - slug: agentic-workflows
     pillar: reasoning-control
     title: Agentic workflows
-    kicker: Compose specialized reasoning into systems
-    question: Can an agent assemble the right workflow for each query instead of using one fixed pipeline?
-    intro: We study how agents select, reuse, route, and coordinate reasoning components so complex workflows become adaptive, efficient, and auditable.
+    kicker: Divide work among agents
+    question: Which agent should handle each part of a task, and what information should pass between them?
+    intro: We study how agents divide a task, route questions to specialized models, and reuse earlier reasoning as the task changes.
     methods:
       - Workflow optimization
       - Precompute and reuse
@@ -595,7 +595,7 @@ areas:
     title: AI Safety
     kicker: Find dangerous behavior before deployment
     question: How can we expose latent risks that ordinary evaluations and static red-teaming miss?
-    intro: We build adaptive attacks, agentic evaluations, and stress tests that reveal hidden failure modes across language models, generative systems, and deployed content safeguards.
+    intro: We use adaptive attacks and stress tests to find failures in individual models and study how risks change when agents exchange information.
     methods:
       - Agentic red-teaming
       - Adaptive attacks

@@ -133,6 +133,10 @@ html[data-theme="editorial"] footer { border-color: var(--line); }
   html[data-theme="editorial"] .portrait-stage { width: 200px; }
 }
 @media (max-width: 800px) {
+  html[data-theme="editorial"] .homepage-metrics { padding-block: 0; }
+  html[data-theme="editorial"] .homepage-metrics .metric { padding: .85rem 1rem; }
+  html[data-theme="editorial"] .homepage-metrics .metric strong { margin-bottom: .2rem; }
+  html[data-theme="editorial"] .homepage-metrics .metric span { display: block; line-height: 1.4; }
   html[data-theme="editorial"] .hero { grid-template-columns: 1fr; padding-block: 2.5rem; gap: 2rem; }
   html[data-theme="editorial"] .hero h1 { font-size: clamp(2.8rem,8vw,4rem); }
   html[data-theme="editorial"] .portrait-stage { display: grid; grid-template-columns: 100px 1fr; align-items: center; justify-self: start; width: min(100%,380px); gap: 1.2rem; }

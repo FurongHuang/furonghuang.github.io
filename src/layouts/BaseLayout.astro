@@ -24,8 +24,8 @@ const blogSocialImage = isBlog
   : undefined;
 
 const {
-  title = "Furong Huang — Trustworthy Foundation Models",
-  description = "Furong Huang leads research on world models, reasoning control, and trustworthy self-improvement for foundation models.",
+  title = `${profile.name} — ${profile.researchFocus}`,
+  description = "Furong Huang studies how people and AI agents make decisions together. She is an associate professor at the University of Maryland and co-founder and CSO of All Purpose.",
   image = blogSocialImage?.image ?? "/assets/bodyshot.webp",
   imageAlt = blogSocialImage?.alt ?? "Furong Huang",
   noindex = false,
@@ -185,8 +185,12 @@ const isPrimaryActive = (href: string) => {
           height="362"
           loading="lazy"
         />
-        <p>Building foundation models that reason, act, recover, and improve.</p>
-        <p>{hidePersonalContact ? profile.institution : `${profile.location} · ${profile.institution}`}</p>
+        <p><a class="inline-link" href="/research/">{profile.researchFocus}</a></p>
+        <p>
+          {profile.name} · <a class="inline-link" href={profile.facultyUrl}>{profile.institution}</a>
+          {" · "}<a class="inline-link" href={profile.company.url}>{profile.company.name}</a>
+        </p>
+        {!hidePersonalContact && <p>{profile.labName} · {profile.location}</p>}
       </div>
       <div class="footer-links">
         <SocialLinks compact />

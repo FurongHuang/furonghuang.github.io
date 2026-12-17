@@ -19,11 +19,11 @@ const relatedTitles = [
 const relatedWorks = relatedTitles.map((title) => works.find((work) => work.title === title)).filter(Boolean);
 ---
 
-<BaseLayout title="Embodied AI — Furong Lab" description="Embodied AI projects from Furong Lab: world models, robot learning, scene understanding, and agentic exploration.">
+<BaseLayout title="Embodied AI — Furong Lab" description="Furong Lab studies how robots learn from people and other robots through video, interaction, and world models.">
   <section class="shell page-hero project-page-hero">
     <p class="eyebrow"><a href="/research/">Pillar 1 · World models</a></p>
     <h1>Embodied AI</h1>
-    <p>We build agents that learn the structure of interaction—not only pixels or text—so knowledge can transfer across tasks, scenes, cameras, and bodies.</p>
+    <p>How can a robot learn a task by watching someone whose hands move differently from its own? We study what robots can learn from people and from one another across different tasks, cameras, and environments.</p>
     <div class="topic-links"><a href="#projects">Projects <span>↓</span></a><a href="#papers">Related papers <span>↓</span></a></div>
   </section>
 
@@ -31,7 +31,7 @@ const relatedWorks = relatedTitles.map((title) => works.find((work) => work.titl
     <div class="shell">
       <p class="eyebrow">Research question</p>
       <h2>How can an agent learn a world model that is useful for action?</h2>
-      <p>Our approach combines reusable physical representations, explicit state, multimodal reasoning, and active verification. The goal is not merely to generate plausible futures, but to support reliable decisions in the real world.</p>
+      <p>We study how robots track the state of a scene, predict the consequences of an action, and test those predictions against visual and physical feedback.</p>
     </div>
   </section>
 

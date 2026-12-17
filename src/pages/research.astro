@@ -4,7 +4,7 @@ import PaperCard from "../components/PaperCard.astro";
 import ResearchMap from "../components/ResearchMap.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import publicationData from "../data/publications.json";
-import { applicationAreas, foundationalPublicationTitles, legacyProjects, projects, researchPillars } from "../data/site";
+import { applicationAreas, foundationalPublicationTitles, legacyProjects, profile, projects, researchPillars } from "../data/site";
 import { researchAreas } from "../data/researchAreas";
 
 const allProjects = [...projects, ...researchAreas.flatMap((area) => area.projects)];
@@ -50,17 +50,17 @@ const researchEvolution = [
   {
     years: "2025–present",
     title: "Reasoning control and trustworthy self-improvement",
-    detail: "Agents, test-time computation, world models, and feedback loops that learn from failure."
+    detail: "How agents allocate computation, coordinate with other agents, and use feedback to recover from mistakes."
   }
 ];
 ---
 
-<BaseLayout title="Research — Furong Lab">
+<BaseLayout title={`${profile.researchFocus} — Furong Lab`} description="Furong Lab at the University of Maryland studies collective intelligence through world models, reasoning control, and trustworthy self-improvement.">
   <section class="shell page-hero research-hero">
-    <p class="eyebrow">Research program</p>
-    <h1>Foundation models as decision-making systems.</h1>
+    <p class="eyebrow">Research at the University of Maryland</p>
+    <h1>{profile.researchFocus}</h1>
     <p>
-      Furong Lab studies models that allocate computation, choose tools and collaborators, act in physical environments, and revise behavior after failure. Select any pillar or topic to follow the work from research question to project and paper.
+      A second agent can catch a mistake or repeat it. Furong Lab studies what makes the difference. We ask how people and AI agents can reason from different evidence, coordinate their actions, and learn from the outcome.
     </p>
   </section>
 
@@ -72,10 +72,10 @@ const researchEvolution = [
     <div class="section-heading">
       <div>
         <p class="eyebrow">Research evolution</p>
-        <h2 id="research-evolution-title">One program, evolving across methods and systems.</h2>
+        <h2 id="research-evolution-title">From individual decisions to collective intelligence.</h2>
       </div>
       <p>
-        The current pillars extend a consistent question: how can learning systems recover structure, make reliable decisions under uncertainty, and improve from difficult feedback?
+        Our early work asked how a model can recover structure from noisy data. Today we also ask how a group can make reliable decisions when each member sees only part of the picture.
       </p>
     </div>
     <ol class="research-evolution" aria-label="Evolution of Furong Huang's research program">
@@ -164,7 +164,7 @@ const researchEvolution = [
     <div class="shell section">
       <div class="section-heading">
         <div><p class="eyebrow">Research foundations</p><h2>Earlier work that shaped the current program.</h2></div>
-        <p>Optimization, latent-structure learning, graphical models, learning theory, fairness, and robustness established ideas that continue through the lab’s current work on foundation models.</p>
+        <p>Our work on optimization, graphical models, and learning theory informs how we train agents. Research on fairness and robustness shapes how we evaluate the decisions they make together.</p>
       </div>
       <div class="project-grid legacy-project-grid">
         {legacyProjects.map((project) => <ProjectCard project={project} />)}

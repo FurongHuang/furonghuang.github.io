@@ -54,7 +54,10 @@ const alumniDestinationCount = new Set(alumni.map((person) => person.destination
 <BaseLayout description="Furong Huang is an associate professor of computer science at the University of Maryland and co-founder and chief scientific officer of All Purpose.">
   <section class="shell hero">
     <div class="hero-copy">
-      <p class="eyebrow">Trustworthy foundation models · University of Maryland</p>
+      <p class="eyebrow hero-topic">
+        Trustworthy foundation models<span class="topic-divider"> · </span>
+        <span class="hero-organizations"><span>{profile.institution}</span> · <span>{profile.company.name}</span></span>
+      </p>
       <h1>AI systems that <em>reason, act, recover,</em> and improve.</h1>
       <p class="hero-intro">
         Furong Huang's lab studies foundation models as decision-making systems—models that understand physical and digital worlds, reason under uncertainty, act through tools or bodies, and learn from failure.

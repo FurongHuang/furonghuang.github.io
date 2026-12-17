@@ -303,6 +303,16 @@ button.button { cursor: pointer; }
 .hero-copy {
   position: relative;
   z-index: 2;
+  container-type: inline-size;
+}
+
+.hero-organizations > span {
+  display: inline-block;
+}
+
+@container (max-width: 35rem) {
+  .hero-topic .topic-divider { display: none; }
+  .hero-organizations { display: block; letter-spacing: 0.1em; }
 }
 
 .hero h1 {

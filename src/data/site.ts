@@ -152,6 +152,13 @@ export {
 
 export const news = [
   {
+    date: "December 17, 2026",
+    type: "Publications",
+    title: "Six papers accepted to ICLR 2027",
+    detail: "The papers cover information sharing and safety monitoring in multi-agent systems, agent training, language model interpretability, robot learning from a single demonstration, and robust visual watermarking.",
+    href: "/publications/?q=ICLR&year=2027"
+  },
+  {
     date: "November 2, 2026",
     type: "Paper award",
     title: "HumanEgo receives Best Paper Award at WORLDS and Best Demo Paper Award at ScaleInfra, both IROS 2026 workshops",

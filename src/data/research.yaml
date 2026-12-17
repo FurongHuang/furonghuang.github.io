@@ -226,7 +226,7 @@ impact_publication_titles:
   - "WAVES: Benchmarking the Robustness of Image Watermarks"
   - "PropensityBench: Evaluating Latent Safety Risks in Large Language Models via an Agentic Approach"
 frontier_publication_titles:
-  - "Non-Gaussianity Reveals Interpretable Directions in Language Models"
+  - "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models"
   - "Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback"
   - "Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration"
   - "Ladders of Thought: A Self-Evolving Curriculum of Progressively Simplified Reasoning Traces"
@@ -609,7 +609,7 @@ areas:
         year: 2026
         image: /assets/projects/ica-lens.png
         imageFit: contain
-        relatedTitle: "Non-Gaussianity Reveals Interpretable Directions in Language Models"
+        relatedTitle: "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models"
         links:
           - label: Project
             href: https://liusida.github.io/ica-lens-paper/
@@ -816,6 +816,12 @@ areas:
           - label: Code
             href: https://github.com/umd-huang-lab/PROTECTED
 publication_overrides:
+  - title: "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring"
+    pillar: self-improvement
+    thumbnail: /assets/projects/latentshield.webp
+    social_links:
+      - label: Figure credits
+        url: https://furong-huang.com/assets/projects/research-figure-credits.html#latentshield
   - title: "Who Should Know What? Empirical Information Design for Multi-Agent LLM Economies"
     thumbnail: /assets/projects/who-should-know-what.webp
   - title: "AuRA: From Atoms to Bits through Autonomous Robot Interaction"
@@ -837,7 +843,7 @@ publication_overrides:
         url: https://x.com/furongh/status/2113467695366554060
       - label: Figure credits
         url: https://furong-huang.com/assets/projects/research-figure-credits.html#meta2
-  - title: "Non-Gaussianity Reveals Interpretable Directions in Language Models"
+  - title: "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models"
     pillar: self-improvement
     thumbnail: /assets/projects/ica-lens.png
     social_links:

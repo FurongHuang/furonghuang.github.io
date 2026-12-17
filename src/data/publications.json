@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-17",
   "grain": "one work per normalized title plus reviewed title aliases; CV appearances are nested",
   "sources": {
     "full_cv_sections": [
@@ -15,8 +15,8 @@
     "overrides": "data/publications/publication-overrides.json"
   },
   "stats": {
-    "cv_appearances": 294,
-    "normalized_works": 259,
+    "cv_appearances": 296,
+    "normalized_works": 260,
     "my_ncbi_records": 74,
     "orcid_records": 109
   },
@@ -881,21 +881,28 @@
         "Weize Liu",
         "Minghui Liu",
         "Sy-Tuyen Ho",
+        "Yongkyun Lee",
+        "Andrew Adams Schoen",
         "Souradip Chakraborty",
         "Xiyao Wang",
         "Furong Huang"
       ],
-      "authors_source": "my-ncbi",
-      "year": 2026,
-      "category": "preprint",
-      "venue": ", 2026",
+      "authors_source": "manual-override",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
       "identifiers": {
-        "arxiv": "2603.08706"
+        "arxiv": "2603.08706",
+        "openreview": "o1vf6MGVKg"
       },
       "links": [
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2603.08706"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=o1vf6MGVKg"
         },
         {
           "label": "Project page",
@@ -904,20 +911,22 @@
       ],
       "appearances": [
         {
-          "category": "preprint",
-          "cv_label": "P17",
+          "category": "conference",
+          "cv_label": "C139",
           "title": "Agentic Critical Training",
-          "authors_display": "Liu, Weize, Minghui Liu, Sy-Tuyen Ho, Souradip Chakraborty, Xiyao Wang, and Furong Huang",
+          "authors_display": "Liu, Weize, Minghui Liu, Sy-Tuyen Ho, Yongkyun Lee, Andrew Adams Schoen, Souradip Chakraborty, Xiyao Wang, and Furong Huang",
           "authors_inferred": [
             "Weize Liu",
             "Minghui Liu",
             "Sy-Tuyen Ho",
+            "Yongkyun Lee",
+            "Andrew Adams Schoen",
             "Souradip Chakraborty",
             "Xiyao Wang",
             "Furong Huang"
           ],
-          "venue": ", 2026",
-          "year": 2026,
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
           "first_or_last_author": true,
           "links": [
             {
@@ -925,11 +934,15 @@
               "url": "https://arxiv.org/abs/2603.08706"
             },
             {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=o1vf6MGVKg"
+            },
+            {
               "label": "Project page",
               "url": "https://attention-is-all-i-need.github.io/ACT/"
             }
           ],
-          "source_file": "sections/publications-preprints.tex"
+          "source_file": "sections/publications-conf.tex"
         }
       ],
       "source_counts": {
@@ -1595,7 +1608,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P35",
+          "cv_label": "P32",
           "title": "AuRA: From Atoms to Bits through Autonomous Robot Interaction",
           "authors_display": "Yu, Xinchen, Yoonkyo Jung, Haoran Chen, Zikui Cai, Aayush Talreja, Seungjae Lee, Hyunjin Kim, and Furong Huang",
           "authors_inferred": [
@@ -3307,7 +3320,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P25",
+          "cv_label": "P23",
           "title": "Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters",
           "authors_display": "Pathmanathan, Pankayaraj, and Furong Huang",
           "authors_inferred": [
@@ -3401,20 +3414,54 @@
         "Zikui Cai",
         "Furong Huang"
       ],
-      "authors_source": "bibtex",
-      "year": 2026,
-      "category": "workshop",
-      "venue": "2nd Workshop on Compositional Learning: Safety, Interpretability, and Agents, ICML 2026",
+      "authors_source": "manual-override",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
       "identifiers": {
-        "arxiv": "2605.16720"
+        "arxiv": "2605.16720",
+        "openreview": "ludS0SUwJC"
       },
       "links": [
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2605.16720"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=ludS0SUwJC"
         }
       ],
       "appearances": [
+        {
+          "category": "conference",
+          "cv_label": "C140",
+          "title": "Compositional Adversarial Training for Robust Visual Watermarking",
+          "authors_display": "Satheesh, Anirudh, Michael-Andrei Panaitescu-Liess, Andrew Ye Xu, Georgios Milis, Heng Huang, Zikui Cai, and Furong Huang",
+          "authors_inferred": [
+            "Anirudh Satheesh",
+            "Michael-Andrei Panaitescu-Liess",
+            "Andrew Ye Xu",
+            "Georgios Milis",
+            "Heng Huang",
+            "Zikui Cai",
+            "Furong Huang"
+          ],
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
+          "first_or_last_author": true,
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2605.16720"
+            },
+            {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=ludS0SUwJC"
+            }
+          ],
+          "source_file": "sections/publications-conf.tex"
+        },
         {
           "category": "workshop",
           "cv_label": "W88",
@@ -3442,14 +3489,15 @@
         }
       ],
       "source_counts": {
-        "full_cv": 1,
+        "full_cv": 2,
         "wordpress_bibtex": 1,
         "my_ncbi": 0,
         "orcid": 0
       },
       "flags": [
         "missing-from-my-ncbi",
-        "missing-from-orcid"
+        "missing-from-orcid",
+        "multiple-cv-appearances"
       ]
     },
     {
@@ -4125,17 +4173,21 @@
         "Seungjae Lee"
       ],
       "authors_source": "manual-override",
-      "year": 2026,
-      "category": "workshop",
-      "venue": "Scaling H2R Workshop, poster and oral, CoRL 2026",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
       "identifiers": {
         "arxiv": "2610.12470",
-        "openreview": "NS0EhtLz04"
+        "openreview": "mFld0i4oyi"
       },
       "links": [
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2610.12470"
+        },
+        {
+          "label": "ICLR OpenReview",
+          "url": "https://openreview.net/forum?id=mFld0i4oyi"
         },
         {
           "label": "Project page",
@@ -4148,8 +4200,8 @@
       ],
       "appearances": [
         {
-          "category": "preprint",
-          "cv_label": "P32",
+          "category": "conference",
+          "cv_label": "C142",
           "title": "Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration",
           "authors_display": "Lee, Jusuk, Sungha Kim, Yeonsoo Park, Jonguk Cheon, Yoonkyo Jung, Yongjun You, H. Jin Kim, Jia-Bin Huang, Furong Huang, Youngseok Jang, and Seungjae Lee",
           "authors_inferred": [
@@ -4165,8 +4217,8 @@
             "Youngseok Jang",
             "Seungjae Lee"
           ],
-          "venue": ", 2026",
-          "year": 2026,
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
           "first_or_last_author": false,
           "links": [
             {
@@ -4174,11 +4226,15 @@
               "url": "https://arxiv.org/abs/2610.12470"
             },
             {
+              "label": "ICLR OpenReview",
+              "url": "https://openreview.net/forum?id=mFld0i4oyi"
+            },
+            {
               "label": "Project page",
               "url": "https://dex-one2many.github.io/"
             }
           ],
-          "source_file": "sections/publications-preprints.tex"
+          "source_file": "sections/publications-conf.tex"
         },
         {
           "category": "workshop",
@@ -6353,7 +6409,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P33",
+          "cv_label": "P30",
           "title": "Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback",
           "authors_display": "Lee, Jaewoo, Jeongyeon Seo, Sihyun Cho, Gyeongrak Choe, Yutong Wang, Bavin Saravanan, Jia-Bin Huang, Furong Huang, Sebastian Scherer, Guanya Shi, H. Jin Kim, Seungjae Lee, and Dongjae Lee",
           "authors_inferred": [
@@ -6983,7 +7039,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P23",
+          "cv_label": "P21",
           "title": "Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness",
           "authors_display": "Liu, Haowen, Xirui Li, Shaoxiong Yao, Peng Shi, Tianyi Zhou, Jia-Bin Huang, Furong Huang, and Jiayuan Mao",
           "authors_inferred": [
@@ -7796,6 +7852,90 @@
       ]
     },
     {
+      "id": "ica-lens-non-gaussianity-reveals-interpretable-direc-8ee0318a",
+      "title": "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models",
+      "normalized_title": "icalensnongaussianityrevealsinterpretabledirectionsinlanguagemodels",
+      "authors": [
+        "Sida Liu",
+        "Feijiang Han",
+        "Sarah Wiegreffe",
+        "Furong Huang"
+      ],
+      "authors_source": "manual-override",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+      "identifiers": {
+        "arxiv": "2606.11722",
+        "openreview": "nIJijNgpHj"
+      },
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2606.11722"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=nIJijNgpHj"
+        },
+        {
+          "label": "Project page",
+          "url": "https://liusida.github.io/ica-lens-paper/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/liusida/ica-lens-paper"
+        }
+      ],
+      "appearances": [
+        {
+          "category": "conference",
+          "cv_label": "C141",
+          "title": "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models",
+          "authors_display": "Liu, Sida, Feijiang Han, Sarah Wiegreffe, and Furong Huang",
+          "authors_inferred": [
+            "Sida Liu",
+            "Feijiang Han",
+            "Sarah Wiegreffe",
+            "Furong Huang"
+          ],
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
+          "first_or_last_author": true,
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2606.11722"
+            },
+            {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=nIJijNgpHj"
+            },
+            {
+              "label": "Project page",
+              "url": "https://liusida.github.io/ica-lens-paper/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/liusida/ica-lens-paper"
+            }
+          ],
+          "source_file": "sections/publications-conf.tex"
+        }
+      ],
+      "source_counts": {
+        "full_cv": 1,
+        "wordpress_bibtex": 0,
+        "my_ncbi": 0,
+        "orcid": 0
+      },
+      "flags": [
+        "missing-from-wordpress-bibtex",
+        "missing-from-my-ncbi",
+        "missing-from-orcid"
+      ]
+    },
+    {
       "id": "imagine-verify-execute-agentic-exploration-with-visi-5d55ef14",
       "title": "Imagine, Verify, Execute: Agentic Exploration with Vision-Language Models",
       "normalized_title": "imagineverifyexecuteagenticexplorationwithvisionlanguagemodels",
@@ -8548,7 +8688,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P30",
+          "cv_label": "P28",
           "title": "Ladders of Thought: A Self-Evolving Curriculum of Progressively Simplified Reasoning Traces",
           "authors_display": "Liu, Minghui, Thomas Magelinski, Dehao Yuan, Qi Yu, and Furong Huang",
           "authors_inferred": [
@@ -8719,6 +8859,102 @@
       },
       "flags": [
         "missing-from-my-ncbi"
+      ]
+    },
+    {
+      "id": "latentshield-composable-latent-multi-agent-systems-w-5a8c41ec",
+      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+      "normalized_title": "latentshieldcomposablelatentmultiagentsystemswithdecisionboundarymonitoring",
+      "authors": [
+        "Baicheng Chen",
+        "Anirudh Satheesh",
+        "Lingzhi Yuan",
+        "Drew Gjerstad",
+        "Andrew Mendez",
+        "Ami Britti Antoni Gnanaraj",
+        "Mingyu Kang",
+        "Benjamin Leinwand",
+        "Andrew Adams Schoen",
+        "Furong Huang"
+      ],
+      "authors_source": "manual-override",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+      "identifiers": {
+        "arxiv": "2612.12681",
+        "openreview": "tmOky2LKAK"
+      },
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12681"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=tmOky2LKAK"
+        },
+        {
+          "label": "Project page",
+          "url": "https://baichengdanny.github.io/latentshield/"
+        },
+        {
+          "label": "Datasets and models",
+          "url": "https://huggingface.co/collections/furonghuang-lab/latentshield"
+        }
+      ],
+      "appearances": [
+        {
+          "category": "conference",
+          "cv_label": "C144",
+          "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+          "authors_display": "Chen, Baicheng, Anirudh Satheesh, Lingzhi Yuan, Drew Gjerstad, Andrew Mendez, Ami Britti Antoni Gnanaraj, Mingyu Kang, Benjamin Leinwand, Andrew Adams Schoen, and Furong Huang",
+          "authors_inferred": [
+            "Baicheng Chen",
+            "Anirudh Satheesh",
+            "Lingzhi Yuan",
+            "Drew Gjerstad",
+            "Andrew Mendez",
+            "Ami Britti Antoni Gnanaraj",
+            "Mingyu Kang",
+            "Benjamin Leinwand",
+            "Andrew Adams Schoen",
+            "Furong Huang"
+          ],
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
+          "first_or_last_author": true,
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.12681"
+            },
+            {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=tmOky2LKAK"
+            },
+            {
+              "label": "Project page",
+              "url": "https://baichengdanny.github.io/latentshield/"
+            },
+            {
+              "label": "Datasets and models",
+              "url": "https://huggingface.co/collections/furonghuang-lab/latentshield"
+            }
+          ],
+          "source_file": "sections/publications-conf.tex"
+        }
+      ],
+      "source_counts": {
+        "full_cv": 1,
+        "wordpress_bibtex": 0,
+        "my_ncbi": 0,
+        "orcid": 0
+      },
+      "flags": [
+        "missing-from-wordpress-bibtex",
+        "missing-from-my-ncbi",
+        "missing-from-orcid"
       ]
     },
     {
@@ -9449,7 +9685,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P28",
+          "cv_label": "P26",
           "title": "MathAdv: What Theorem Provers Know, Reason, Formalize, and Generalize",
           "authors_display": "Yuan, Jiaxin, Udari Madhushani Sehwag, Connor Martinez Lockhart, Xiaoyu Liu, Shayan Shabihi, Jiaqi Wang, Chenghao Deng, Xiayimei Han, Vlassis Mastrantonis, Dmitrii Gudin, Shaopeng Zhu, Abdirisak Mohamed, Bilal Aytekin, Jiewen Lang, Zezheng Song, and Furong Huang",
           "authors_inferred": [
@@ -9922,7 +10158,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P36",
+          "cv_label": "P33",
           "title": "Meta²: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents",
           "authors_display": "Yuan, Lingzhi, Yiguang Cai, Weize Liu, Siqi Yang, Feijiang Han, Yongkyun Lee, Udari Madhushani Sehwag, and Furong Huang",
           "authors_inferred": [
@@ -10549,81 +10785,6 @@
       ]
     },
     {
-      "id": "non-gaussianity-reveals-interpretable-directions-in-73606533",
-      "title": "Non-Gaussianity Reveals Interpretable Directions in Language Models",
-      "normalized_title": "nongaussianityrevealsinterpretabledirectionsinlanguagemodels",
-      "authors": [
-        "Sida Liu",
-        "Feijiang Han",
-        "Sarah Wiegreffe",
-        "Furong Huang"
-      ],
-      "authors_source": "manual-override",
-      "year": 2026,
-      "category": "preprint",
-      "venue": ", 2026",
-      "identifiers": {
-        "arxiv": "2606.11722"
-      },
-      "links": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2606.11722"
-        },
-        {
-          "label": "Project page",
-          "url": "https://liusida.github.io/ica-lens-paper/"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/liusida/ica-lens-paper"
-        }
-      ],
-      "appearances": [
-        {
-          "category": "preprint",
-          "cv_label": "P22",
-          "title": "Non-Gaussianity Reveals Interpretable Directions in Language Models",
-          "authors_display": "Liu, Sida, Feijiang Han, Sarah Wiegreffe, and Furong Huang",
-          "authors_inferred": [
-            "Sida Liu",
-            "Feijiang Han",
-            "Sarah Wiegreffe",
-            "Furong Huang"
-          ],
-          "venue": ", 2026",
-          "year": 2026,
-          "first_or_last_author": true,
-          "links": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/abs/2606.11722"
-            },
-            {
-              "label": "Project page",
-              "url": "https://liusida.github.io/ica-lens-paper/"
-            },
-            {
-              "label": "Code",
-              "url": "https://github.com/liusida/ica-lens-paper"
-            }
-          ],
-          "source_file": "sections/publications-preprints.tex"
-        }
-      ],
-      "source_counts": {
-        "full_cv": 1,
-        "wordpress_bibtex": 0,
-        "my_ncbi": 0,
-        "orcid": 0
-      },
-      "flags": [
-        "missing-from-wordpress-bibtex",
-        "missing-from-my-ncbi",
-        "missing-from-orcid"
-      ]
-    },
-    {
       "id": "non-negative-factorization-of-the-occurrence-tensor-d1100ad5",
       "title": "Non-negative Factorization of the Occurrence Tensor from Financial Contracts",
       "normalized_title": "nonnegativefactorizationoftheoccurrencetensorfromfinancialcontracts",
@@ -10806,7 +10967,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P26",
+          "cv_label": "P24",
           "title": "β-OPSD: Deriving with Policy Optimization, Training with Self-Distillation",
           "authors_display": "Xu, Jiawei, Minghui Liu, Juzheng Zhang, Tom Goldstein, and Furong Huang",
           "authors_inferred": [
@@ -12816,7 +12977,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P34",
+          "cv_label": "P31",
           "title": "RoleFlow: Self-Evolving Multi-Role Agentic Collaboration via Structural Adaptation",
           "authors_display": "Ge, Yi, Pan Wang, Xuehao Cui, Zian Zeng, Xu Hu, Heng Huang, and Furong Huang",
           "authors_inferred": [
@@ -14030,7 +14191,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P19",
+          "cv_label": "P18",
           "title": "SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?",
           "authors_display": "Ho, Sy-Tuyen, Minghui Liu, Huy Nghiem, and Furong Huang",
           "authors_inferred": [
@@ -14848,7 +15009,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P21",
+          "cv_label": "P20",
           "title": "The Hidden Bias of Process Reward Models: PRISM for Rewarding the Right Reasoning",
           "authors_display": "Agrawal, Aakriti, Souradip Chakraborty, Armin Saghafian, Nihal Sharma, Rizal Fathony, Nam H. Nguyen, C. Bayan Bruss, Amrit Singh Bedi, and Furong Huang",
           "authors_inferred": [
@@ -14917,7 +15078,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P27",
+          "cv_label": "P25",
           "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
           "authors_display": "Baskar, Sarvesh, Zikui Cai, Shayan Shabihi, Anirudh Satheesh, Muhammad R. Islam, Udari Madhushani Sehwag, Tom Goldstein, and Furong Huang",
           "authors_inferred": [
@@ -14989,7 +15150,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P18",
+          "cv_label": "P17",
           "title": "TimeSqueeze: Dynamic Patching for Efficient Time Series Forecasting",
           "authors_display": "Ankireddy, Sravan Kumar, Nikita Seleznev, Nam H. Nguyen, Yulun Wu, Senthil Kumar, Furong Huang, and C. Bayan Bruss",
           "authors_inferred": [
@@ -16483,7 +16644,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P20",
+          "cv_label": "P19",
           "title": "VeriGate: Verifier-Gated Step-Level Supervision for GRPO",
           "authors_display": "Agrawal, Aakriti, Minghui Liu, and Furong Huang",
           "authors_inferred": [
@@ -16628,7 +16789,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P24",
+          "cv_label": "P22",
           "title": "Visual Contrastive Self-Distillation",
           "authors_display": "Liang, Yijun, Yunjie Tian, Yijiang Li, Yuqi Jia, Furong Huang, Tianyi Zhou, and Di Fu",
           "authors_inferred": [
@@ -17100,7 +17261,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P31",
+          "cv_label": "P29",
           "title": "What to Attend, What to Keep: Skill-Conditioned Visuotactile Representation with Progress-Guided Event Memory",
           "authors_display": "Shahidzadeh, Amir-Hossein, Seungjae Lee, Eadom Dessalene, Shanthosh Raaj Mohanram Mageswari, Soroush Etemad, Furong Huang, Cornelia Fermüller, and Yiannis Aloimonos",
           "authors_inferred": [
@@ -17229,7 +17390,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P29",
+          "cv_label": "P27",
           "title": "When AI Reviews Train AI Reviewers: Scientific-Judgment Collapse and Mitigation",
           "authors_display": "Ho, Sy-Tuyen, Minghui Liu, Hieu Tran, and Furong Huang",
           "authors_inferred": [
@@ -17490,53 +17651,62 @@
         "Aneesh Pappu",
         "Guowei Xu",
         "Batu El",
-        "Andrew A. Schoen",
+        "Andrew Adams Schoen",
         "Furong Huang",
-        "John P. Dickerson",
+        "John P Dickerson",
         "Mert Pilanci",
         "James Zou"
       ],
-      "authors_source": "inferred-from-tex",
-      "year": 2026,
-      "category": "preprint",
-      "venue": ", 2026",
+      "authors_source": "manual-override",
+      "year": 2027,
+      "category": "conference",
+      "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
       "identifiers": {
-        "arxiv": "2611.07667"
+        "arxiv": "2611.07667",
+        "openreview": "UUnKWJdy0h"
       },
       "links": [
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2611.07667"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=UUnKWJdy0h"
         }
       ],
       "appearances": [
         {
-          "category": "preprint",
-          "cv_label": "P37",
+          "category": "conference",
+          "cv_label": "C143",
           "title": "Who Should Know What? Empirical Information Design for Multi-Agent LLM Economies",
-          "authors_display": "Erdogan, Mete, Mirac Suzgun, Aneesh Pappu, Guowei Xu, Batu El, Andrew A. Schoen, Furong Huang, John P. Dickerson, Mert Pilanci, and James Zou",
+          "authors_display": "Erdogan, Mete, Mirac Suzgun, Aneesh Pappu, Guowei Xu, Batu El, Andrew Adams Schoen, Furong Huang, John P Dickerson, Mert Pilanci, and James Zou",
           "authors_inferred": [
             "Mete Erdogan",
             "Mirac Suzgun",
             "Aneesh Pappu",
             "Guowei Xu",
             "Batu El",
-            "Andrew A. Schoen",
+            "Andrew Adams Schoen",
             "Furong Huang",
-            "John P. Dickerson",
+            "John P Dickerson",
             "Mert Pilanci",
             "James Zou"
           ],
-          "venue": ", 2026",
-          "year": 2026,
+          "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2027",
+          "year": 2027,
           "first_or_last_author": false,
           "links": [
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2611.07667"
+            },
+            {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=UUnKWJdy0h"
             }
           ],
-          "source_file": "sections/publications-preprints.tex"
+          "source_file": "sections/publications-conf.tex"
         }
       ],
       "source_counts": {
@@ -17548,8 +17718,7 @@
       "flags": [
         "missing-from-wordpress-bibtex",
         "missing-from-my-ncbi",
-        "missing-from-orcid",
-        "authors-inferred-from-tex"
+        "missing-from-orcid"
       ]
     },
     {

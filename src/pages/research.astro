@@ -4,7 +4,7 @@ import PaperCard from "../components/PaperCard.astro";
 import ResearchMap from "../components/ResearchMap.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import publicationData from "../data/publications.json";
-import { applicationAreas, foundationalPublicationTitles, legacyProjects, profile, projects, researchPillars } from "../data/site";
+import { applicationAreas, foundationalPublicationTitles, legacyProjects, projects, researchPillars } from "../data/site";
 import { researchAreas } from "../data/researchAreas";
 
 const allProjects = [...projects, ...researchAreas.flatMap((area) => area.projects)];
@@ -55,12 +55,12 @@ const researchEvolution = [
 ];
 ---
 
-<BaseLayout title={`${profile.researchFocus} — Furong Lab`} description="Furong Lab at the University of Maryland studies when teams of AI agents can solve problems more reliably, safely, and efficiently than a single model.">
+<BaseLayout title="Machine Learning and AI Research — Furong Lab" description="Furong Lab at the University of Maryland studies learning theory, trustworthy machine learning, generative AI, sequential decision-making, and robotics.">
   <section class="shell page-hero research-hero">
     <p class="eyebrow">Research at the University of Maryland</p>
-    <h1>{profile.researchFocus}</h1>
+    <h1>How do machines learn, reason, and act?</h1>
     <p>
-      A new model can change the best way to solve a problem overnight. How should we choose a team of agents, divide the work, and decide when a person needs to step in? At Furong Lab, we study when collaboration improves the result, what it costs, and which risks it introduces.
+      At Furong Lab, we study the mathematical foundations of machine learning and build systems that can adapt to new situations. Our research spans trustworthy machine learning, generative AI, sequential decision-making, and foundation models for robotics. We also study collective intelligence, including when people and AI agents make better decisions together.
     </p>
   </section>
 
@@ -72,10 +72,10 @@ const researchEvolution = [
     <div class="section-heading">
       <div>
         <p class="eyebrow">Research evolution</p>
-        <h2 id="research-evolution-title">From individual decisions to collective intelligence.</h2>
+        <h2 id="research-evolution-title">From recovering hidden structure to making decisions under uncertainty.</h2>
       </div>
       <p>
-        We began by asking how to recover hidden structure from noisy observations. Today we study how people and agents can reach a better decision when each sees only part of the evidence.
+        Early work on latent variables asked what we could infer from noisy observations. That question takes a new form in robotics. What does a robot need to infer about a scene before it can act safely?
       </p>
     </div>
     <ol class="research-evolution" aria-label="Evolution of Furong Huang's research program">
@@ -164,7 +164,7 @@ const researchEvolution = [
     <div class="shell section">
       <div class="section-heading">
         <div><p class="eyebrow">Research foundations</p><h2>Earlier work that shaped the current program.</h2></div>
-        <p>Our work on optimization, graphical models, and learning theory informs how we train agents. Research on fairness and robustness shapes how we evaluate the decisions they make together.</p>
+        <p>We study when learning algorithms converge, which patterns in data they can recover, and how to evaluate fairness and robustness when conditions change.</p>
       </div>
       <div class="project-grid legacy-project-grid">
         {legacyProjects.map((project) => <ProjectCard project={project} />)}

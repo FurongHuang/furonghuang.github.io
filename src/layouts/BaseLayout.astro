@@ -25,7 +25,7 @@ const blogSocialImage = isBlog
 
 const {
   title = `${profile.name} — ${profile.researchFocus}`,
-  description = "Furong Huang studies how people and teams of AI agents can make discoveries together. She is an associate professor at UMD and co-founder and CSO of All Purpose.",
+  description = "Furong Huang leads research in machine learning, generative AI, and robotics at UMD and builds infrastructure for collective intelligence at All Purpose.",
   image = blogSocialImage?.image ?? "/assets/bodyshot.webp",
   imageAlt = blogSocialImage?.alt ?? "Furong Huang",
   noindex = false,
@@ -185,7 +185,7 @@ const isPrimaryActive = (href: string) => {
           height="362"
           loading="lazy"
         />
-        <p><a class="inline-link" href="/research/">{profile.researchFocus}</a></p>
+        <p><a class="inline-link" href="/research/">Research at the {profile.institution}</a></p>
         <p>
           {profile.name} · <a class="inline-link" href={profile.facultyUrl}>{profile.institution}</a>
           {" · "}<a class="inline-link" href={profile.company.url}>{profile.company.name}</a>

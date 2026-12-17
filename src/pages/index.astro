@@ -56,9 +56,10 @@ const selectedWorkSignificance: Record<string, string> = {
         {profile.researchFocus}<span class="topic-divider"> · </span>
         <span class="hero-organizations"><span>{profile.institution}</span> · <span>{profile.company.name}</span></span>
       </p>
-      <h1>What if the best AI system <em>is a team?</em></h1>
+      <h1>What can humans and AI <em>achieve together?</em></h1>
       <p class="hero-intro">
-        I’m Furong Huang. I study how people and specialized AI agents can design experiments together and catch mistakes each would miss alone. A breakthrough in one lab should give scientists everywhere a new way to pursue their questions.
+        I’m Furong Huang. At UMD, my lab studies the foundations of machine learning, trustworthy AI, generative models, sequential decision-making, and robotics.
+        At All Purpose, I’m building infrastructure for humans and AI agents to work, decide, learn, and improve together at scale.
       </p>
       <ul class="hero-identity" aria-label="Furong Huang’s current roles">
         <li>
@@ -86,7 +87,7 @@ const selectedWorkSignificance: Record<string, string> = {
       </div>
       <div class="portrait-caption">
         <span>{profile.name}</span>
-        <strong><q cite={profile.company.launchPosts.linkedin}>I want my students, and the next generation of scientists, to choose their research out of wonder, not fear.</q></strong>
+        <strong><q cite={profile.company.launchPosts.linkedin}>AI that serves people, and the deeply personal purposes that make us human.</q></strong>
       </div>
     </div>
   </section>
@@ -95,10 +96,10 @@ const selectedWorkSignificance: Record<string, string> = {
     <div class="section-heading">
       <div>
         <p class="eyebrow">Research at UMD</p>
-        <h2>When does a team see what one model misses?</h2>
+        <h2>What can machines learn, and when can we trust them?</h2>
       </div>
       <p>
-        Imagine one agent proposes an experiment and a second spots a missing control. When can we count on that second opinion? My lab studies how agents gather evidence, divide the work, and correct each other’s mistakes.
+        My students and I study what a model can infer from limited data, how it makes decisions under uncertainty, and why it sometimes fails in a new setting. We combine mathematical analysis with experiments on language models, AI agents, and robots.
       </p>
     </div>
     <ResearchMap />
@@ -108,16 +109,16 @@ const selectedWorkSignificance: Record<string, string> = {
     <div class="section-heading">
       <div>
         <p class="eyebrow">Selected work</p>
-        <h2>From learning theory to collective intelligence.</h2>
+        <h2>From learning theory to robots in the physical world.</h2>
       </div>
       <p>
-        I started in learning theory, trying to understand what we can infer from limited observations. Today my students and I ask what a robot can learn from one demonstration and what happens when AI reviewers learn from one another.
+        We test whether a robot can learn from a single demonstration, a language model can recognize the same theorem in a different form, or an AI reviewer can spot a flaw in an experiment.
       </p>
     </div>
     <div class="featured-work-group">
       <div class="featured-work-heading">
-        <div><p class="eyebrow">Current research</p><h3>How do we know when an agent has learned?</h3></div>
-        <p>We change the wording of a theorem, move a robot into a new scene, or ask a model to judge an unfamiliar idea. Each test reveals something different about what transfers.</p>
+        <div><p class="eyebrow">Current research</p><h3>What carries over to a new task?</h3></div>
+        <p>Our recent work examines how models represent concepts, how robots adapt to new environments, and how feedback shapes scientific judgment.</p>
       </div>
       <div class="paper-grid featured-paper-grid">
         {frontierWorks.map((paper) => <PaperCard paper={paper} significance={selectedWorkSignificance[paper.title]} />)}
@@ -167,8 +168,8 @@ const selectedWorkSignificance: Record<string, string> = {
         <h2>Why I work in academia and at All Purpose.</h2>
       </div>
       <p>
-        At the University of Maryland, I’m a tenured associate professor of computer science. My students and I pursue questions that will still matter after the next model release.
-        I co-founded <a class="inline-link" href={profile.company.url}>{profile.company.name}</a> to build infrastructure that lets people choose a team of AI agents for a task, guide their work, and change the team as better models emerge. As chief scientific officer, I want academic researchers to help set the agenda.
+        At the University of Maryland, I’m a tenured associate professor of computer science. I want my students to follow their curiosity, whether it leads them to prove a theorem, explain a model’s behavior, or teach a robot a new skill.
+        I co-founded <a class="inline-link" href={profile.company.url}>{profile.company.name}</a> to build systems that let people and AI agents learn from one another across teams and organizations. As chief scientific officer, I want people to be able to set the goals, guide decisions, and choose what they share.
         My hope is that AI takes on more of the repetitive work of daily life so people have more time to create, explore, and care for one another.
         <span class="founding-story">Read why I co-founded All Purpose on <a class="inline-link" href={profile.company.launchPosts.linkedin}>LinkedIn</a> or <a class="inline-link" href={profile.company.launchPosts.x}>X</a>.</span>
       </p>

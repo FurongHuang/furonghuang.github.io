@@ -60,6 +60,7 @@ html[data-theme="editorial"] .hero::before,
 html[data-theme="editorial"] .portrait-frame::after { display: none; }
 html[data-theme="editorial"] .hero h1 {
   max-width: 840px;
+  text-wrap: balance;
   margin-bottom: 1.2rem;
   font-size: clamp(3.2rem, 5.1vw, 4.8rem);
   font-weight: 400;

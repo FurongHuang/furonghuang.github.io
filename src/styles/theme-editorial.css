@@ -69,6 +69,9 @@ html[data-theme="editorial"] .hero h1 {
 html[data-theme="editorial"] .hero h1 em { color: var(--teal); }
 html[data-theme="editorial"] .hero-intro { max-width: 750px; margin-bottom: 1.1rem; font-size: 1.05rem; line-height: 1.7; }
 html[data-theme="editorial"] .eyebrow { font-size: .65rem; font-weight: 600; letter-spacing: .13em; }
+@container (max-width: 21rem) {
+  html[data-theme="editorial"] .hero-topic { letter-spacing: .04em; }
+}
 html[data-theme="editorial"] .button,
 html[data-theme="editorial"] .email-start { border-radius: 2px; font-weight: 500; box-shadow: none; }
 html[data-theme="editorial"] .mobile-nav summary,

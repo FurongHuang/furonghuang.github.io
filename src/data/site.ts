@@ -1,6 +1,6 @@
 export const profile = {
   name: "Furong Huang",
-  researchFocus: "Collective Intelligent AI systems",
+  researchFocus: "Machine learning and collective intelligence",
   labName: "Furong Lab",
   title: "Associate Professor of Computer Science",
   institution: "University of Maryland",

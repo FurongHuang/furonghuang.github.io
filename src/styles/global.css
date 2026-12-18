@@ -315,7 +315,7 @@ button.button { cursor: pointer; }
   display: inline-block;
 }
 
-@container (max-width: 35rem) {
+@container (max-width: 39rem) {
   .hero-topic .topic-divider { display: none; }
   .hero-organizations { display: block; letter-spacing: 0.1em; }
 }

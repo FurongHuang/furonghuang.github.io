@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">AuRA</title>
+  <desc id="desc">A digital model reproduces how a flexible object bends as a robot lifts it.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#57f5eb" stop-opacity="0.44" />
+      <stop offset="46%" stop-color="#57f5eb" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#57f5eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop offset="0%" stop-color="#ffbc69" stop-opacity="0.5" />
+      <stop offset="46%" stop-color="#ffbc69" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#ffbc69" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shell" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf0" stop-opacity="1" />
+      <stop offset="48%" stop-color="#e4e9e4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7590a4" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="silk" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#ffdb88" stop-opacity="1" />
+      <stop offset="20%" stop-color="#f28a49" stop-opacity="1" />
+      <stop offset="84%" stop-color="#c94e30" stop-opacity="1" />
+      <stop offset="100%" stop-color="#832c25" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-1040 -5)">
+    <g id="aura">
+      <ellipse cx="1171" cy="246" rx="111" ry="32" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="1171" cy="244" rx="105" ry="23" fill="#1a3549" stroke="#356784" stroke-width="2" />
+      <ellipse cx="1171" cy="243" rx="96" ry="18" fill="#193e53" stroke="#508ca0" stroke-width="1.5" stroke-dasharray="7 8" />
+      <g transform="translate(1171 219)">
+        <g style="transform:translate(0px,-95px)">
+          <g transform="scale(-1 1)">
+            <g style="transform:rotate(8.64deg)">
+              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+              <g transform="translate(15.4 0)">
+                <g style="transform:rotate(18.23deg)">
+                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                  <g transform="translate(15.4 0)">
+                    <g style="transform:rotate(16.31deg)">
+                      <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                      <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                      <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                      <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                      <g transform="translate(15.4 0)">
+                        <g style="transform:rotate(12.48deg)">
+                          <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                          <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                          <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                          <g transform="translate(15.4 0)">
+                            <g style="transform:rotate(8.64deg)">
+                              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                              <g transform="translate(15.4 0)">
+                                <g style="transform:rotate(4.8deg)">
+                                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="scale(1 1)">
+            <g style="transform:rotate(8.64deg)">
+              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+              <g transform="translate(15.4 0)">
+                <g style="transform:rotate(18.23deg)">
+                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                  <g transform="translate(15.4 0)">
+                    <g style="transform:rotate(16.31deg)">
+                      <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                      <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                      <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                      <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                      <g transform="translate(15.4 0)">
+                        <g style="transform:rotate(12.48deg)">
+                          <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                          <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                          <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                          <g transform="translate(15.4 0)">
+                            <g style="transform:rotate(8.64deg)">
+                              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                              <g transform="translate(15.4 0)">
+                                <g style="transform:rotate(4.8deg)">
+                                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(0 -44)">
+            <rect x="-28" y="-45" width="56" height="50" rx="7" fill="url(#metal)" stroke="#d4ebe5" stroke-width="2" />
+            <rect x="-30" y="-33" width="60" height="7" rx="3" fill="#183548" stroke="#80e6df" stroke-width="1.2" />
+            <rect x="-22" y="-20" width="44" height="8" rx="2" fill="#0d2c44" stroke="none" />
+            <path d="M-21,3 -6,3 -15,21 -15,40 -25,40 -25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+            <path d="M21,3 6,3 15,21 15,40 25,40 25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+            <rect x="-24" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+            <rect x="13" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+            <circle cx="-18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+            <line x1="-19.4" y1="-2.5" x2="-16.6" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+            <circle cx="18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+            <line x1="16.6" y1="-2.5" x2="19.4" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+          </g>
+        </g>
+      </g>
+      <ellipse cx="1426" cy="246" rx="111" ry="32" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="1426" cy="244" rx="105" ry="23" fill="#1a3549" stroke="#356784" stroke-width="2" />
+      <ellipse cx="1426" cy="243" rx="96" ry="18" fill="#193e53" stroke="#508ca0" stroke-width="1.5" stroke-dasharray="7 8" />
+      <g transform="translate(1426 219)">
+        <g style="transform:translate(0px,-83.4px)">
+          <g transform="scale(-1 1)">
+            <g style="transform:rotate(7.58deg)">
+              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <g transform="translate(15.4 0)">
+                <g style="transform:rotate(16.01deg)">
+                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <g transform="translate(15.4 0)">
+                    <g style="transform:rotate(14.32deg)">
+                      <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                      <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <g transform="translate(15.4 0)">
+                        <g style="transform:rotate(10.95deg)">
+                          <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                          <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <g transform="translate(15.4 0)">
+                            <g style="transform:rotate(7.58deg)">
+                              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <g transform="translate(15.4 0)">
+                                <g style="transform:rotate(4.21deg)">
+                                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="scale(1 1)">
+            <g style="transform:rotate(7.58deg)">
+              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <g transform="translate(15.4 0)">
+                <g style="transform:rotate(16.01deg)">
+                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <g transform="translate(15.4 0)">
+                    <g style="transform:rotate(14.32deg)">
+                      <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                      <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <g transform="translate(15.4 0)">
+                        <g style="transform:rotate(10.95deg)">
+                          <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                          <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <g transform="translate(15.4 0)">
+                            <g style="transform:rotate(7.58deg)">
+                              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <g transform="translate(15.4 0)">
+                                <g style="transform:rotate(4.21deg)">
+                                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <circle cx="0" cy="-12" r="16" fill="url(#halo)" stroke="none" />
+          <circle cx="0" cy="-12" r="5" fill="#faf8f2" stroke="#80e6df" stroke-width="2" />
+          <path d="M0 -19V-46 M-6 -40L0 -46L6 -40" fill="none" stroke="#80e6df" stroke-width="3" />
+          <path d="M-25 -32L-18 -44H18L25 -32V-18 M-25 -18V-5H-13 M25 -18V-5H13" fill="none" stroke="#89c5d2" stroke-width="2.4" stroke-dasharray="5 4" />
+        </g>
+      </g>
+      <path d="M1277 170H1320M1308 158L1320 170L1308 182" fill="none" stroke="#79c5ca" stroke-width="4" />
+      <g style="transform:translate(1283px,170px)">
+        <circle cx="0" cy="0" r="14" fill="url(#warm)" stroke="none" />
+        <circle cx="0" cy="0" r="4" fill="#faf8f2" stroke="none" />
+      </g>
+    </g>
+  </g>
+</svg>

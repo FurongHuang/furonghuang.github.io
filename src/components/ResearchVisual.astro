@@ -1,0 +1,138 @@
+---
+import { illustrationFor } from "../data/illustrations";
+
+interface Props {
+  project?: string;
+  image?: string;
+  alt: string;
+  loading?: "eager" | "lazy";
+  position?: string;
+  video?: string;
+}
+
+const { project, image, alt, loading = "lazy", position, video } = Astro.props;
+const scene = illustrationFor(project);
+---
+
+{scene ? (
+  <research-visual>
+    <picture>
+      <source srcset={`/assets/projects/illustrations/${scene.id}-still.svg`} media="not all" />
+      <source srcset={`/assets/projects/illustrations/${scene.id}.svg`} media="not all" />
+      <img src={image} alt={alt || `Figure from ${scene.name}`} data-description={scene.alt} loading={loading} decoding="async" width="1600" height="900" style={position} />
+    </picture>
+    {video && <video src={video} poster={image} controls muted playsinline preload="none" width="1600" height="900" aria-label={`Teaser video for ${scene.name}`}></video>}
+    <button type="button" hidden data-name={scene.name}></button>
+  </research-visual>
+) : video ? (
+  <video src={video} poster={image} controls muted playsinline preload="none" width="1600" height="900" aria-label={alt}></video>
+) : (
+  <img src={image} alt={alt} loading={loading} decoding="async" width="1600" height="900" style={position} />
+)}
+
+<script>
+  // Without JavaScript the original figure or video remains available.
+  class ResearchVisual extends HTMLElement {
+    connectedCallback() {
+      if (this.hasAttribute("data-illustrated")) return;
+      const picture = this.querySelector("picture")!;
+      const [still, animated] = picture.querySelectorAll("source");
+      const image = picture.querySelector("img")!;
+      const video = this.querySelector("video");
+      const button = this.querySelector("button")!;
+      const originalAlt = image.alt;
+
+      const show = (illustration: boolean) => {
+        this.toggleAttribute("data-illustrated", illustration);
+        still.media = illustration ? "(prefers-reduced-motion: reduce)" : "not all";
+        animated.media = illustration ? "all" : "not all";
+        image.alt = illustration ? image.dataset.description! : originalAlt;
+        if (video && illustration) video.pause();
+        const target = illustration ? (video ? "Video" : "Figure") : "Illustration";
+        button.textContent = target;
+        button.setAttribute("aria-label", `Show ${target.toLowerCase()} for ${button.dataset.name}`);
+      };
+
+      button.onclick = () => show(!this.hasAttribute("data-illustrated"));
+      image.onerror = () => {
+        if (!this.hasAttribute("data-illustrated")) return;
+        show(false);
+        button.hidden = true;
+      };
+      show(true);
+      button.hidden = false;
+    }
+  }
+  customElements.define("research-visual", ResearchVisual);
+</script>
+
+<style>
+  research-visual, research-visual picture {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  research-visual {
+    z-index: 2;
+    container-type: size;
+  }
+  research-visual[data-illustrated] {
+    background: #101a2b;
+  }
+  research-visual[data-illustrated] video,
+  research-visual:not([data-illustrated]):has(video) picture {
+    display: none;
+  }
+  research-visual[data-illustrated] picture img {
+    object-fit: contain !important;
+    object-position: center !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+  @container (max-width: 430px) {
+    research-visual[data-illustrated] picture {
+      padding-top: 1rem;
+    }
+  }
+  research-visual button {
+    position: absolute;
+    z-index: 4;
+    inset: .45rem .45rem auto auto;
+    min-height: 30px;
+    padding: .3rem .58rem;
+    border: 1px solid #97d7d999;
+    border-radius: 5px;
+    background: #102337eb;
+    color: #f0fffd;
+    font: 650 .73rem/1.2 "DM Sans", sans-serif;
+    cursor: pointer;
+  }
+  research-visual button:hover, research-visual button:focus-visible {
+    background: #d4fbf7;
+    color: #102337;
+    outline: 2px solid #269794;
+  }
+  /* Leave the top of the original figure or video clear of the switch. */
+  research-visual:not([data-illustrated]):has(button:not([hidden])) {
+    padding-top: 2.4rem;
+  }
+  /* Single-column publication cards need a reserved height on phones. */
+  @media (max-width: 560px) {
+    :global(.publication-list .paper-card.has-thumbnail .paper-visual.has-image:has(research-visual)) {
+      min-height: 0;
+      aspect-ratio: 16 / 9;
+    }
+  }
+  :global(.project-card:has(research-visual)),
+  :global(.benchmark-card:has(research-visual)) {
+    scroll-margin-top: 14rem;
+  }
+  :global(.pillar-feature-visual:has(research-visual) > span) {
+    inset: .45rem auto auto .45rem;
+    z-index: 3;
+  }
+  :global(.benchmark-visual:has(research-visual) > span) {
+    z-index: 3;
+  }
+</style>

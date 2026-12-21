@@ -1,4 +1,5 @@
 ---
+import ResearchVisual from "./ResearchVisual.astro";
 interface ProjectLink { label: string; href: string }
 interface Project {
   id: string;
@@ -20,20 +21,8 @@ const { project } = Astro.props as { project: Project };
 
 <article class="project-card" id={project.id}>
   <div class:list={["project-image", `media-${project.imageFit || "contain"}`]} style={`--media-position: ${project.imagePosition || "50% 50%"}`}>
-    {project.video ? (
-      <video
-        src={project.video}
-        poster={project.image}
-        controls
-        muted
-        playsinline
-        preload="none"
-        width="1600"
-        height="900"
-        aria-label={`Teaser video for ${project.title}`}
-      ></video>
-    ) : project.image ? (
-      <img src={project.image} alt={`Representative result from ${project.title}`} loading="lazy" decoding="async" width="1600" height="900" />
+    {project.image || project.video ? (
+      <ResearchVisual project={project.id} image={project.image} video={project.video} alt={project.video ? `Teaser video for ${project.title}` : `Representative result from ${project.title}`} />
     ) : (
       <div class:list={["project-placeholder", `theme-${project.theme || "teal"}`]} aria-hidden="true">
         <span>{project.visualLabel || project.title.slice(0, 2)}</span>

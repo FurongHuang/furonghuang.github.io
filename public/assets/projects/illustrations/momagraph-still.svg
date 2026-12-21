@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">MomaGraph</title>
+  <desc id="desc">A scene graph links a drawer to its handle and the objects inside it.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#57f5eb" stop-opacity="0.44" />
+      <stop offset="46%" stop-color="#57f5eb" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#57f5eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="cup" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#b35132" stop-opacity="1" />
+      <stop offset="16%" stop-color="#f69041" stop-opacity="1" />
+      <stop offset="32%" stop-color="#ffbd65" stop-opacity="1" />
+      <stop offset="64%" stop-color="#f19039" stop-opacity="1" />
+      <stop offset="100%" stop-color="#bd492d" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="case" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#457792" stop-opacity="1" />
+      <stop offset="100%" stop-color="#102c48" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="panel" x2="13%" y2="100%">
+      <stop offset="0%" stop-color="#417d92" stop-opacity="1" />
+      <stop offset="85%" stop-color="#194458" stop-opacity="1" />
+      <stop offset="100%" stop-color="#18384e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="cerulean" x2="84%" y2="100%">
+      <stop offset="0%" stop-color="#acd6db" stop-opacity="1" />
+      <stop offset="49%" stop-color="#62b7be" stop-opacity="1" />
+      <stop offset="100%" stop-color="#33758e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="lens" x2="24%" y2="100%">
+      <stop offset="0%" stop-color="#23596d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#101e34" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="inside">
+      <path d="M11 100H241V284H11Z" />
+    </clipPath>
+  </defs>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(0 -5)">
+    <g id="momagraph">
+      <ellipse cx="159" cy="269" rx="146" ry="29" fill="url(#shadow)" stroke="none" />
+      <path d="M77,90 134,38 308,38 250,90Z" fill="url(#cerulean)" stroke="#99d9d6" stroke-width="2" />
+      <path d="M250,90 308,38 308,198 250,251Z" fill="url(#case)" stroke="#6190a6" stroke-width="2" />
+      <rect x="77" y="90" width="173" height="161" rx="3" fill="#112d44" stroke="#87ccd1" stroke-width="3" />
+      <rect x="83" y="100" width="160" height="68" rx="3" fill="#091d31" stroke="none" />
+      <rect x="83" y="178" width="160" height="67" rx="4" fill="url(#panel)" stroke="#588ca4" stroke-width="1.8" />
+      <g transform="translate(163 206)">
+        <rect x="-42" y="-4" width="84" height="16" rx="5" fill="#102b40" stroke="none" />
+        <rect x="-39" y="-5" width="78" height="12" rx="5" fill="url(#metal)" stroke="#aad3d8" stroke-width="1.2" />
+        <line x1="-30" y1="1" x2="29" y2="1" stroke="#22556a" stroke-width="2.5" />
+      </g>
+      <path d="M86 94H242" fill="none" stroke="#faf8f2" stroke-width="2" />
+      <g clip-path="url(#inside)">
+        <g style="transform:translate(-50px,60px)">
+          <path d="M87,100 240,100 290,40 136,40Z" fill="#10273a" stroke="#91bec8" stroke-width="2" />
+          <path d="M87,100 136,40 136,99 87,165Z" fill="#326879" stroke="#8ec1c8" stroke-width="2" />
+          <path d="M87,160 170,66 288,66 240,160Z" fill="#274d61" stroke="none" />
+          <g transform="translate(178 76) scale(0.9)">
+            <path d="M22 -9 C46 -26 48 13 21 13" fill="none" stroke="#f38742" stroke-width="8" />
+            <path d="M23 -10 C46 -27 47 10 22 12" fill="none" stroke="#ffd885" stroke-width="2" />
+            <path d="M-23 -15 L-20 14 C-20 25 20 25 20 14 L23 -15Z" fill="url(#cup)" stroke="#ffd893" stroke-width="1.6" />
+            <ellipse cx="0" cy="-15" rx="23" ry="7.2" fill="#924529" stroke="#fff0ac" stroke-width="2.6" />
+            <ellipse cx="0" cy="-14" rx="18" ry="4.4" fill="#53362a" stroke="none" />
+            <path d="M-20 5Q0 14 20 5" fill="none" stroke="#ffefbd" stroke-width="3" />
+          </g>
+          <path d="M240,100 290,40 290,102 240,165Z" fill="url(#case)" stroke="#77acbb" stroke-width="2" />
+          <rect x="83" y="100" width="160" height="68" rx="4" fill="url(#panel)" stroke="#91d2d3" stroke-width="2" />
+          <line x1="88" y1="102" x2="238" y2="102" stroke="#faf8f2" stroke-width="1.5" />
+          <g transform="translate(163 132)">
+            <rect x="-42" y="-4" width="84" height="16" rx="5" fill="#102b40" stroke="none" />
+            <rect x="-39" y="-5" width="78" height="12" rx="5" fill="url(#metal)" stroke="#aad3d8" stroke-width="1.2" />
+            <line x1="-30" y1="1" x2="29" y2="1" stroke="#22556a" stroke-width="2.5" />
+          </g>
+        </g>
+      </g>
+      <g style="opacity:1">
+        <path d="M114 193 Q278 211 354 242" fill="none" stroke="#102339" stroke-width="4.5" />
+        <path d="M114 193 Q278 211 354 242" fill="none" stroke="#80e6df" stroke-width="2.4" stroke-dasharray="6 7" />
+        <path d="M188 169 Q330 177 395 154" fill="none" stroke="#102339" stroke-width="4.5" />
+        <path d="M188 169 Q330 177 395 154" fill="none" stroke="#80e6df" stroke-width="2.4" stroke-dasharray="6 7" />
+        <path d="M129 130 C215 85 270 71 345 65" fill="none" stroke="#102339" stroke-width="4.5" />
+        <path d="M129 130 C215 85 270 71 345 65" fill="none" stroke="#80e6df" stroke-width="2.4" stroke-dasharray="6 7" />
+        <circle cx="114" cy="193" r="13" fill="url(#halo)" stroke="none" />
+        <circle cx="114" cy="193" r="5" fill="#80e6df" stroke="#faf8f2" stroke-width="1.6" />
+        <circle cx="129" cy="130" r="13" fill="url(#halo)" stroke="none" />
+        <circle cx="129" cy="130" r="5" fill="#ffbc69" stroke="#faf8f2" stroke-width="1.6" />
+        <circle cx="188" cy="169" r="13" fill="url(#halo)" stroke="none" />
+        <circle cx="188" cy="169" r="5" fill="#80e6df" stroke="#faf8f2" stroke-width="1.6" />
+        <path d="M376 65 L427 154 L386 242" fill="none" stroke="#73bdc3" stroke-width="4" />
+        <path d="M376 65 L427 154 L386 242" fill="none" stroke="#ffbc69" stroke-width="4.5" stroke-dasharray="24 221" style="stroke-dashoffset:67.38" />
+        <g transform="translate(376 65)">
+          <circle cx="0" cy="0" r="52" fill="url(#halo)" stroke="none" />
+          <circle cx="0" cy="0" r="36" fill="#0e253a" stroke="#ffbc69" stroke-width="2.7" />
+          <circle cx="0" cy="0" r="30" fill="url(#lens)" stroke="none" />
+          <g transform="translate(-3 0) scale(0.61)">
+            <path d="M22 -9 C46 -26 48 13 21 13" fill="none" stroke="#f38742" stroke-width="8" />
+            <path d="M23 -10 C46 -27 47 10 22 12" fill="none" stroke="#ffd885" stroke-width="2" />
+            <path d="M-23 -15 L-20 14 C-20 25 20 25 20 14 L23 -15Z" fill="url(#cup)" stroke="#ffd893" stroke-width="1.6" />
+            <ellipse cx="0" cy="-15" rx="23" ry="7.2" fill="#924529" stroke="#fff0ac" stroke-width="2.6" />
+            <ellipse cx="0" cy="-14" rx="18" ry="4.4" fill="#53362a" stroke="none" />
+            <path d="M-20 5Q0 14 20 5" fill="none" stroke="#ffefbd" stroke-width="3" />
+          </g>
+        </g>
+      </g>
+      <g transform="translate(427 154)">
+        <circle cx="0" cy="0" r="52" fill="url(#halo)" stroke="none" />
+        <circle cx="0" cy="0" r="36" fill="#0e253a" stroke="#80e6df" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="30" fill="url(#lens)" stroke="none" />
+        <path d="M-21,-6 -10,-18 21,-18 11,-6Z" fill="#153246" stroke="#aaf4ee" stroke-width="1.7" />
+        <path d="M11,-6 21,-18 21,5 11,16Z" fill="#236875" stroke="#83cec8" stroke-width="1.5" />
+        <rect x="-21" y="-6" width="32" height="22" rx="2" fill="#4a96ad" stroke="#a8e6eb" stroke-width="2" />
+        <line x1="-12" y1="3" x2="1" y2="3" stroke="#faf8f2" stroke-width="4" />
+      </g>
+      <g transform="translate(386 242)">
+        <circle cx="0" cy="0" r="52" fill="url(#halo)" stroke="none" />
+        <circle cx="0" cy="0" r="36" fill="#0e253a" stroke="#80e6df" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="30" fill="url(#lens)" stroke="none" />
+        <g transform="scale(.55)">
+          <g transform="translate(0 0)">
+            <rect x="-42" y="-4" width="84" height="16" rx="5" fill="#102b40" stroke="none" />
+            <rect x="-39" y="-5" width="78" height="12" rx="5" fill="url(#metal)" stroke="#aad3d8" stroke-width="1.2" />
+            <line x1="-30" y1="1" x2="29" y2="1" stroke="#22556a" stroke-width="2.5" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 ---
+import ResearchVisual from "./ResearchVisual.astro";
 import { classifyPublication, pillarMeta, publicationSocialLinksByTitle, publicationThumbnailByTitle } from "../data/research";
 
 interface Link {
@@ -118,9 +119,9 @@ const bibtex = `@${entryType}{${citationKey},\n${bibtexBody}\n}`;
   <div
     class:list={["paper-visual", `fit-${thumbnailFit}`, { "has-image": Boolean(thumbnail) }]}
     style={thumbnail ? `--paper-thumbnail: url('${thumbnail}')` : undefined}
-    aria-hidden="true"
+    aria-hidden={thumbnail ? undefined : "true"}
   >
-    {thumbnail ? <img src={thumbnail} alt="" loading={eagerImage ? "eager" : "lazy"} decoding="async" width="1600" height="900" /> : <><span>{String(paper.year || "—").slice(-2)}</span><i></i><i></i><i></i></>}
+    {thumbnail ? <ResearchVisual project={paper.identifiers?.arxiv} image={thumbnail} alt="" loading={eagerImage ? "eager" : "lazy"} /> : <><span>{String(paper.year || "—").slice(-2)}</span><i></i><i></i><i></i></>}
   </div>
   <div class="paper-body">
     <div class="paper-meta">

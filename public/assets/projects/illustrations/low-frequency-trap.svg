@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">The Low-Frequency Trap</title>
+  <desc id="desc">A timeline tracks each time a moving ball hits a wall.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop offset="0%" stop-color="#ffbc69" stop-opacity="0.5" />
+      <stop offset="46%" stop-color="#ffbc69" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#ffbc69" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="joint" x2="33%" y2="100%">
+      <stop offset="0%" stop-color="#487187" stop-opacity="1" />
+      <stop offset="46%" stop-color="#1b354d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b1323" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="rim" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#eafff7" stop-opacity="1" />
+      <stop offset="40%" stop-color="#76ece2" stop-opacity="1" />
+      <stop offset="100%" stop-color="#32899c" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <radialGradient id="amberball" cx="32%" cy="24%" r="80%">
+      <stop stop-color="#fff5c8" />
+      <stop offset=".38" stop-color="#ffd17a" />
+      <stop offset=".75" stop-color="#fa8c35" />
+      <stop offset="1" stop-color="#be4f30" />
+    </radialGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: no-preference){
+.m20{animation:m20 9s linear infinite}@keyframes m20{0%{stroke-dashoffset:1071.98}100%{stroke-dashoffset:0}}
+.m21{animation:m21 9s linear infinite}@keyframes m21{0%{opacity:0}3%{opacity:1}95%{opacity:1}100%{opacity:0}}
+.m22{animation:m22 9s linear infinite}@keyframes m22{0%{opacity:0}7.03%{opacity:0}8.33%{opacity:1}14.83%{opacity:0}100%{opacity:0}}
+.m23{animation:m23 9s linear infinite}@keyframes m23{0%{opacity:0}8.23%{opacity:0}8.33%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m24{animation:m24 9s linear infinite}@keyframes m24{0%{opacity:0}23.7%{opacity:0}25%{opacity:1}31.5%{opacity:0}100%{opacity:0}}
+.m25{animation:m25 9s linear infinite}@keyframes m25{0%{opacity:0}24.9%{opacity:0}25%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m26{animation:m26 9s linear infinite}@keyframes m26{0%{opacity:0}32.03%{opacity:0}33.33%{opacity:1}39.83%{opacity:0}100%{opacity:0}}
+.m27{animation:m27 9s linear infinite}@keyframes m27{0%{opacity:0}33.23%{opacity:0}33.33%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m28{animation:m28 9s linear infinite}@keyframes m28{0%{opacity:0}40.37%{opacity:0}41.67%{opacity:1}48.17%{opacity:0}100%{opacity:0}}
+.m29{animation:m29 9s linear infinite}@keyframes m29{0%{opacity:0}41.57%{opacity:0}41.67%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m30{animation:m30 9s linear infinite}@keyframes m30{0%{opacity:0}57.03%{opacity:0}58.33%{opacity:1}64.83%{opacity:0}100%{opacity:0}}
+.m31{animation:m31 9s linear infinite}@keyframes m31{0%{opacity:0}58.23%{opacity:0}58.33%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m32{animation:m32 9s linear infinite}@keyframes m32{0%{opacity:0}73.7%{opacity:0}75%{opacity:1}81.5%{opacity:0}100%{opacity:0}}
+.m33{animation:m33 9s linear infinite}@keyframes m33{0%{opacity:0}74.9%{opacity:0}75%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m34{animation:m34 9s linear infinite}@keyframes m34{0%{opacity:0}82.03%{opacity:0}83.33%{opacity:1}89.83%{opacity:0}100%{opacity:0}}
+.m35{animation:m35 9s linear infinite}@keyframes m35{0%{opacity:0}83.23%{opacity:0}83.33%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m36{animation:m36 9s linear infinite}@keyframes m36{0%{opacity:0}90.37%{opacity:0}91.67%{opacity:1}98.17%{opacity:0}100%{opacity:0}}
+.m37{animation:m37 9s linear infinite}@keyframes m37{0%{opacity:0}91.57%{opacity:0}91.67%{opacity:1}96.8%{opacity:1}100%{opacity:0}}
+.m38{animation:m38 9s linear infinite}@keyframes m38{0%{transform:translate(1236.67px,129px)}8.33%{transform:translate(1300px,192px)}25%{transform:translate(1426.67px,66px)}33.33%{transform:translate(1490px,129px)}41.67%{transform:translate(1426.67px,192px)}58.33%{transform:translate(1300px,66px)}75%{transform:translate(1173.33px,192px)}83.33%{transform:translate(1110px,129px)}91.67%{transform:translate(1173.33px,66px)}100%{transform:translate(1236.67px,129px)}}
+.m39{animation:m39 9s linear infinite}@keyframes m39{0%{transform:translate(1096px,0px)}100%{transform:translate(1504px,0px)}}
+.m40{animation:m40 9s linear infinite}@keyframes m40{0%{opacity:0}2%{opacity:1}97%{opacity:1}100%{opacity:0}}
+}</style>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-1040 -5)">
+    <g id="event-trace">
+      <ellipse cx="1300" cy="224" rx="226" ry="26" fill="url(#shadow)" stroke="none" />
+      <rect x="1085" y="41" width="430" height="179" rx="20" fill="#17384d" stroke="#5593ab" stroke-width="2" />
+      <rect x="1095" y="51" width="410" height="156" rx="13" fill="url(#joint)" stroke="url(#rim)" stroke-width="3.4" />
+      <line x1="1125" y1="55" x2="1125" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1174" y1="55" x2="1174" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1223" y1="55" x2="1223" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1272" y1="55" x2="1272" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1321" y1="55" x2="1321" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1370" y1="55" x2="1370" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1419" y1="55" x2="1419" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1468" y1="55" x2="1468" y2="203" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1099" y1="74" x2="1501" y2="74" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1099" y1="110" x2="1501" y2="110" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1099" y1="146" x2="1501" y2="146" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <line x1="1099" y1="182" x2="1501" y2="182" stroke="#5d899f" stroke-width="0.9" opacity=".29" />
+      <path d="M1236.67,129 1300,192 1426.67,66 1490,129 1426.67,192 1300,66 1173.33,192 1110,129 1173.33,66 1236.67,129" fill="none" stroke="#87babe" stroke-width="2" stroke-dasharray="5 9" opacity=".66" />
+      <g class="m21" style="opacity:1">
+        <path d="M1236.67,129 1300,192 1426.67,66 1490,129 1426.67,192 1300,66 1173.33,192 1110,129 1173.33,66 1236.67,129" fill="none" stroke="#80e6df" stroke-width="2.7" stroke-dasharray="1071.98 1071.98" class="m20" style="stroke-dashoffset:578.87" />
+      </g>
+      <line x1="1096" y1="259" x2="1504" y2="259" stroke="#336679" stroke-width="4" />
+      <line x1="1096" y1="270" x2="1096" y2="280" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1116.4" y1="270" x2="1116.4" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1136.8" y1="270" x2="1136.8" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1157.2" y1="270" x2="1157.2" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1177.6" y1="270" x2="1177.6" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1198" y1="270" x2="1198" y2="280" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1218.4" y1="270" x2="1218.4" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1238.8" y1="270" x2="1238.8" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1259.2" y1="270" x2="1259.2" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1279.6" y1="270" x2="1279.6" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1300" y1="270" x2="1300" y2="280" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1320.4" y1="270" x2="1320.4" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1340.8" y1="270" x2="1340.8" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1361.2" y1="270" x2="1361.2" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1381.6" y1="270" x2="1381.6" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1402" y1="270" x2="1402" y2="280" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1422.4" y1="270" x2="1422.4" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1442.8" y1="270" x2="1442.8" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1463.2" y1="270" x2="1463.2" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1483.6" y1="270" x2="1483.6" y2="274" stroke="#4c7f93" stroke-width="1.8" />
+      <line x1="1504" y1="270" x2="1504" y2="280" stroke="#4c7f93" stroke-width="1.8" />
+      <g class="m22" style="opacity:0">
+        <circle cx="1300" cy="207" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1300" cy="207" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1130" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1130" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m23" style="opacity:1">
+        <circle cx="1130" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1300" cy="207" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m24" style="opacity:0">
+        <circle cx="1426.67" cy="51" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1426.67" cy="51" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1198" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1198" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m25" style="opacity:1">
+        <circle cx="1198" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1426.67" cy="51" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m26" style="opacity:0">
+        <circle cx="1505" cy="129" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1505" cy="129" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1232" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1232" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m27" style="opacity:1">
+        <circle cx="1232" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1505" cy="129" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m28" style="opacity:0.33">
+        <circle cx="1426.67" cy="207" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1426.67" cy="207" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1266" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1266" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m29" style="opacity:1">
+        <circle cx="1266" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1426.67" cy="207" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m30" style="opacity:0">
+        <circle cx="1300" cy="51" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1300" cy="51" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1334" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1334" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m31" style="opacity:0">
+        <circle cx="1334" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1300" cy="51" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m32" style="opacity:0">
+        <circle cx="1173.33" cy="207" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1173.33" cy="207" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1402" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1402" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m33" style="opacity:0">
+        <circle cx="1402" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1173.33" cy="207" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m34" style="opacity:0">
+        <circle cx="1095" cy="129" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1095" cy="129" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1436" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1436" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m35" style="opacity:0">
+        <circle cx="1436" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1095" cy="129" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m36" style="opacity:0">
+        <circle cx="1173.33" cy="51" r="38" fill="url(#warm)" stroke="none" />
+        <circle cx="1173.33" cy="51" r="10" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+        <circle cx="1470" cy="259" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+      <circle cx="1470" cy="259" r="6" fill="#17334a" stroke="#679aab" stroke-width="2" />
+      <g class="m37" style="opacity:0">
+        <circle cx="1470" cy="259" r="6.8" fill="#ffbc69" stroke="#ffedc3" stroke-width="2" />
+        <circle cx="1173.33" cy="51" r="4.4" fill="#ffbc69" stroke="#ffedc3" stroke-width="1.8" />
+      </g>
+      <g class="m38" style="transform:translate(1393.73px,159.24px)">
+        <circle cx="0" cy="0" r="36" fill="url(#warm)" stroke="none" />
+        <circle cx="0" cy="0" r="15" fill="url(#amberball)" stroke="#ffeaad" stroke-width="2.1" />
+        <ellipse cx="-4" cy="-6" rx="4" ry="3" fill="#faf8f2" stroke="none" />
+      </g>
+      <g class="m40" style="opacity:1">
+        <g class="m39" style="transform:translate(1283.68px,0px)">
+          <path d="M0 237v32" fill="none" stroke="#faf8f2" stroke-width="2.5" />
+          <path d="M-6,235 6,235 0,243Z" fill="#faf8f2" stroke="none" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

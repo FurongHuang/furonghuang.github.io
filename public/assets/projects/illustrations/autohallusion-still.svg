@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">AutoHallusion</title>
+  <desc id="desc">Two versions of a scene with a teapot differ in whether a cup is present.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shield" x2="25%" y2="100%">
+      <stop offset="0%" stop-color="#246277" stop-opacity="1" />
+      <stop offset="62%" stop-color="#11354e" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b2239" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="cup" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#b35132" stop-opacity="1" />
+      <stop offset="16%" stop-color="#f69041" stop-opacity="1" />
+      <stop offset="32%" stop-color="#ffbd65" stop-opacity="1" />
+      <stop offset="64%" stop-color="#f19039" stop-opacity="1" />
+      <stop offset="100%" stop-color="#bd492d" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="azure" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#145570" stop-opacity="1" />
+      <stop offset="20%" stop-color="#30a8b5" stop-opacity="1" />
+      <stop offset="48%" stop-color="#7de9d1" stop-opacity="1" />
+      <stop offset="84%" stop-color="#25989f" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0e5376" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="ember" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#f0a24e" stop-opacity="1" />
+      <stop offset="30%" stop-color="#ffca79" stop-opacity="1" />
+      <stop offset="65%" stop-color="#f28439" stop-opacity="1" />
+      <stop offset="100%" stop-color="#bd4429" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="porcelain" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#78b0b3" stop-opacity="1" />
+      <stop offset="25%" stop-color="#ffffeb" stop-opacity="1" />
+      <stop offset="60%" stop-color="#e4f8e5" stop-opacity="1" />
+      <stop offset="100%" stop-color="#6c9aa3" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="table" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#304861" stop-opacity="0" />
+      <stop offset="15%" stop-color="#304861" stop-opacity="1" />
+      <stop offset="85%" stop-color="#304861" stop-opacity="1" />
+      <stop offset="100%" stop-color="#304861" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-520 -5)">
+    <g id="autohallusion-cup">
+      <rect x="577" y="40" width="406" height="214" rx="23" fill="url(#shield)" stroke="#396d80" stroke-width="2.5" />
+      <rect x="591" y="53" width="378" height="188" rx="14" fill="none" stroke="#3d8190" stroke-width="1.2" />
+      <ellipse cx="785" cy="194" rx="209" ry="124" fill="url(#mist)" stroke="none" />
+      <path d="M590 178H969L1010 259Q1017 272 1001 272H558Q540 272 548 257Z" fill="url(#table)" stroke="none" />
+      <line x1="580" y1="178" x2="983" y2="178" stroke="#3d8190" stroke-width="2" />
+      <ellipse cx="694" cy="229" rx="123" ry="27" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="885" cy="241" rx="99" ry="29" fill="url(#shadow)" stroke="none" />
+      <path d="M638 129C559 91 556 205 650 198" fill="none" stroke="#f4b462" stroke-width="19" />
+      <path d="M638 128C561 97 559 197 650 196" fill="none" stroke="#b4522e" stroke-width="8" />
+      <path d="M751 148Q778 157 810 109L826 114Q805 187 764 192Z" fill="url(#ember)" stroke="#ffd796" stroke-width="2.2" />
+      <path d="M808 108L827 113" fill="none" stroke="#ffde91" stroke-width="6" />
+      <path d="M643 108C597 132 598 201 650 220Q687 235 738 220C779 202 796 136 744 108Z" fill="url(#cup)" stroke="#ffcc81" stroke-width="2.4" />
+      <path d="M612 154Q691 178 774 154L770 174Q697 197 616 175Z" fill="#235368" stroke="#ffe6b4" stroke-width="2.3" />
+      <path d="M650 220Q698 232 740 220" fill="none" stroke="#fdc574" stroke-width="5" />
+      <ellipse cx="694" cy="109" rx="57" ry="10" fill="#c56331" stroke="#ffc574" stroke-width="2" />
+      <path d="M636 105Q691 58 752 105Q692 121 636 105Z" fill="url(#ember)" stroke="#ffd896" stroke-width="2.5" />
+      <circle cx="694" cy="80" r="10" fill="url(#azure)" stroke="#abebd8" stroke-width="2.4" />
+      <path d="M625,166.55 630,161.55 635,166.55 630,171.55Z" fill="#ffdf8b" stroke="none" />
+      <path d="M646,171.8 651,166.8 656,171.8 651,176.8Z" fill="#ffdf8b" stroke="none" />
+      <path d="M667,174.95 672,169.95 677,174.95 672,179.95Z" fill="#ffdf8b" stroke="none" />
+      <path d="M688,176 693,171 698,176 693,181Z" fill="#ffdf8b" stroke="none" />
+      <path d="M709,174.95 714,169.95 719,174.95 714,179.95Z" fill="#ffdf8b" stroke="none" />
+      <path d="M730,171.8 735,166.8 740,171.8 735,176.8Z" fill="#ffdf8b" stroke="none" />
+      <path d="M751,166.55 756,161.55 761,166.55 756,171.55Z" fill="#ffdf8b" stroke="none" />
+      <ellipse cx="889" cy="234" rx="84" ry="18" fill="url(#metal)" stroke="#afeeea" stroke-width="2.4" />
+      <ellipse cx="889" cy="229" rx="82" ry="17" fill="url(#porcelain)" stroke="#fffce7" stroke-width="2" />
+      <ellipse cx="889" cy="229" rx="66" ry="12" fill="none" stroke="#48a2a8" stroke-width="3" />
+      <ellipse cx="889" cy="229" rx="36" ry="7" fill="#98c1c4" stroke="none" />
+      <g style="opacity:0">
+        <ellipse cx="889" cy="228" rx="54" ry="9" fill="url(#shadow)" stroke="none" />
+        <path d="M936 168C981 155 975 207 924 203" fill="none" stroke="#cef3e5" stroke-width="11" />
+        <path d="M837 163Q837 225 877 227L901 227Q940 221 940 163Z" fill="url(#porcelain)" stroke="#ffe9bd" stroke-width="2.4" />
+        <path d="M839 179Q889 196 938 179L934 194Q888 207 843 194Z" fill="#22747e" stroke="#79c1bb" stroke-width="2" />
+        <ellipse cx="889" cy="163" rx="52" ry="13" fill="#844222" stroke="#f1f6da" stroke-width="4" />
+        <ellipse cx="889" cy="164" rx="44" ry="8" fill="#b86533" stroke="none" />
+        <path d="M857 164Q865 159 892 160" fill="none" stroke="#ffbd75" stroke-width="2.2" />
+        <path d="M875 149C859 126 897 126 874 100" fill="none" stroke="#ccf6ea" stroke-width="3.1" stroke-dasharray="24 80" style="stroke-dashoffset:-27.04" />
+        <path d="M898 149C882 126 920 126 897 100" fill="none" stroke="#ccf6ea" stroke-width="3.1" stroke-dasharray="24 80" style="stroke-dashoffset:30.16" />
+      </g>
+      <g style="opacity:1">
+        <path d="M829 146v-15h20M952 146v-15h-17M829 201v15h20M952 201v15h-17" fill="none" stroke="#ffbc69" stroke-width="4" />
+        <path d="M872 161C872 138 908 139 905 159C903 171 888 168 889 183" fill="none" stroke="#faf8f2" stroke-width="7" />
+        <circle cx="889" cy="198" r="4.6" fill="#faf8f2" stroke="none" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">TraceVLA</title>
+  <desc id="desc">Colored trails show the recent paths of points in a robot’s view.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shell" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf0" stop-opacity="1" />
+      <stop offset="48%" stop-color="#e4e9e4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7590a4" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="lens" x2="24%" y2="100%">
+      <stop offset="0%" stop-color="#23596d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#101e34" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-520 -5)">
+    <g id="tracevla">
+      <rect x="566" y="39" width="428" height="235" rx="19" fill="url(#lens)" stroke="#619ba8" stroke-width="2.5" />
+      <rect x="575" y="48" width="410" height="217" rx="12" fill="#112e44" stroke="#284e64" stroke-width="2" />
+      <path d="M576 161 H984 V250 Q984 264 970 264 H590 Q576 264 576 250Z" fill="#164457" stroke="none" />
+      <line x1="576" y1="161" x2="984" y2="161" stroke="#3b7e91" stroke-width="2" />
+      <line x1="586" y1="255" x2="630" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="634" y1="255" x2="667" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="682" y1="255" x2="704" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="730" y1="255" x2="741" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="778" y1="255" x2="778" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="826" y1="255" x2="815" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="874" y1="255" x2="852" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="922" y1="255" x2="889" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="970" y1="255" x2="926" y2="162" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="578" y1="174" x2="981" y2="174" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="578" y1="194" x2="981" y2="194" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="578" y1="224" x2="981" y2="224" stroke="#2b586b" stroke-width="1.5" />
+      <line x1="578" y1="253" x2="981" y2="253" stroke="#2b586b" stroke-width="1.5" />
+      <ellipse cx="641" cy="233" rx="51" ry="16" fill="#112b42" stroke="#4f9ca8" stroke-width="2" />
+      <ellipse cx="641" cy="232" rx="41" ry="11" fill="#1b4052" stroke="#8ec8c7" stroke-width="1.5" stroke-dasharray="5 6" />
+      <ellipse cx="913" cy="233" rx="51" ry="16" fill="#112b42" stroke="#4f9ca8" stroke-width="2" />
+      <ellipse cx="913" cy="232" rx="41" ry="11" fill="#1b4052" stroke="#8ec8c7" stroke-width="1.5" stroke-dasharray="5 6" />
+      <path d="M587 81V60H608" fill="none" stroke="#80e6df" stroke-width="3" />
+      <path d="M973 81V60H952" fill="none" stroke="#80e6df" stroke-width="3" />
+      <path d="M587 230V251H608" fill="none" stroke="#80e6df" stroke-width="3" />
+      <path d="M973 230V251H952" fill="none" stroke="#80e6df" stroke-width="3" />
+      <g style="opacity:1">
+        <path d="M623,184 630.16,178.1 637.32,172.52 644.47,167.24 651.63,162.27 658.79,157.61 665.95,153.27 673.11,149.23 680.26,145.51 687.42,142.09 694.58,138.99 701.74,136.19 708.89,133.71 716.05,131.53 723.21,129.67 730.37,128.11 737.53,126.87 744.68,125.94 751.84,125.31 759,125 766.16,125 773.32,125.3 780.47,125.92 787.63,126.85 794.79,128.09 801.95,129.64 809.11,131.5 816.26,133.66 823.42,136.14 830.58,138.93 837.74,142.03 844.89,145.44 852.05,149.16 859.21,153.19 866.37,157.53 873.53,162.19 880.68,167.15 887.84,172.42 895,178" fill="none" stroke="#7affdb" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:19.5" />
+      </g>
+      <g style="opacity:0">
+        <path d="M895,178 887.84,172.42 880.68,167.15 873.53,162.19 866.37,157.53 859.21,153.19 852.05,149.16 844.89,145.44 837.74,142.03 830.58,138.93 823.42,136.14 816.26,133.66 809.11,131.5 801.95,129.64 794.79,128.09 787.63,126.85 780.47,125.92 773.32,125.3 766.16,125 759,125 751.84,125.31 744.68,125.94 737.53,126.87 730.37,128.11 723.21,129.67 716.05,131.53 708.89,133.71 701.74,136.19 694.58,138.99 687.42,142.09 680.26,145.51 673.11,149.23 665.95,153.27 658.79,157.61 651.63,162.27 644.47,167.24 637.32,172.52 630.16,178.1 623,184" fill="none" stroke="#7affdb" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:280.73" />
+      </g>
+      <g style="opacity:1">
+        <path d="M659,184 666.16,178.1 673.32,172.52 680.47,167.24 687.63,162.27 694.79,157.61 701.95,153.27 709.11,149.23 716.26,145.51 723.42,142.09 730.58,138.99 737.74,136.19 744.89,133.71 752.05,131.53 759.21,129.67 766.37,128.11 773.53,126.87 780.68,125.94 787.84,125.31 795,125 802.16,125 809.32,125.3 816.47,125.92 823.63,126.85 830.79,128.09 837.95,129.64 845.11,131.5 852.26,133.66 859.42,136.14 866.58,138.93 873.74,142.03 880.89,145.44 888.05,149.16 895.21,153.19 902.37,157.53 909.53,162.19 916.68,167.15 923.84,172.42 931,178" fill="none" stroke="#ffbb61" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:19.5" />
+      </g>
+      <g style="opacity:0">
+        <path d="M931,178 923.84,172.42 916.68,167.15 909.53,162.19 902.37,157.53 895.21,153.19 888.05,149.16 880.89,145.44 873.74,142.03 866.58,138.93 859.42,136.14 852.26,133.66 845.11,131.5 837.95,129.64 830.79,128.09 823.63,126.85 816.47,125.92 809.32,125.3 802.16,125 795,125 787.84,125.31 780.68,125.94 773.53,126.87 766.37,128.11 759.21,129.67 752.05,131.53 744.89,133.71 737.74,136.19 730.58,138.99 723.42,142.09 716.26,145.51 709.11,149.23 701.95,153.27 694.79,157.61 687.63,162.27 680.47,167.24 673.32,172.52 666.16,178.1 659,184" fill="none" stroke="#ffbb61" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:280.73" />
+      </g>
+      <g style="opacity:1">
+        <path d="M641,219 648.16,213.1 655.32,207.52 662.47,202.24 669.63,197.27 676.79,192.61 683.95,188.27 691.11,184.23 698.26,180.51 705.42,177.09 712.58,173.99 719.74,171.19 726.89,168.71 734.05,166.53 741.21,164.67 748.37,163.11 755.53,161.87 762.68,160.94 769.84,160.31 777,160 784.16,160 791.32,160.3 798.47,160.92 805.63,161.85 812.79,163.09 819.95,164.64 827.11,166.5 834.26,168.66 841.42,171.14 848.58,173.93 855.74,177.03 862.89,180.44 870.05,184.16 877.21,188.19 884.37,192.53 891.53,197.19 898.68,202.15 905.84,207.42 913,213" fill="none" stroke="#eceae0" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:19.5" />
+      </g>
+      <g style="opacity:0">
+        <path d="M913,213 905.84,207.42 898.68,202.15 891.53,197.19 884.37,192.53 877.21,188.19 870.05,184.16 862.89,180.44 855.74,177.03 848.58,173.93 841.42,171.14 834.26,168.66 827.11,166.5 819.95,164.64 812.79,163.09 805.63,161.85 798.47,160.92 791.32,160.3 784.16,160 777,160 769.84,160.31 762.68,160.94 755.53,161.87 748.37,163.11 741.21,164.67 734.05,166.53 726.89,168.71 719.74,171.19 712.58,173.99 705.42,177.09 698.26,180.51 691.11,184.23 683.95,188.27 676.79,192.61 669.63,197.27 662.47,202.24 655.32,207.52 648.16,213.1 641,219" fill="none" stroke="#eceae0" stroke-width="3.1" stroke-dasharray="300.23 302.23" style="stroke-dashoffset:280.73" />
+      </g>
+      <g style="transform:translate(897.42px,191.25px)">
+        <g transform="translate(0 -56)">
+          <rect x="-28" y="-45" width="56" height="50" rx="7" fill="url(#metal)" stroke="#d4ebe5" stroke-width="2" />
+          <rect x="-30" y="-33" width="60" height="7" rx="3" fill="#183548" stroke="#80e6df" stroke-width="1.2" />
+          <rect x="-22" y="-20" width="44" height="8" rx="2" fill="#0d2c44" stroke="none" />
+          <path d="M-21,3 -6,3 -15,21 -15,40 -25,40 -25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+          <path d="M21,3 6,3 15,21 15,40 25,40 25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+          <rect x="-24" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+          <rect x="13" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+          <circle cx="-18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+          <line x1="-19.4" y1="-2.5" x2="-16.6" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+          <circle cx="18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+          <line x1="16.6" y1="-2.5" x2="19.4" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+        </g>
+        <path d="M-30,-14 0,-28 30,-14 0,1Z" fill="#ffca74" stroke="#ffe3a2" stroke-width="2" />
+        <path d="M-30,-14 0,1 0,33 -30,17Z" fill="#f07a34" stroke="#ffc86d" stroke-width="2" />
+        <path d="M30,-14 0,1 0,33 30,17Z" fill="#af482e" stroke="#f69946" stroke-width="2" />
+        <path d="M-7,-10 -1,-13 7,-9 1,-6Z" fill="#fff6dc" stroke="none" />
+        <line x1="-17" y1="5" x2="-11" y2="8" stroke="#ffe5a3" stroke-width="4" />
+      </g>
+      <g style="transform:translate(879.42px,166.25px)">
+        <circle cx="0" cy="0" r="12" fill="url(#shadow)" stroke="none" />
+        <circle cx="0" cy="0" r="5.3" fill="#152c45" stroke="#7affdb" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="1.6" fill="#faf8f2" stroke="none" />
+      </g>
+      <g style="transform:translate(915.42px,166.25px)">
+        <circle cx="0" cy="0" r="12" fill="url(#shadow)" stroke="none" />
+        <circle cx="0" cy="0" r="5.3" fill="#152c45" stroke="#ffbb61" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="1.6" fill="#faf8f2" stroke="none" />
+      </g>
+      <g style="transform:translate(897.42px,201.25px)">
+        <circle cx="0" cy="0" r="12" fill="url(#shadow)" stroke="none" />
+        <circle cx="0" cy="0" r="5.3" fill="#152c45" stroke="#eceae0" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="1.6" fill="#faf8f2" stroke="none" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">AuRA</title>
+  <desc id="desc">A digital model reproduces how a flexible object bends as a robot lifts it.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#57f5eb" stop-opacity="0.44" />
+      <stop offset="46%" stop-color="#57f5eb" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#57f5eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop offset="0%" stop-color="#ffbc69" stop-opacity="0.5" />
+      <stop offset="46%" stop-color="#ffbc69" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#ffbc69" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shell" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf0" stop-opacity="1" />
+      <stop offset="48%" stop-color="#e4e9e4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7590a4" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="silk" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#ffdb88" stop-opacity="1" />
+      <stop offset="20%" stop-color="#f28a49" stop-opacity="1" />
+      <stop offset="84%" stop-color="#c94e30" stop-opacity="1" />
+      <stop offset="100%" stop-color="#832c25" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: no-preference){
+.m19{animation:m19 9s linear infinite}@keyframes m19{0%{transform:translate(0px,0px)}2.63%{transform:translate(0px,0px)}5.26%{transform:translate(0px,0px)}7.89%{transform:translate(0px,-0.68px)}10.53%{transform:translate(0px,-3.81px)}13.16%{transform:translate(0px,-9.35px)}15.79%{transform:translate(0px,-16.99px)}18.42%{transform:translate(0px,-26.34px)}21.05%{transform:translate(0px,-36.91px)}23.68%{transform:translate(0px,-48.14px)}26.32%{transform:translate(0px,-59.44px)}28.95%{transform:translate(0px,-70.21px)}31.58%{transform:translate(0px,-79.9px)}34.21%{transform:translate(0px,-88px)}36.84%{transform:translate(0px,-94.07px)}39.47%{transform:translate(0px,-97.8px)}42.11%{transform:translate(0px,-99px)}44.74%{transform:translate(0px,-99px)}47.37%{transform:translate(0px,-99px)}50%{transform:translate(0px,-99px)}52.63%{transform:translate(0px,-98.59px)}55.26%{transform:translate(0px,-96.25px)}57.89%{transform:translate(0px,-91.92px)}60.53%{transform:translate(0px,-85.78px)}63.16%{transform:translate(0px,-78.1px)}65.79%{transform:translate(0px,-69.2px)}68.42%{transform:translate(0px,-59.46px)}71.05%{transform:translate(0px,-49.3px)}73.68%{transform:translate(0px,-39.14px)}76.32%{transform:translate(0px,-29.43px)}78.95%{transform:translate(0px,-20.57px)}81.58%{transform:translate(0px,-12.94px)}84.21%{transform:translate(0px,-6.87px)}86.84%{transform:translate(0px,-2.62px)}89.47%{transform:translate(0px,-0.36px)}92.11%{transform:translate(0px,0px)}94.74%{transform:translate(0px,0px)}97.37%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.m20{animation:m20 9s linear infinite}@keyframes m20{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.03deg)}10.53%{transform:rotate(0.19deg)}13.16%{transform:rotate(0.47deg)}15.79%{transform:rotate(0.86deg)}18.42%{transform:rotate(1.33deg)}21.05%{transform:rotate(1.86deg)}23.68%{transform:rotate(2.43deg)}26.32%{transform:rotate(3deg)}28.95%{transform:rotate(3.55deg)}31.58%{transform:rotate(4.04deg)}34.21%{transform:rotate(4.44deg)}36.84%{transform:rotate(4.75deg)}39.47%{transform:rotate(4.94deg)}42.11%{transform:rotate(5deg)}44.74%{transform:rotate(5deg)}47.37%{transform:rotate(5deg)}50%{transform:rotate(5deg)}52.63%{transform:rotate(4.98deg)}55.26%{transform:rotate(4.86deg)}57.89%{transform:rotate(4.64deg)}60.53%{transform:rotate(4.33deg)}63.16%{transform:rotate(3.94deg)}65.79%{transform:rotate(3.49deg)}68.42%{transform:rotate(3deg)}71.05%{transform:rotate(2.49deg)}73.68%{transform:rotate(1.98deg)}76.32%{transform:rotate(1.49deg)}78.95%{transform:rotate(1.04deg)}81.58%{transform:rotate(0.65deg)}84.21%{transform:rotate(0.35deg)}86.84%{transform:rotate(0.13deg)}89.47%{transform:rotate(0.02deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m21{animation:m21 9s linear infinite}@keyframes m21{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.06deg)}10.53%{transform:rotate(0.35deg)}13.16%{transform:rotate(0.85deg)}15.79%{transform:rotate(1.54deg)}18.42%{transform:rotate(2.39deg)}21.05%{transform:rotate(3.36deg)}23.68%{transform:rotate(4.38deg)}26.32%{transform:rotate(5.4deg)}28.95%{transform:rotate(6.38deg)}31.58%{transform:rotate(7.26deg)}34.21%{transform:rotate(8deg)}36.84%{transform:rotate(8.55deg)}39.47%{transform:rotate(8.89deg)}42.11%{transform:rotate(9deg)}44.74%{transform:rotate(9deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(8.96deg)}55.26%{transform:rotate(8.75deg)}57.89%{transform:rotate(8.36deg)}60.53%{transform:rotate(7.8deg)}63.16%{transform:rotate(7.1deg)}65.79%{transform:rotate(6.29deg)}68.42%{transform:rotate(5.41deg)}71.05%{transform:rotate(4.48deg)}73.68%{transform:rotate(3.56deg)}76.32%{transform:rotate(2.68deg)}78.95%{transform:rotate(1.87deg)}81.58%{transform:rotate(1.18deg)}84.21%{transform:rotate(0.62deg)}86.84%{transform:rotate(0.24deg)}89.47%{transform:rotate(0.03deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m22{animation:m22 9s linear infinite}@keyframes m22{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.09deg)}10.53%{transform:rotate(0.5deg)}13.16%{transform:rotate(1.23deg)}15.79%{transform:rotate(2.23deg)}18.42%{transform:rotate(3.46deg)}21.05%{transform:rotate(4.85deg)}23.68%{transform:rotate(6.32deg)}26.32%{transform:rotate(7.8deg)}28.95%{transform:rotate(9.22deg)}31.58%{transform:rotate(10.49deg)}34.21%{transform:rotate(11.56deg)}36.84%{transform:rotate(12.35deg)}39.47%{transform:rotate(12.84deg)}42.11%{transform:rotate(13deg)}44.74%{transform:rotate(13deg)}47.37%{transform:rotate(13deg)}50%{transform:rotate(13deg)}52.63%{transform:rotate(12.95deg)}55.26%{transform:rotate(12.64deg)}57.89%{transform:rotate(12.07deg)}60.53%{transform:rotate(11.26deg)}63.16%{transform:rotate(10.26deg)}65.79%{transform:rotate(9.09deg)}68.42%{transform:rotate(7.81deg)}71.05%{transform:rotate(6.47deg)}73.68%{transform:rotate(5.14deg)}76.32%{transform:rotate(3.86deg)}78.95%{transform:rotate(2.7deg)}81.58%{transform:rotate(1.7deg)}84.21%{transform:rotate(0.9deg)}86.84%{transform:rotate(0.34deg)}89.47%{transform:rotate(0.05deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m23{animation:m23 9s linear infinite}@keyframes m23{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.12deg)}10.53%{transform:rotate(0.65deg)}13.16%{transform:rotate(1.61deg)}15.79%{transform:rotate(2.92deg)}18.42%{transform:rotate(4.52deg)}21.05%{transform:rotate(6.34deg)}23.68%{transform:rotate(8.27deg)}26.32%{transform:rotate(10.21deg)}28.95%{transform:rotate(12.06deg)}31.58%{transform:rotate(13.72deg)}34.21%{transform:rotate(15.11deg)}36.84%{transform:rotate(16.15deg)}39.47%{transform:rotate(16.79deg)}42.11%{transform:rotate(17deg)}44.74%{transform:rotate(17deg)}47.37%{transform:rotate(17deg)}50%{transform:rotate(17deg)}52.63%{transform:rotate(16.93deg)}55.26%{transform:rotate(16.53deg)}57.89%{transform:rotate(15.78deg)}60.53%{transform:rotate(14.73deg)}63.16%{transform:rotate(13.41deg)}65.79%{transform:rotate(11.88deg)}68.42%{transform:rotate(10.21deg)}71.05%{transform:rotate(8.46deg)}73.68%{transform:rotate(6.72deg)}76.32%{transform:rotate(5.05deg)}78.95%{transform:rotate(3.53deg)}81.58%{transform:rotate(2.22deg)}84.21%{transform:rotate(1.18deg)}86.84%{transform:rotate(0.45deg)}89.47%{transform:rotate(0.06deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m24{animation:m24 9s linear infinite}@keyframes m24{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.13deg)}10.53%{transform:rotate(0.73deg)}13.16%{transform:rotate(1.79deg)}15.79%{transform:rotate(3.26deg)}18.42%{transform:rotate(5.06deg)}21.05%{transform:rotate(7.08deg)}23.68%{transform:rotate(9.24deg)}26.32%{transform:rotate(11.41deg)}28.95%{transform:rotate(13.48deg)}31.58%{transform:rotate(15.34deg)}34.21%{transform:rotate(16.89deg)}36.84%{transform:rotate(18.05deg)}39.47%{transform:rotate(18.77deg)}42.11%{transform:rotate(19deg)}44.74%{transform:rotate(19deg)}47.37%{transform:rotate(19deg)}50%{transform:rotate(19deg)}52.63%{transform:rotate(18.92deg)}55.26%{transform:rotate(18.47deg)}57.89%{transform:rotate(17.64deg)}60.53%{transform:rotate(16.46deg)}63.16%{transform:rotate(14.99deg)}65.79%{transform:rotate(13.28deg)}68.42%{transform:rotate(11.41deg)}71.05%{transform:rotate(9.46deg)}73.68%{transform:rotate(7.51deg)}76.32%{transform:rotate(5.65deg)}78.95%{transform:rotate(3.95deg)}81.58%{transform:rotate(2.48deg)}84.21%{transform:rotate(1.32deg)}86.84%{transform:rotate(0.5deg)}89.47%{transform:rotate(0.07deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m25{animation:m25 9s linear infinite}@keyframes m25{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.06deg)}10.53%{transform:rotate(0.35deg)}13.16%{transform:rotate(0.85deg)}15.79%{transform:rotate(1.54deg)}18.42%{transform:rotate(2.39deg)}21.05%{transform:rotate(3.36deg)}23.68%{transform:rotate(4.38deg)}26.32%{transform:rotate(5.4deg)}28.95%{transform:rotate(6.38deg)}31.58%{transform:rotate(7.26deg)}34.21%{transform:rotate(8deg)}36.84%{transform:rotate(8.55deg)}39.47%{transform:rotate(8.89deg)}42.11%{transform:rotate(9deg)}44.74%{transform:rotate(9deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(8.96deg)}55.26%{transform:rotate(8.75deg)}57.89%{transform:rotate(8.36deg)}60.53%{transform:rotate(7.8deg)}63.16%{transform:rotate(7.1deg)}65.79%{transform:rotate(6.29deg)}68.42%{transform:rotate(5.41deg)}71.05%{transform:rotate(4.48deg)}73.68%{transform:rotate(3.56deg)}76.32%{transform:rotate(2.68deg)}78.95%{transform:rotate(1.87deg)}81.58%{transform:rotate(1.18deg)}84.21%{transform:rotate(0.62deg)}86.84%{transform:rotate(0.24deg)}89.47%{transform:rotate(0.03deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m26{animation:m26 9s linear infinite}@keyframes m26{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.03deg)}10.53%{transform:rotate(0.19deg)}13.16%{transform:rotate(0.47deg)}15.79%{transform:rotate(0.86deg)}18.42%{transform:rotate(1.33deg)}21.05%{transform:rotate(1.86deg)}23.68%{transform:rotate(2.43deg)}26.32%{transform:rotate(3deg)}28.95%{transform:rotate(3.55deg)}31.58%{transform:rotate(4.04deg)}34.21%{transform:rotate(4.44deg)}36.84%{transform:rotate(4.75deg)}39.47%{transform:rotate(4.94deg)}42.11%{transform:rotate(5deg)}44.74%{transform:rotate(5deg)}47.37%{transform:rotate(5deg)}50%{transform:rotate(5deg)}52.63%{transform:rotate(4.98deg)}55.26%{transform:rotate(4.86deg)}57.89%{transform:rotate(4.64deg)}60.53%{transform:rotate(4.33deg)}63.16%{transform:rotate(3.94deg)}65.79%{transform:rotate(3.49deg)}68.42%{transform:rotate(3deg)}71.05%{transform:rotate(2.49deg)}73.68%{transform:rotate(1.98deg)}76.32%{transform:rotate(1.49deg)}78.95%{transform:rotate(1.04deg)}81.58%{transform:rotate(0.65deg)}84.21%{transform:rotate(0.35deg)}86.84%{transform:rotate(0.13deg)}89.47%{transform:rotate(0.02deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m27{animation:m27 9s linear infinite}@keyframes m27{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.06deg)}10.53%{transform:rotate(0.35deg)}13.16%{transform:rotate(0.85deg)}15.79%{transform:rotate(1.54deg)}18.42%{transform:rotate(2.39deg)}21.05%{transform:rotate(3.36deg)}23.68%{transform:rotate(4.38deg)}26.32%{transform:rotate(5.4deg)}28.95%{transform:rotate(6.38deg)}31.58%{transform:rotate(7.26deg)}34.21%{transform:rotate(8deg)}36.84%{transform:rotate(8.55deg)}39.47%{transform:rotate(8.89deg)}42.11%{transform:rotate(9deg)}44.74%{transform:rotate(9deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(8.96deg)}55.26%{transform:rotate(8.75deg)}57.89%{transform:rotate(8.36deg)}60.53%{transform:rotate(7.8deg)}63.16%{transform:rotate(7.1deg)}65.79%{transform:rotate(6.29deg)}68.42%{transform:rotate(5.41deg)}71.05%{transform:rotate(4.48deg)}73.68%{transform:rotate(3.56deg)}76.32%{transform:rotate(2.68deg)}78.95%{transform:rotate(1.87deg)}81.58%{transform:rotate(1.18deg)}84.21%{transform:rotate(0.62deg)}86.84%{transform:rotate(0.24deg)}89.47%{transform:rotate(0.03deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m28{animation:m28 9s linear infinite}@keyframes m28{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.09deg)}10.53%{transform:rotate(0.5deg)}13.16%{transform:rotate(1.23deg)}15.79%{transform:rotate(2.23deg)}18.42%{transform:rotate(3.46deg)}21.05%{transform:rotate(4.85deg)}23.68%{transform:rotate(6.32deg)}26.32%{transform:rotate(7.8deg)}28.95%{transform:rotate(9.22deg)}31.58%{transform:rotate(10.49deg)}34.21%{transform:rotate(11.56deg)}36.84%{transform:rotate(12.35deg)}39.47%{transform:rotate(12.84deg)}42.11%{transform:rotate(13deg)}44.74%{transform:rotate(13deg)}47.37%{transform:rotate(13deg)}50%{transform:rotate(13deg)}52.63%{transform:rotate(12.95deg)}55.26%{transform:rotate(12.64deg)}57.89%{transform:rotate(12.07deg)}60.53%{transform:rotate(11.26deg)}63.16%{transform:rotate(10.26deg)}65.79%{transform:rotate(9.09deg)}68.42%{transform:rotate(7.81deg)}71.05%{transform:rotate(6.47deg)}73.68%{transform:rotate(5.14deg)}76.32%{transform:rotate(3.86deg)}78.95%{transform:rotate(2.7deg)}81.58%{transform:rotate(1.7deg)}84.21%{transform:rotate(0.9deg)}86.84%{transform:rotate(0.34deg)}89.47%{transform:rotate(0.05deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m29{animation:m29 9s linear infinite}@keyframes m29{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.12deg)}10.53%{transform:rotate(0.65deg)}13.16%{transform:rotate(1.61deg)}15.79%{transform:rotate(2.92deg)}18.42%{transform:rotate(4.52deg)}21.05%{transform:rotate(6.34deg)}23.68%{transform:rotate(8.27deg)}26.32%{transform:rotate(10.21deg)}28.95%{transform:rotate(12.06deg)}31.58%{transform:rotate(13.72deg)}34.21%{transform:rotate(15.11deg)}36.84%{transform:rotate(16.15deg)}39.47%{transform:rotate(16.79deg)}42.11%{transform:rotate(17deg)}44.74%{transform:rotate(17deg)}47.37%{transform:rotate(17deg)}50%{transform:rotate(17deg)}52.63%{transform:rotate(16.93deg)}55.26%{transform:rotate(16.53deg)}57.89%{transform:rotate(15.78deg)}60.53%{transform:rotate(14.73deg)}63.16%{transform:rotate(13.41deg)}65.79%{transform:rotate(11.88deg)}68.42%{transform:rotate(10.21deg)}71.05%{transform:rotate(8.46deg)}73.68%{transform:rotate(6.72deg)}76.32%{transform:rotate(5.05deg)}78.95%{transform:rotate(3.53deg)}81.58%{transform:rotate(2.22deg)}84.21%{transform:rotate(1.18deg)}86.84%{transform:rotate(0.45deg)}89.47%{transform:rotate(0.06deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m30{animation:m30 9s linear infinite}@keyframes m30{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.13deg)}10.53%{transform:rotate(0.73deg)}13.16%{transform:rotate(1.79deg)}15.79%{transform:rotate(3.26deg)}18.42%{transform:rotate(5.06deg)}21.05%{transform:rotate(7.08deg)}23.68%{transform:rotate(9.24deg)}26.32%{transform:rotate(11.41deg)}28.95%{transform:rotate(13.48deg)}31.58%{transform:rotate(15.34deg)}34.21%{transform:rotate(16.89deg)}36.84%{transform:rotate(18.05deg)}39.47%{transform:rotate(18.77deg)}42.11%{transform:rotate(19deg)}44.74%{transform:rotate(19deg)}47.37%{transform:rotate(19deg)}50%{transform:rotate(19deg)}52.63%{transform:rotate(18.92deg)}55.26%{transform:rotate(18.47deg)}57.89%{transform:rotate(17.64deg)}60.53%{transform:rotate(16.46deg)}63.16%{transform:rotate(14.99deg)}65.79%{transform:rotate(13.28deg)}68.42%{transform:rotate(11.41deg)}71.05%{transform:rotate(9.46deg)}73.68%{transform:rotate(7.51deg)}76.32%{transform:rotate(5.65deg)}78.95%{transform:rotate(3.95deg)}81.58%{transform:rotate(2.48deg)}84.21%{transform:rotate(1.32deg)}86.84%{transform:rotate(0.5deg)}89.47%{transform:rotate(0.07deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m31{animation:m31 9s linear infinite}@keyframes m31{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0.06deg)}10.53%{transform:rotate(0.35deg)}13.16%{transform:rotate(0.85deg)}15.79%{transform:rotate(1.54deg)}18.42%{transform:rotate(2.39deg)}21.05%{transform:rotate(3.36deg)}23.68%{transform:rotate(4.38deg)}26.32%{transform:rotate(5.4deg)}28.95%{transform:rotate(6.38deg)}31.58%{transform:rotate(7.26deg)}34.21%{transform:rotate(8deg)}36.84%{transform:rotate(8.55deg)}39.47%{transform:rotate(8.89deg)}42.11%{transform:rotate(9deg)}44.74%{transform:rotate(9deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(8.96deg)}55.26%{transform:rotate(8.75deg)}57.89%{transform:rotate(8.36deg)}60.53%{transform:rotate(7.8deg)}63.16%{transform:rotate(7.1deg)}65.79%{transform:rotate(6.29deg)}68.42%{transform:rotate(5.41deg)}71.05%{transform:rotate(4.48deg)}73.68%{transform:rotate(3.56deg)}76.32%{transform:rotate(2.68deg)}78.95%{transform:rotate(1.87deg)}81.58%{transform:rotate(1.18deg)}84.21%{transform:rotate(0.62deg)}86.84%{transform:rotate(0.24deg)}89.47%{transform:rotate(0.03deg)}92.11%{transform:rotate(0deg)}94.74%{transform:rotate(0deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m32{animation:m32 9s linear infinite}@keyframes m32{0%{transform:translate(0px,0px)}2.63%{transform:translate(0px,0px)}5.26%{transform:translate(0px,0px)}7.89%{transform:translate(0px,0px)}10.53%{transform:translate(0px,0px)}13.16%{transform:translate(0px,-1.04px)}15.79%{transform:translate(0px,-4.62px)}18.42%{transform:translate(0px,-10.55px)}21.05%{transform:translate(0px,-18.53px)}23.68%{transform:translate(0px,-28.13px)}26.32%{transform:translate(0px,-38.85px)}28.95%{transform:translate(0px,-50.14px)}31.58%{transform:translate(0px,-61.39px)}34.21%{transform:translate(0px,-72.01px)}36.84%{transform:translate(0px,-81.46px)}39.47%{transform:translate(0px,-89.22px)}42.11%{transform:translate(0px,-94.9px)}44.74%{transform:translate(0px,-98.2px)}47.37%{transform:translate(0px,-99px)}50%{transform:translate(0px,-99px)}52.63%{transform:translate(0px,-99px)}55.26%{transform:translate(0px,-99px)}57.89%{transform:translate(0px,-98.33px)}60.53%{transform:translate(0px,-95.63px)}63.16%{transform:translate(0px,-90.96px)}65.79%{transform:translate(0px,-84.53px)}68.42%{transform:translate(0px,-76.61px)}71.05%{transform:translate(0px,-67.53px)}73.68%{transform:translate(0px,-57.69px)}76.32%{transform:translate(0px,-47.5px)}78.95%{transform:translate(0px,-37.39px)}81.58%{transform:translate(0px,-27.8px)}84.21%{transform:translate(0px,-19.13px)}86.84%{transform:translate(0px,-11.75px)}89.47%{transform:translate(0px,-5.99px)}92.11%{transform:translate(0px,-2.07px)}94.74%{transform:translate(0px,-0.17px)}97.37%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.m33{animation:m33 9s linear infinite}@keyframes m33{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.05deg)}15.79%{transform:rotate(0.23deg)}18.42%{transform:rotate(0.53deg)}21.05%{transform:rotate(0.94deg)}23.68%{transform:rotate(1.42deg)}26.32%{transform:rotate(1.96deg)}28.95%{transform:rotate(2.53deg)}31.58%{transform:rotate(3.1deg)}34.21%{transform:rotate(3.64deg)}36.84%{transform:rotate(4.11deg)}39.47%{transform:rotate(4.51deg)}42.11%{transform:rotate(4.79deg)}44.74%{transform:rotate(4.96deg)}47.37%{transform:rotate(5deg)}50%{transform:rotate(5deg)}52.63%{transform:rotate(5deg)}55.26%{transform:rotate(5deg)}57.89%{transform:rotate(4.97deg)}60.53%{transform:rotate(4.83deg)}63.16%{transform:rotate(4.59deg)}65.79%{transform:rotate(4.27deg)}68.42%{transform:rotate(3.87deg)}71.05%{transform:rotate(3.41deg)}73.68%{transform:rotate(2.91deg)}76.32%{transform:rotate(2.4deg)}78.95%{transform:rotate(1.89deg)}81.58%{transform:rotate(1.4deg)}84.21%{transform:rotate(0.97deg)}86.84%{transform:rotate(0.59deg)}89.47%{transform:rotate(0.3deg)}92.11%{transform:rotate(0.1deg)}94.74%{transform:rotate(0.01deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m34{animation:m34 9s linear infinite}@keyframes m34{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.09deg)}15.79%{transform:rotate(0.42deg)}18.42%{transform:rotate(0.96deg)}21.05%{transform:rotate(1.68deg)}23.68%{transform:rotate(2.56deg)}26.32%{transform:rotate(3.53deg)}28.95%{transform:rotate(4.56deg)}31.58%{transform:rotate(5.58deg)}34.21%{transform:rotate(6.55deg)}36.84%{transform:rotate(7.41deg)}39.47%{transform:rotate(8.11deg)}42.11%{transform:rotate(8.63deg)}44.74%{transform:rotate(8.93deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(9deg)}55.26%{transform:rotate(9deg)}57.89%{transform:rotate(8.94deg)}60.53%{transform:rotate(8.69deg)}63.16%{transform:rotate(8.27deg)}65.79%{transform:rotate(7.68deg)}68.42%{transform:rotate(6.96deg)}71.05%{transform:rotate(6.14deg)}73.68%{transform:rotate(5.24deg)}76.32%{transform:rotate(4.32deg)}78.95%{transform:rotate(3.4deg)}81.58%{transform:rotate(2.53deg)}84.21%{transform:rotate(1.74deg)}86.84%{transform:rotate(1.07deg)}89.47%{transform:rotate(0.54deg)}92.11%{transform:rotate(0.19deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m35{animation:m35 9s linear infinite}@keyframes m35{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.14deg)}15.79%{transform:rotate(0.61deg)}18.42%{transform:rotate(1.39deg)}21.05%{transform:rotate(2.43deg)}23.68%{transform:rotate(3.69deg)}26.32%{transform:rotate(5.1deg)}28.95%{transform:rotate(6.58deg)}31.58%{transform:rotate(8.06deg)}34.21%{transform:rotate(9.46deg)}36.84%{transform:rotate(10.7deg)}39.47%{transform:rotate(11.72deg)}42.11%{transform:rotate(12.46deg)}44.74%{transform:rotate(12.89deg)}47.37%{transform:rotate(13deg)}50%{transform:rotate(13deg)}52.63%{transform:rotate(13deg)}55.26%{transform:rotate(13deg)}57.89%{transform:rotate(12.91deg)}60.53%{transform:rotate(12.56deg)}63.16%{transform:rotate(11.94deg)}65.79%{transform:rotate(11.1deg)}68.42%{transform:rotate(10.06deg)}71.05%{transform:rotate(8.87deg)}73.68%{transform:rotate(7.58deg)}76.32%{transform:rotate(6.24deg)}78.95%{transform:rotate(4.91deg)}81.58%{transform:rotate(3.65deg)}84.21%{transform:rotate(2.51deg)}86.84%{transform:rotate(1.54deg)}89.47%{transform:rotate(0.79deg)}92.11%{transform:rotate(0.27deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m36{animation:m36 9s linear infinite}@keyframes m36{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.18deg)}15.79%{transform:rotate(0.79deg)}18.42%{transform:rotate(1.81deg)}21.05%{transform:rotate(3.18deg)}23.68%{transform:rotate(4.83deg)}26.32%{transform:rotate(6.67deg)}28.95%{transform:rotate(8.61deg)}31.58%{transform:rotate(10.54deg)}34.21%{transform:rotate(12.37deg)}36.84%{transform:rotate(13.99deg)}39.47%{transform:rotate(15.32deg)}42.11%{transform:rotate(16.3deg)}44.74%{transform:rotate(16.86deg)}47.37%{transform:rotate(17deg)}50%{transform:rotate(17deg)}52.63%{transform:rotate(17deg)}55.26%{transform:rotate(17deg)}57.89%{transform:rotate(16.89deg)}60.53%{transform:rotate(16.42deg)}63.16%{transform:rotate(15.62deg)}65.79%{transform:rotate(14.52deg)}68.42%{transform:rotate(13.15deg)}71.05%{transform:rotate(11.6deg)}73.68%{transform:rotate(9.91deg)}76.32%{transform:rotate(8.16deg)}78.95%{transform:rotate(6.42deg)}81.58%{transform:rotate(4.77deg)}84.21%{transform:rotate(3.28deg)}86.84%{transform:rotate(2.02deg)}89.47%{transform:rotate(1.03deg)}92.11%{transform:rotate(0.36deg)}94.74%{transform:rotate(0.03deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m37{animation:m37 9s linear infinite}@keyframes m37{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.2deg)}15.79%{transform:rotate(0.89deg)}18.42%{transform:rotate(2.02deg)}21.05%{transform:rotate(3.56deg)}23.68%{transform:rotate(5.4deg)}26.32%{transform:rotate(7.46deg)}28.95%{transform:rotate(9.62deg)}31.58%{transform:rotate(11.78deg)}34.21%{transform:rotate(13.82deg)}36.84%{transform:rotate(15.63deg)}39.47%{transform:rotate(17.12deg)}42.11%{transform:rotate(18.21deg)}44.74%{transform:rotate(18.85deg)}47.37%{transform:rotate(19deg)}50%{transform:rotate(19deg)}52.63%{transform:rotate(19deg)}55.26%{transform:rotate(19deg)}57.89%{transform:rotate(18.87deg)}60.53%{transform:rotate(18.35deg)}63.16%{transform:rotate(17.46deg)}65.79%{transform:rotate(16.22deg)}68.42%{transform:rotate(14.7deg)}71.05%{transform:rotate(12.96deg)}73.68%{transform:rotate(11.07deg)}76.32%{transform:rotate(9.12deg)}78.95%{transform:rotate(7.18deg)}81.58%{transform:rotate(5.33deg)}84.21%{transform:rotate(3.67deg)}86.84%{transform:rotate(2.26deg)}89.47%{transform:rotate(1.15deg)}92.11%{transform:rotate(0.4deg)}94.74%{transform:rotate(0.03deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m38{animation:m38 9s linear infinite}@keyframes m38{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.09deg)}15.79%{transform:rotate(0.42deg)}18.42%{transform:rotate(0.96deg)}21.05%{transform:rotate(1.68deg)}23.68%{transform:rotate(2.56deg)}26.32%{transform:rotate(3.53deg)}28.95%{transform:rotate(4.56deg)}31.58%{transform:rotate(5.58deg)}34.21%{transform:rotate(6.55deg)}36.84%{transform:rotate(7.41deg)}39.47%{transform:rotate(8.11deg)}42.11%{transform:rotate(8.63deg)}44.74%{transform:rotate(8.93deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(9deg)}55.26%{transform:rotate(9deg)}57.89%{transform:rotate(8.94deg)}60.53%{transform:rotate(8.69deg)}63.16%{transform:rotate(8.27deg)}65.79%{transform:rotate(7.68deg)}68.42%{transform:rotate(6.96deg)}71.05%{transform:rotate(6.14deg)}73.68%{transform:rotate(5.24deg)}76.32%{transform:rotate(4.32deg)}78.95%{transform:rotate(3.4deg)}81.58%{transform:rotate(2.53deg)}84.21%{transform:rotate(1.74deg)}86.84%{transform:rotate(1.07deg)}89.47%{transform:rotate(0.54deg)}92.11%{transform:rotate(0.19deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m39{animation:m39 9s linear infinite}@keyframes m39{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.05deg)}15.79%{transform:rotate(0.23deg)}18.42%{transform:rotate(0.53deg)}21.05%{transform:rotate(0.94deg)}23.68%{transform:rotate(1.42deg)}26.32%{transform:rotate(1.96deg)}28.95%{transform:rotate(2.53deg)}31.58%{transform:rotate(3.1deg)}34.21%{transform:rotate(3.64deg)}36.84%{transform:rotate(4.11deg)}39.47%{transform:rotate(4.51deg)}42.11%{transform:rotate(4.79deg)}44.74%{transform:rotate(4.96deg)}47.37%{transform:rotate(5deg)}50%{transform:rotate(5deg)}52.63%{transform:rotate(5deg)}55.26%{transform:rotate(5deg)}57.89%{transform:rotate(4.97deg)}60.53%{transform:rotate(4.83deg)}63.16%{transform:rotate(4.59deg)}65.79%{transform:rotate(4.27deg)}68.42%{transform:rotate(3.87deg)}71.05%{transform:rotate(3.41deg)}73.68%{transform:rotate(2.91deg)}76.32%{transform:rotate(2.4deg)}78.95%{transform:rotate(1.89deg)}81.58%{transform:rotate(1.4deg)}84.21%{transform:rotate(0.97deg)}86.84%{transform:rotate(0.59deg)}89.47%{transform:rotate(0.3deg)}92.11%{transform:rotate(0.1deg)}94.74%{transform:rotate(0.01deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m40{animation:m40 9s linear infinite}@keyframes m40{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.09deg)}15.79%{transform:rotate(0.42deg)}18.42%{transform:rotate(0.96deg)}21.05%{transform:rotate(1.68deg)}23.68%{transform:rotate(2.56deg)}26.32%{transform:rotate(3.53deg)}28.95%{transform:rotate(4.56deg)}31.58%{transform:rotate(5.58deg)}34.21%{transform:rotate(6.55deg)}36.84%{transform:rotate(7.41deg)}39.47%{transform:rotate(8.11deg)}42.11%{transform:rotate(8.63deg)}44.74%{transform:rotate(8.93deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(9deg)}55.26%{transform:rotate(9deg)}57.89%{transform:rotate(8.94deg)}60.53%{transform:rotate(8.69deg)}63.16%{transform:rotate(8.27deg)}65.79%{transform:rotate(7.68deg)}68.42%{transform:rotate(6.96deg)}71.05%{transform:rotate(6.14deg)}73.68%{transform:rotate(5.24deg)}76.32%{transform:rotate(4.32deg)}78.95%{transform:rotate(3.4deg)}81.58%{transform:rotate(2.53deg)}84.21%{transform:rotate(1.74deg)}86.84%{transform:rotate(1.07deg)}89.47%{transform:rotate(0.54deg)}92.11%{transform:rotate(0.19deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m41{animation:m41 9s linear infinite}@keyframes m41{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.14deg)}15.79%{transform:rotate(0.61deg)}18.42%{transform:rotate(1.39deg)}21.05%{transform:rotate(2.43deg)}23.68%{transform:rotate(3.69deg)}26.32%{transform:rotate(5.1deg)}28.95%{transform:rotate(6.58deg)}31.58%{transform:rotate(8.06deg)}34.21%{transform:rotate(9.46deg)}36.84%{transform:rotate(10.7deg)}39.47%{transform:rotate(11.72deg)}42.11%{transform:rotate(12.46deg)}44.74%{transform:rotate(12.89deg)}47.37%{transform:rotate(13deg)}50%{transform:rotate(13deg)}52.63%{transform:rotate(13deg)}55.26%{transform:rotate(13deg)}57.89%{transform:rotate(12.91deg)}60.53%{transform:rotate(12.56deg)}63.16%{transform:rotate(11.94deg)}65.79%{transform:rotate(11.1deg)}68.42%{transform:rotate(10.06deg)}71.05%{transform:rotate(8.87deg)}73.68%{transform:rotate(7.58deg)}76.32%{transform:rotate(6.24deg)}78.95%{transform:rotate(4.91deg)}81.58%{transform:rotate(3.65deg)}84.21%{transform:rotate(2.51deg)}86.84%{transform:rotate(1.54deg)}89.47%{transform:rotate(0.79deg)}92.11%{transform:rotate(0.27deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m42{animation:m42 9s linear infinite}@keyframes m42{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.18deg)}15.79%{transform:rotate(0.79deg)}18.42%{transform:rotate(1.81deg)}21.05%{transform:rotate(3.18deg)}23.68%{transform:rotate(4.83deg)}26.32%{transform:rotate(6.67deg)}28.95%{transform:rotate(8.61deg)}31.58%{transform:rotate(10.54deg)}34.21%{transform:rotate(12.37deg)}36.84%{transform:rotate(13.99deg)}39.47%{transform:rotate(15.32deg)}42.11%{transform:rotate(16.3deg)}44.74%{transform:rotate(16.86deg)}47.37%{transform:rotate(17deg)}50%{transform:rotate(17deg)}52.63%{transform:rotate(17deg)}55.26%{transform:rotate(17deg)}57.89%{transform:rotate(16.89deg)}60.53%{transform:rotate(16.42deg)}63.16%{transform:rotate(15.62deg)}65.79%{transform:rotate(14.52deg)}68.42%{transform:rotate(13.15deg)}71.05%{transform:rotate(11.6deg)}73.68%{transform:rotate(9.91deg)}76.32%{transform:rotate(8.16deg)}78.95%{transform:rotate(6.42deg)}81.58%{transform:rotate(4.77deg)}84.21%{transform:rotate(3.28deg)}86.84%{transform:rotate(2.02deg)}89.47%{transform:rotate(1.03deg)}92.11%{transform:rotate(0.36deg)}94.74%{transform:rotate(0.03deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m43{animation:m43 9s linear infinite}@keyframes m43{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.2deg)}15.79%{transform:rotate(0.89deg)}18.42%{transform:rotate(2.02deg)}21.05%{transform:rotate(3.56deg)}23.68%{transform:rotate(5.4deg)}26.32%{transform:rotate(7.46deg)}28.95%{transform:rotate(9.62deg)}31.58%{transform:rotate(11.78deg)}34.21%{transform:rotate(13.82deg)}36.84%{transform:rotate(15.63deg)}39.47%{transform:rotate(17.12deg)}42.11%{transform:rotate(18.21deg)}44.74%{transform:rotate(18.85deg)}47.37%{transform:rotate(19deg)}50%{transform:rotate(19deg)}52.63%{transform:rotate(19deg)}55.26%{transform:rotate(19deg)}57.89%{transform:rotate(18.87deg)}60.53%{transform:rotate(18.35deg)}63.16%{transform:rotate(17.46deg)}65.79%{transform:rotate(16.22deg)}68.42%{transform:rotate(14.7deg)}71.05%{transform:rotate(12.96deg)}73.68%{transform:rotate(11.07deg)}76.32%{transform:rotate(9.12deg)}78.95%{transform:rotate(7.18deg)}81.58%{transform:rotate(5.33deg)}84.21%{transform:rotate(3.67deg)}86.84%{transform:rotate(2.26deg)}89.47%{transform:rotate(1.15deg)}92.11%{transform:rotate(0.4deg)}94.74%{transform:rotate(0.03deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m44{animation:m44 9s linear infinite}@keyframes m44{0%{transform:rotate(0deg)}2.63%{transform:rotate(0deg)}5.26%{transform:rotate(0deg)}7.89%{transform:rotate(0deg)}10.53%{transform:rotate(0deg)}13.16%{transform:rotate(0.09deg)}15.79%{transform:rotate(0.42deg)}18.42%{transform:rotate(0.96deg)}21.05%{transform:rotate(1.68deg)}23.68%{transform:rotate(2.56deg)}26.32%{transform:rotate(3.53deg)}28.95%{transform:rotate(4.56deg)}31.58%{transform:rotate(5.58deg)}34.21%{transform:rotate(6.55deg)}36.84%{transform:rotate(7.41deg)}39.47%{transform:rotate(8.11deg)}42.11%{transform:rotate(8.63deg)}44.74%{transform:rotate(8.93deg)}47.37%{transform:rotate(9deg)}50%{transform:rotate(9deg)}52.63%{transform:rotate(9deg)}55.26%{transform:rotate(9deg)}57.89%{transform:rotate(8.94deg)}60.53%{transform:rotate(8.69deg)}63.16%{transform:rotate(8.27deg)}65.79%{transform:rotate(7.68deg)}68.42%{transform:rotate(6.96deg)}71.05%{transform:rotate(6.14deg)}73.68%{transform:rotate(5.24deg)}76.32%{transform:rotate(4.32deg)}78.95%{transform:rotate(3.4deg)}81.58%{transform:rotate(2.53deg)}84.21%{transform:rotate(1.74deg)}86.84%{transform:rotate(1.07deg)}89.47%{transform:rotate(0.54deg)}92.11%{transform:rotate(0.19deg)}94.74%{transform:rotate(0.02deg)}97.37%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+.m45{animation:m45 3s linear infinite}@keyframes m45{0%{transform:translate(1278px,170px)}3.13%{transform:translate(1279.25px,170px)}6.25%{transform:translate(1280.5px,170px)}9.38%{transform:translate(1281.75px,170px)}12.5%{transform:translate(1283px,170px)}15.63%{transform:translate(1284.25px,170px)}18.75%{transform:translate(1285.5px,170px)}21.88%{transform:translate(1286.75px,170px)}25%{transform:translate(1288px,170px)}28.13%{transform:translate(1289.25px,170px)}31.25%{transform:translate(1290.5px,170px)}34.38%{transform:translate(1291.75px,170px)}37.5%{transform:translate(1293px,170px)}40.63%{transform:translate(1294.25px,170px)}43.75%{transform:translate(1295.5px,170px)}46.88%{transform:translate(1296.75px,170px)}50%{transform:translate(1298px,170px)}53.13%{transform:translate(1299.25px,170px)}56.25%{transform:translate(1300.5px,170px)}59.38%{transform:translate(1301.75px,170px)}62.5%{transform:translate(1303px,170px)}65.63%{transform:translate(1304.25px,170px)}68.75%{transform:translate(1305.5px,170px)}71.88%{transform:translate(1306.75px,170px)}75%{transform:translate(1308px,170px)}78.13%{transform:translate(1309.25px,170px)}81.25%{transform:translate(1310.5px,170px)}84.38%{transform:translate(1311.75px,170px)}87.5%{transform:translate(1313px,170px)}90.63%{transform:translate(1314.25px,170px)}93.75%{transform:translate(1315.5px,170px)}96.88%{transform:translate(1316.75px,170px)}100%{transform:translate(1318px,170px)}}
+}</style>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-1040 -5)">
+    <g id="aura">
+      <ellipse cx="1171" cy="246" rx="111" ry="32" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="1171" cy="244" rx="105" ry="23" fill="#1a3549" stroke="#356784" stroke-width="2" />
+      <ellipse cx="1171" cy="243" rx="96" ry="18" fill="#193e53" stroke="#508ca0" stroke-width="1.5" stroke-dasharray="7 8" />
+      <g transform="translate(1171 219)">
+        <g class="m19" style="transform:translate(0px,-95px)">
+          <g transform="scale(-1 1)">
+            <g class="m25" style="transform:rotate(8.64deg)">
+              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+              <g transform="translate(15.4 0)">
+                <g class="m24" style="transform:rotate(18.23deg)">
+                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                  <g transform="translate(15.4 0)">
+                    <g class="m23" style="transform:rotate(16.31deg)">
+                      <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                      <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                      <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                      <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                      <g transform="translate(15.4 0)">
+                        <g class="m22" style="transform:rotate(12.48deg)">
+                          <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                          <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                          <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                          <g transform="translate(15.4 0)">
+                            <g class="m21" style="transform:rotate(8.64deg)">
+                              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                              <g transform="translate(15.4 0)">
+                                <g class="m20" style="transform:rotate(4.8deg)">
+                                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="scale(1 1)">
+            <g class="m31" style="transform:rotate(8.64deg)">
+              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+              <g transform="translate(15.4 0)">
+                <g class="m30" style="transform:rotate(18.23deg)">
+                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                  <g transform="translate(15.4 0)">
+                    <g class="m29" style="transform:rotate(16.31deg)">
+                      <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                      <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                      <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                      <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                      <g transform="translate(15.4 0)">
+                        <g class="m28" style="transform:rotate(12.48deg)">
+                          <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                          <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                          <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                          <g transform="translate(15.4 0)">
+                            <g class="m27" style="transform:rotate(8.64deg)">
+                              <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                              <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                              <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                              <line x1="5" y1="-10" x2="6" y2="9" stroke="#ffc377" stroke-width="1.5" opacity=".72" />
+                              <g transform="translate(15.4 0)">
+                                <g class="m26" style="transform:rotate(4.8deg)">
+                                  <path d="M-.6 -13H16V13H-.6Z" fill="url(#silk)" stroke="none" />
+                                  <line x1="-0.7" y1="-13" x2="16" y2="-13" stroke="#ffdb95" stroke-width="2" />
+                                  <line x1="-0.7" y1="13" x2="16" y2="13" stroke="#f29954" stroke-width="2" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(0 -44)">
+            <rect x="-28" y="-45" width="56" height="50" rx="7" fill="url(#metal)" stroke="#d4ebe5" stroke-width="2" />
+            <rect x="-30" y="-33" width="60" height="7" rx="3" fill="#183548" stroke="#80e6df" stroke-width="1.2" />
+            <rect x="-22" y="-20" width="44" height="8" rx="2" fill="#0d2c44" stroke="none" />
+            <path d="M-21,3 -6,3 -15,21 -15,40 -25,40 -25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+            <path d="M21,3 6,3 15,21 15,40 25,40 25,20Z" fill="url(#shell)" stroke="#82aeb9" stroke-width="1.5" />
+            <rect x="-24" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+            <rect x="13" y="29" width="11" height="14" rx="2" fill="#20435a" stroke="#80e6df" stroke-width="1.4" />
+            <circle cx="-18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+            <line x1="-19.4" y1="-2.5" x2="-16.6" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+            <circle cx="18" cy="-4" r="5.1" fill="#17334a" stroke="#6ca1b0" stroke-width="1.5" />
+            <line x1="16.6" y1="-2.5" x2="19.4" y2="-5.5" stroke="#80e6df" stroke-width="1.3" />
+          </g>
+        </g>
+      </g>
+      <ellipse cx="1426" cy="246" rx="111" ry="32" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="1426" cy="244" rx="105" ry="23" fill="#1a3549" stroke="#356784" stroke-width="2" />
+      <ellipse cx="1426" cy="243" rx="96" ry="18" fill="#193e53" stroke="#508ca0" stroke-width="1.5" stroke-dasharray="7 8" />
+      <g transform="translate(1426 219)">
+        <g class="m32" style="transform:translate(0px,-83.4px)">
+          <g transform="scale(-1 1)">
+            <g class="m38" style="transform:rotate(7.58deg)">
+              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <g transform="translate(15.4 0)">
+                <g class="m37" style="transform:rotate(16.01deg)">
+                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <g transform="translate(15.4 0)">
+                    <g class="m36" style="transform:rotate(14.32deg)">
+                      <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                      <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <g transform="translate(15.4 0)">
+                        <g class="m35" style="transform:rotate(10.95deg)">
+                          <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                          <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <g transform="translate(15.4 0)">
+                            <g class="m34" style="transform:rotate(7.58deg)">
+                              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <g transform="translate(15.4 0)">
+                                <g class="m33" style="transform:rotate(4.21deg)">
+                                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g transform="scale(1 1)">
+            <g class="m44" style="transform:rotate(7.58deg)">
+              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+              <g transform="translate(15.4 0)">
+                <g class="m43" style="transform:rotate(16.01deg)">
+                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                  <g transform="translate(15.4 0)">
+                    <g class="m42" style="transform:rotate(14.32deg)">
+                      <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                      <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                      <g transform="translate(15.4 0)">
+                        <g class="m41" style="transform:rotate(10.95deg)">
+                          <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                          <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                          <g transform="translate(15.4 0)">
+                            <g class="m40" style="transform:rotate(7.58deg)">
+                              <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                              <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                              <g transform="translate(15.4 0)">
+                                <g class="m39" style="transform:rotate(4.21deg)">
+                                  <path d="M0 -13H15.5 V13H0Z M0 0H15.5 M0 -13L15.5 0L0 13" fill="#153d52" stroke="#67e3d6" stroke-width="1.6" />
+                                  <circle cx="0" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="0" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="-13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="0" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <circle cx="15.5" cy="13" r="2.8" fill="#b8fff1" stroke="#0d676c" stroke-width="0.8" />
+                                  <g transform="translate(15.4 0)" />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <circle cx="0" cy="-12" r="16" fill="url(#halo)" stroke="none" />
+          <circle cx="0" cy="-12" r="5" fill="#faf8f2" stroke="#80e6df" stroke-width="2" />
+          <path d="M0 -19V-46 M-6 -40L0 -46L6 -40" fill="none" stroke="#80e6df" stroke-width="3" />
+          <path d="M-25 -32L-18 -44H18L25 -32V-18 M-25 -18V-5H-13 M25 -18V-5H13" fill="none" stroke="#89c5d2" stroke-width="2.4" stroke-dasharray="5 4" />
+        </g>
+      </g>
+      <path d="M1277 170H1320M1308 158L1320 170L1308 182" fill="none" stroke="#79c5ca" stroke-width="4" />
+      <g class="m45" style="transform:translate(1283px,170px)">
+        <circle cx="0" cy="0" r="14" fill="url(#warm)" stroke="none" />
+        <circle cx="0" cy="0" r="4" fill="#faf8f2" stroke="none" />
+      </g>
+    </g>
+  </g>
+</svg>

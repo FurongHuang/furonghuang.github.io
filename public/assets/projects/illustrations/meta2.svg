@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Meta²</title>
+  <desc id="desc">Past training runs inform a guide that helps an agent adapt its tools.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#57f5eb" stop-opacity="0.44" />
+      <stop offset="46%" stop-color="#57f5eb" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#57f5eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop offset="0%" stop-color="#ffbc69" stop-opacity="0.5" />
+      <stop offset="46%" stop-color="#ffbc69" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#ffbc69" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#7c98a9" stop-opacity="1" />
+      <stop offset="9%" stop-color="#dce5e4" stop-opacity="1" />
+      <stop offset="32%" stop-color="#f5f4e9" stop-opacity="1" />
+      <stop offset="60%" stop-color="#a6bbc6" stop-opacity="1" />
+      <stop offset="85%" stop-color="#59778c" stop-opacity="1" />
+      <stop offset="100%" stop-color="#34485e" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="joint" x2="33%" y2="100%">
+      <stop offset="0%" stop-color="#487187" stop-opacity="1" />
+      <stop offset="46%" stop-color="#1b354d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b1323" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shell" x2="30%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf0" stop-opacity="1" />
+      <stop offset="48%" stop-color="#e4e9e4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7590a4" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="chip" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#2f8992" stop-opacity="1" />
+      <stop offset="100%" stop-color="#102d47" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="ceramic" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#ac3d32" stop-opacity="1" />
+      <stop offset="17%" stop-color="#d9593e" stop-opacity="1" />
+      <stop offset="38%" stop-color="#f28a51" stop-opacity="1" />
+      <stop offset="70%" stop-color="#e26433" stop-opacity="1" />
+      <stop offset="100%" stop-color="#b0392b" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+  </defs>
+  <style>@media (prefers-reduced-motion: no-preference){
+.m28{animation:m28 3s linear infinite}@keyframes m28{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-275}}
+.m29{animation:m29 3s linear infinite}@keyframes m29{0%{stroke-dashoffset:35.75}100%{stroke-dashoffset:-239.25}}
+.m30{animation:m30 3s linear infinite}@keyframes m30{0%{stroke-dashoffset:71.5}100%{stroke-dashoffset:-203.5}}
+.m31{animation:m31 3s linear infinite}@keyframes m31{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-137}}
+.m32{animation:m32 3s linear infinite}@keyframes m32{0%{stroke-dashoffset:27.4}100%{stroke-dashoffset:-109.6}}
+.m33{animation:m33 3s linear infinite}@keyframes m33{0%{stroke-dashoffset:54.8}100%{stroke-dashoffset:-82.2}}
+.m34{animation:m34 3s linear infinite}@keyframes m34{0%{stroke-dashoffset:82.2}100%{stroke-dashoffset:-54.8}}
+.m35{animation:m35 3s linear infinite}@keyframes m35{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-137}}
+.m36{animation:m36 3s linear infinite}@keyframes m36{0%{stroke-dashoffset:27.4}100%{stroke-dashoffset:-109.6}}
+.m37{animation:m37 3s linear infinite}@keyframes m37{0%{stroke-dashoffset:54.8}100%{stroke-dashoffset:-82.2}}
+.m38{animation:m38 3s linear infinite}@keyframes m38{0%{stroke-dashoffset:82.2}100%{stroke-dashoffset:-54.8}}
+.m39{animation:m39 3s linear infinite}@keyframes m39{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-83}}
+.m40{animation:m40 4.5s linear infinite}@keyframes m40{0%{transform:scaleY(1)}24%{transform:scaleY(1)}26%{transform:scaleY(0.12)}28%{transform:scaleY(1)}100%{transform:scaleY(1)}}
+.m41{animation:m41 4.5s linear infinite}@keyframes m41{0%{transform:scaleY(1)}24%{transform:scaleY(1)}26%{transform:scaleY(0.12)}28%{transform:scaleY(1)}100%{transform:scaleY(1)}}
+.m42{animation:m42 4.5s linear infinite}@keyframes m42{0%{transform:translate(0px,0px)}25%{transform:translate(0px,4px)}50%{transform:translate(0px,0px)}75%{transform:translate(0px,-4px)}100%{transform:translate(0px,0px)}}
+.m43{animation:m43 9s linear infinite}@keyframes m43{0%{transform:translate(917px,214px)}21%{transform:translate(917px,214px)}28%{transform:translate(948px,214px)}53%{transform:translate(948px,214px)}60%{transform:translate(979px,214px)}90%{transform:translate(979px,214px)}100%{transform:translate(917px,214px)}}
+}</style>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-520 -5)">
+    <g id="meta-skill">
+      <ellipse cx="715" cy="271" rx="166" ry="25" fill="url(#shadow)" stroke="none" />
+      <ellipse cx="944" cy="256" rx="73" ry="25" fill="url(#shadow)" stroke="none" />
+      <path d="M573 69L614 50L654 73L671 102L706 152" fill="none" stroke="#528299" stroke-width="3" />
+      <path d="M573 69L614 50L654 73L671 102L706 152" fill="none" stroke="#80e6df" stroke-width="4.5" stroke-dasharray="67 208" class="m28" style="stroke-dashoffset:-104.5" />
+      <circle cx="573" cy="69" r="7" fill="url(#joint)" stroke="#80e6df" stroke-width="3" />
+      <circle cx="614" cy="50" r="7" fill="url(#joint)" stroke="#80e6df" stroke-width="3" />
+      <circle cx="654" cy="73" r="7" fill="url(#joint)" stroke="#80e6df" stroke-width="3" />
+      <circle cx="671" cy="102" r="7" fill="url(#joint)" stroke="#80e6df" stroke-width="3" />
+      <circle cx="706" cy="152" r="7" fill="url(#joint)" stroke="#80e6df" stroke-width="3" />
+      <path d="M691 37L726 68L711 95L706 152" fill="none" stroke="#528299" stroke-width="3" />
+      <path d="M691 37L726 68L711 95L706 152" fill="none" stroke="#ffbc69" stroke-width="4.5" stroke-dasharray="67 208" class="m29" style="stroke-dashoffset:-68.75" />
+      <circle cx="691" cy="37" r="7" fill="url(#joint)" stroke="#ffbc69" stroke-width="3" />
+      <circle cx="726" cy="68" r="7" fill="url(#joint)" stroke="#ffbc69" stroke-width="3" />
+      <circle cx="711" cy="95" r="7" fill="url(#joint)" stroke="#ffbc69" stroke-width="3" />
+      <circle cx="706" cy="152" r="7" fill="url(#joint)" stroke="#ffbc69" stroke-width="3" />
+      <path d="M848 55L809 70L778 48L746 93L706 152" fill="none" stroke="#528299" stroke-width="3" />
+      <path d="M848 55L809 70L778 48L746 93L706 152" fill="none" stroke="#acedff" stroke-width="4.5" stroke-dasharray="67 208" class="m30" style="stroke-dashoffset:-33" />
+      <circle cx="848" cy="55" r="7" fill="url(#joint)" stroke="#acedff" stroke-width="3" />
+      <circle cx="809" cy="70" r="7" fill="url(#joint)" stroke="#acedff" stroke-width="3" />
+      <circle cx="778" cy="48" r="7" fill="url(#joint)" stroke="#acedff" stroke-width="3" />
+      <circle cx="746" cy="93" r="7" fill="url(#joint)" stroke="#acedff" stroke-width="3" />
+      <circle cx="706" cy="152" r="7" fill="url(#joint)" stroke="#acedff" stroke-width="3" />
+      <g transform="translate(706 146) scale(-1 1)">
+        <path d="M0 8Q42 -20 126 -9V108Q37 99 0 121Z" fill="url(#chip)" stroke="#66d4d8" stroke-width="3" />
+        <path d="M0 4Q49 -30 120 -17V98Q49 89 0 116Z" fill="#809caa" stroke="#a8c5cd" stroke-width="2" />
+        <path d="M0 2Q50 -36 116 -22V90Q49 80 0 110Z" fill="url(#shell)" stroke="#e0efe8" stroke-width="2" />
+        <path d="M0 2Q41 -42 106 -30V76Q46 67 0 106Z" fill="#d9ece8" stroke="#fffee5" stroke-width="2" />
+        <path d="M17 10q25 -21 73 -19" fill="none" stroke="#347286" stroke-width="5" />
+        <path d="M17 10q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m31" style="stroke-dashoffset:-52.06" />
+        <path d="M17 29q25 -21 73 -19" fill="none" stroke="#73dccc" stroke-width="5" />
+        <path d="M17 29q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m32" style="stroke-dashoffset:-24.66" />
+        <path d="M17 48q25 -21 73 -19" fill="none" stroke="#347286" stroke-width="5" />
+        <path d="M17 48q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m33" style="stroke-dashoffset:2.74" />
+        <path d="M17 67q25 -21 73 -19" fill="none" stroke="#73dccc" stroke-width="5" />
+        <path d="M17 67q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m34" style="stroke-dashoffset:30.14" />
+      </g>
+      <g transform="translate(706 146) scale(1 1)">
+        <path d="M0 8Q42 -20 126 -9V108Q37 99 0 121Z" fill="url(#chip)" stroke="#66d4d8" stroke-width="3" />
+        <path d="M0 4Q49 -30 120 -17V98Q49 89 0 116Z" fill="#809caa" stroke="#a8c5cd" stroke-width="2" />
+        <path d="M0 2Q50 -36 116 -22V90Q49 80 0 110Z" fill="url(#shell)" stroke="#e0efe8" stroke-width="2" />
+        <path d="M0 2Q41 -42 106 -30V76Q46 67 0 106Z" fill="#f7f2d9" stroke="#fffee5" stroke-width="2" />
+        <path d="M17 10q25 -21 73 -19" fill="none" stroke="#347286" stroke-width="5" />
+        <path d="M17 10q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m35" style="stroke-dashoffset:-52.06" />
+        <path d="M17 29q25 -21 73 -19" fill="none" stroke="#73dccc" stroke-width="5" />
+        <path d="M17 29q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m36" style="stroke-dashoffset:-24.66" />
+        <path d="M17 48q25 -21 73 -19" fill="none" stroke="#347286" stroke-width="5" />
+        <path d="M17 48q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m37" style="stroke-dashoffset:2.74" />
+        <path d="M17 67q25 -21 73 -19" fill="none" stroke="#73dccc" stroke-width="5" />
+        <path d="M17 67q25 -21 73 -19" fill="none" stroke="#efa044" stroke-width="5" stroke-dasharray="40 97" class="m38" style="stroke-dashoffset:30.14" />
+        <path d="M70 48L88 48V104L79 94L70 103Z" fill="url(#ceramic)" stroke="#ffc990" stroke-width="1.7" />
+      </g>
+      <line x1="706" y1="149" x2="706" y2="262" stroke="#7aabb5" stroke-width="4" />
+      <path d="M850 154H890" fill="none" stroke="#528d94" stroke-width="4" />
+      <path d="M850 154H890" fill="none" stroke="#80e6df" stroke-width="5" stroke-dasharray="25 58" class="m39" style="stroke-dashoffset:-31.54" />
+      <path d="M877 144L890 154L877 164" fill="none" stroke="#80e6df" stroke-width="4" />
+      <g class="m42" style="transform:translate(0px,-1.28px)">
+        <g transform="translate(949 130) scale(0.87)">
+          <ellipse cx="0" cy="0" rx="75" ry="70" fill="url(#halo)" stroke="none" />
+          <line x1="0" y1="-27" x2="0" y2="-53" stroke="#bec9ce" stroke-width="5" />
+          <circle cx="0" cy="-55" r="7.4" fill="#80e6df" stroke="#faf8f2" stroke-width="2" />
+          <rect x="-53" y="-14" width="106" height="30" rx="9" fill="url(#metal)" stroke="#aee6ec" stroke-width="2" />
+          <rect x="-45" y="-38" width="90" height="76" rx="27" fill="url(#shell)" stroke="#f3fff8" stroke-width="2.2" />
+          <rect x="-42" y="-27" width="78" height="51" rx="19" fill="url(#joint)" stroke="#81a7b5" stroke-width="2" />
+          <path d="M-20 -33H13" fill="none" stroke="#fffff3" stroke-width="2" />
+          <g transform="translate(-22 -1)">
+            <g class="m40" style="transform:scaleY(1)">
+              <rect x="-4.3" y="-11" width="8.6" height="22" rx="4" fill="#80e6df" stroke="none" />
+              <circle cx="0" cy="-7" r="2.8" fill="#faf8f2" stroke="none" />
+            </g>
+          </g>
+          <g transform="translate(10 -1)">
+            <g class="m41" style="transform:scaleY(1)">
+              <rect x="-4.3" y="-11" width="8.6" height="22" rx="4" fill="#80e6df" stroke="none" />
+              <circle cx="0" cy="-7" r="2.8" fill="#faf8f2" stroke="none" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <rect x="895" y="190" width="106" height="48" rx="12" fill="url(#joint)" stroke="#66a2b4" stroke-width="2" />
+      <g transform="translate(917 214)">
+        <rect x="-12" y="-14" width="24" height="28" rx="5" fill="#0f2036" stroke="#4c7488" stroke-width="2" />
+      </g>
+      <g transform="translate(948 214)">
+        <rect x="-12" y="-14" width="24" height="28" rx="5" fill="#0f2036" stroke="#4c7488" stroke-width="2" />
+      </g>
+      <g transform="translate(979 214)">
+        <rect x="-12" y="-14" width="24" height="28" rx="5" fill="#0f2036" stroke="#4c7488" stroke-width="2" />
+      </g>
+      <g transform="translate(917 214)">
+        <path d="M-5 -7H5M-5 0H2M-5 7H5" fill="none" stroke="#80e6df" stroke-width="3" />
+      </g>
+      <g transform="translate(948 214)">
+        <circle cx="-1" cy="-2" r="7" fill="none" stroke="#faf8f2" stroke-width="3" />
+        <line x1="3" y1="4" x2="8" y2="9" stroke="#faf8f2" stroke-width="3" />
+      </g>
+      <g transform="translate(979 214)">
+        <path d="M-4 -6L-9 0L-4 6M4 -6L9 0L4 6" fill="none" stroke="#ffbc69" stroke-width="3" />
+      </g>
+      <g class="m43" style="transform:translate(948px,214px)">
+        <rect x="-14" y="-17" width="28" height="34" rx="7" fill="none" stroke="#ffbc69" stroke-width="3" />
+        <circle cx="0" cy="0" r="28" fill="url(#warm)" stroke="none" />
+      </g>
+    </g>
+  </g>
+</svg>

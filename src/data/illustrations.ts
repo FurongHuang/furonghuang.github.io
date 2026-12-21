@@ -14,6 +14,14 @@ const scenes = [
   { id: "low-frequency-trap", arxiv: "2608.06361", name: "The Low-Frequency Trap", alt: "A timeline tracks each time a moving ball hits a wall." },
   { id: "ica-lens", arxiv: "2606.11722", name: "ICA Lens", alt: "A magnifier highlights patterns in a grid of model activations." },
   { id: "flowbank", arxiv: "2606.11290", name: "FlowBank", alt: "A query selects a workflow from a bank of three possible routes." },
+  { id: "who-should-know-what", arxiv: "2611.07667", name: "Who Should Know What?", alt: "Two agents see goods ranked by preference, then coin stacks reveal the value of each good." },
+  { id: "meta2", arxiv: "2611.05139", name: "Meta²", alt: "Past training runs inform a guide that helps an agent adapt its tools." },
+  { id: "roleflow", arxiv: "2610.30429", name: "RoleFlow", alt: "A team adds a coding specialist between the planner and the validator." },
+  { id: "ladders-of-thought", arxiv: "2609.25643", name: "Ladders of Thought", alt: "A question moves between books representing different levels of difficulty." },
+  { id: "mathadv", arxiv: "2608.25449", name: "MathAdv", alt: "Four triangles rearrange inside a square to show two ways to express the same area." },
+  { id: "ai-reviewers", arxiv: "2609.20942", name: "When AI Reviews Train AI Reviewers", alt: "Review ratings converge as AI-generated reviews feed back into training." },
+  { id: "fly-by-code", arxiv: "2610.12549", name: "Fly-by-Code", alt: "A drone changes its viewpoint to check whether a bottle landed in a basket." },
+  { id: "dex-one2many", arxiv: "2610.12470", name: "Dex-One2Many", alt: "One video of a human grasping a can guides two different robot grasps." },
 ];
 
 export function illustrationFor(key?: string) {

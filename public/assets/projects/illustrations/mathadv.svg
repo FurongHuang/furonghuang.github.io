@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">MathAdv</title>
+  <desc id="desc">Four triangles rearrange inside a square to show two ways to express the same area.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#101a2d" stop-opacity="1" />
+      <stop offset="62%" stop-color="#101a2b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0c1323" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0%" stop-color="#1a6f81" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#1a6f81" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#1a6f81" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#57f5eb" stop-opacity="0.44" />
+      <stop offset="46%" stop-color="#57f5eb" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#57f5eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0%" stop-color="#030a1b" stop-opacity="0.9" />
+      <stop offset="46%" stop-color="#030a1b" stop-opacity="0.31" />
+      <stop offset="100%" stop-color="#030a1b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="joint" x2="33%" y2="100%">
+      <stop offset="0%" stop-color="#487187" stop-opacity="1" />
+      <stop offset="46%" stop-color="#1b354d" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b1323" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="chip" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#2f8992" stop-opacity="1" />
+      <stop offset="100%" stop-color="#102d47" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="shield" x2="25%" y2="100%">
+      <stop offset="0%" stop-color="#246277" stop-opacity="1" />
+      <stop offset="62%" stop-color="#11354e" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b2239" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="rim" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#eafff7" stop-opacity="1" />
+      <stop offset="40%" stop-color="#76ece2" stop-opacity="1" />
+      <stop offset="100%" stop-color="#32899c" stop-opacity="1" />
+    </linearGradient>
+    <pattern id="specks" patternUnits="userSpaceOnUse" width="26" height="26">
+      <circle cx="13" cy="13" r="1.2" fill="#91b8cf" opacity=".15" />
+    </pattern>
+    <linearGradient id="ember" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#f0a24e" stop-opacity="1" />
+      <stop offset="30%" stop-color="#ffca79" stop-opacity="1" />
+      <stop offset="65%" stop-color="#f28439" stop-opacity="1" />
+      <stop offset="100%" stop-color="#bd4429" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: no-preference){
+.m10{animation:m10 9s linear infinite}@keyframes m10{0%{transform:translate(0px,0px)}30%{transform:translate(0px,0px)}47%{transform:translate(106px,0px)}53%{transform:translate(106px,0px)}70%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.m11{animation:m11 9s linear infinite}@keyframes m11{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}30%{transform:translate(-68px,106px)}70%{transform:translate(-68px,106px)}90%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.m12{animation:m12 9s linear infinite}@keyframes m12{0%{transform:translate(0px,0px)}30%{transform:translate(0px,0px)}47%{transform:translate(0px,-68px)}53%{transform:translate(0px,-68px)}70%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.m13{animation:m13 9s linear infinite}@keyframes m13{0%{opacity:0.35}15%{opacity:0.8}50%{opacity:1}85%{opacity:0.8}100%{opacity:0.35}}
+}</style>
+  <rect width="520" height="300" fill="url(#sky)" />
+  <rect width="520" height="300" fill="url(#specks)" />
+  <ellipse cx="260" cy="150" rx="269" ry="207" fill="url(#mist)" />
+  <g transform="translate(-520 -5)">
+    <g id="equivalent-forms">
+      <g transform="translate(578 66)">
+        <ellipse cx="87" cy="184" rx="105" ry="16" fill="url(#shadow)" stroke="none" />
+        <rect x="-7" y="-7" width="188" height="193" rx="8" fill="#0c2635" stroke="#4d8ca6" stroke-width="2.4" />
+        <rect x="-7" y="-7" width="188" height="188" rx="8" fill="url(#joint)" stroke="url(#rim)" stroke-width="2.6" />
+        <rect x="0" y="0" width="174" height="174" rx="2" fill="url(#ember)" stroke="none" />
+        <path d="M0,0 68,0 0,106Z" fill="url(#chip)" stroke="#93e6df" stroke-width="3.3" />
+        <path d="M0,0 53.04,0 0,82.68Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        <path d="M174,0 68,0 174,68Z" fill="url(#shield)" stroke="#93e6df" stroke-width="3.3" />
+        <path d="M174,0 91.32,0 174,53.04Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        <path d="M174,174 106,174 174,68Z" fill="url(#chip)" stroke="#93e6df" stroke-width="3.3" />
+        <path d="M174,174 120.96,174 174,91.32Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        <path d="M0,174 106,174 0,106Z" fill="url(#shield)" stroke="#93e6df" stroke-width="3.3" />
+        <path d="M0,174 82.68,174 0,120.96Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        <rect x="0" y="0" width="174" height="174" rx="0" fill="none" stroke="#8aebda" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="174" cy="0" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="174" cy="174" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="0" cy="174" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+      </g>
+      <g transform="translate(808 66)">
+        <ellipse cx="87" cy="184" rx="105" ry="16" fill="url(#shadow)" stroke="none" />
+        <rect x="-7" y="-7" width="188" height="193" rx="8" fill="#0c2635" stroke="#4d8ca6" stroke-width="2.4" />
+        <rect x="-7" y="-7" width="188" height="188" rx="8" fill="url(#joint)" stroke="url(#rim)" stroke-width="2.6" />
+        <rect x="0" y="0" width="174" height="174" rx="2" fill="url(#ember)" stroke="none" />
+        <g class="m10" style="transform:translate(106px,0px)">
+          <path d="M0,0 68,0 0,106Z" fill="url(#chip)" stroke="#93e6df" stroke-width="3.3" />
+          <path d="M0,0 53.04,0 0,82.68Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        </g>
+        <g class="m11" style="transform:translate(-68px,106px)">
+          <path d="M174,0 68,0 174,68Z" fill="url(#shield)" stroke="#93e6df" stroke-width="3.3" />
+          <path d="M174,0 91.32,0 174,53.04Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        </g>
+        <g class="m12" style="transform:translate(0px,-68px)">
+          <path d="M174,174 106,174 174,68Z" fill="url(#chip)" stroke="#93e6df" stroke-width="3.3" />
+          <path d="M174,174 120.96,174 174,91.32Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        </g>
+        <path d="M0,174 106,174 0,106Z" fill="url(#shield)" stroke="#93e6df" stroke-width="3.3" />
+        <path d="M0,174 82.68,174 0,120.96Z" fill="none" stroke="#448794" stroke-width="1.7" />
+        <rect x="0" y="0" width="174" height="174" rx="0" fill="none" stroke="#8aebda" stroke-width="2.7" />
+        <circle cx="0" cy="0" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="174" cy="0" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="174" cy="174" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+        <circle cx="0" cy="174" r="4" fill="#faf8f2" stroke="#497b90" stroke-width="1.2" />
+      </g>
+      <g class="m13" style="opacity:1">
+        <circle cx="780" cy="156" r="36" fill="url(#halo)" stroke="none" />
+      </g>
+      <line x1="768" y1="149" x2="792" y2="149" stroke="#faf8f2" stroke-width="5.5" />
+      <line x1="768" y1="163" x2="792" y2="163" stroke="#faf8f2" stroke-width="5.5" />
+    </g>
+  </g>
+</svg>

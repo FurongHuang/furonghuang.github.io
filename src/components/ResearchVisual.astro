@@ -117,6 +117,15 @@ const scene = illustrationFor(project);
   research-visual:not([data-illustrated]):has(button:not([hidden])) {
     padding-top: 2.4rem;
   }
+  /* Give illustrated related papers the full card width for the scene and switch. */
+  :global(#papers .paper-grid:not(.publication-list) .paper-card:has(research-visual)) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  :global(#papers .paper-grid:not(.publication-list) .paper-visual:has(research-visual)) {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
   /* Single-column publication cards need a reserved height on phones. */
   @media (max-width: 560px) {
     :global(.publication-list .paper-card.has-thumbnail .paper-visual.has-image:has(research-visual)) {

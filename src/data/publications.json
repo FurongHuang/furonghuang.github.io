@@ -15,8 +15,8 @@
     "overrides": "data/publications/publication-overrides.json"
   },
   "stats": {
-    "cv_appearances": 296,
-    "normalized_works": 260,
+    "cv_appearances": 297,
+    "normalized_works": 261,
     "my_ncbi_records": 74,
     "orcid_records": 109
   },
@@ -912,7 +912,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C139",
+          "cv_label": "C140",
           "title": "Agentic Critical Training",
           "authors_display": "Liu, Weize, Minghui Liu, Sy-Tuyen Ho, Yongkyun Lee, Andrew Adams Schoen, Souradip Chakraborty, Xiyao Wang, and Furong Huang",
           "authors_inferred": [
@@ -1608,7 +1608,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P32",
+          "cv_label": "P31",
           "title": "AuRA: From Atoms to Bits through Autonomous Robot Interaction",
           "authors_display": "Yu, Xinchen, Yoonkyo Jung, Haoran Chen, Zikui Cai, Aayush Talreja, Seungjae Lee, Hyunjin Kim, and Furong Huang",
           "authors_inferred": [
@@ -3320,7 +3320,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P23",
+          "cv_label": "P22",
           "title": "Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters",
           "authors_display": "Pathmanathan, Pankayaraj, and Furong Huang",
           "authors_inferred": [
@@ -3435,7 +3435,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C140",
+          "cv_label": "C141",
           "title": "Compositional Adversarial Training for Robust Visual Watermarking",
           "authors_display": "Satheesh, Anirudh, Michael-Andrei Panaitescu-Liess, Andrew Ye Xu, Georgios Milis, Heng Huang, Zikui Cai, and Furong Huang",
           "authors_inferred": [
@@ -4201,7 +4201,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C142",
+          "cv_label": "C143",
           "title": "Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration",
           "authors_display": "Lee, Jusuk, Sungha Kim, Yeonsoo Park, Jonguk Cheon, Yoonkyo Jung, Yongjun You, H. Jin Kim, Jia-Bin Huang, Furong Huang, Youngseok Jang, and Seungjae Lee",
           "authors_inferred": [
@@ -5296,6 +5296,72 @@
             }
           ],
           "source_file": "sections/publications-conf.tex"
+        }
+      ],
+      "source_counts": {
+        "full_cv": 1,
+        "wordpress_bibtex": 0,
+        "my_ncbi": 0,
+        "orcid": 0
+      },
+      "flags": [
+        "missing-from-wordpress-bibtex",
+        "missing-from-my-ncbi",
+        "missing-from-orcid",
+        "authors-inferred-from-tex"
+      ]
+    },
+    {
+      "id": "emorouter-adaptive-modality-cascading-for-multimodal-fb5802ab",
+      "title": "EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition",
+      "normalized_title": "emorouteradaptivemodalitycascadingformultimodalemotionrecognition",
+      "authors": [
+        "Fangxu Yu",
+        "Lingzhi Yuan",
+        "Dehai Min",
+        "Tao Feng",
+        "Ge Liu",
+        "Furong Huang",
+        "Tianyi Zhou"
+      ],
+      "authors_source": "inferred-from-tex",
+      "year": 2026,
+      "category": "journal",
+      "venue": "Transactions on Machine Learning Research (TMLR), 2026",
+      "identifiers": {
+        "openreview": "Mfgq0aPP6V"
+      },
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=Mfgq0aPP6V"
+        }
+      ],
+      "appearances": [
+        {
+          "category": "journal",
+          "cv_label": "J13",
+          "title": "EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition",
+          "authors_display": "Yu, Fangxu, Lingzhi Yuan, Dehai Min, Tao Feng, Ge Liu, Furong Huang, and Tianyi Zhou",
+          "authors_inferred": [
+            "Fangxu Yu",
+            "Lingzhi Yuan",
+            "Dehai Min",
+            "Tao Feng",
+            "Ge Liu",
+            "Furong Huang",
+            "Tianyi Zhou"
+          ],
+          "venue": "Transactions on Machine Learning Research (TMLR), 2026",
+          "year": 2026,
+          "first_or_last_author": false,
+          "links": [
+            {
+              "label": "OpenReview",
+              "url": "https://openreview.net/forum?id=Mfgq0aPP6V"
+            }
+          ],
+          "source_file": "sections/publications-jour.tex"
         }
       ],
       "source_counts": {
@@ -6409,7 +6475,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P30",
+          "cv_label": "P29",
           "title": "Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback",
           "authors_display": "Lee, Jaewoo, Jeongyeon Seo, Sihyun Cho, Gyeongrak Choe, Yutong Wang, Bavin Saravanan, Jia-Bin Huang, Furong Huang, Sebastian Scherer, Guanya Shi, H. Jin Kim, Seungjae Lee, and Dongjae Lee",
           "authors_inferred": [
@@ -6545,7 +6611,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P16",
+          "cv_label": "P15",
           "title": "GATES: Self-Distillation under Privileged Context with Consensus Gating",
           "authors_display": "Stein, Alex, Furong Huang, and Tom Goldstein",
           "authors_inferred": [
@@ -7039,7 +7105,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P21",
+          "cv_label": "P20",
           "title": "Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness",
           "authors_display": "Liu, Haowen, Xirui Li, Shaoxiong Yao, Peng Shi, Tianyi Zhou, Jia-Bin Huang, Furong Huang, and Jiayuan Mao",
           "authors_inferred": [
@@ -7571,26 +7637,27 @@
     },
     {
       "id": "hold-onto-that-thought-assessing-kv-cache-compressio-3fc5203e",
-      "title": "Hold Onto That Thought: Assessing KV Cache Compression on Reasoning",
+      "title": "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning",
       "normalized_title": "holdontothatthoughtassessingkvcachecompressiononreasoning",
       "authors": [
         "Minghui Liu",
         "Aadi Palnitkar",
         "Tahseen Rabbani",
-        "Hyunwoo Jae",
         "Kyle Rui Sang",
         "Dixi Yao",
+        "Hyunwoo Jae",
         "Shayan Shabihi",
+        "Kaiwen Chen",
         "Fuheng Zhao",
+        "Kunpeng Zhang",
         "Tian Li",
         "Ce Zhang",
-        "Furong Huang",
-        "Kunpeng Zhang"
+        "Furong Huang"
       ],
       "authors_source": "inferred-from-tex",
-      "year": 2025,
-      "category": "workshop",
-      "venue": "Efficient Reasoning Workshop, NeurIPS 2025",
+      "year": 2027,
+      "category": "conference",
+      "venue": "Findings of the Association for Computational Linguistics: EACL, 2027",
       "identifiers": {
         "arxiv": "2512.12008",
         "openreview": "OtZtLYAdQY"
@@ -7607,34 +7674,35 @@
       ],
       "appearances": [
         {
-          "category": "preprint",
-          "cv_label": "P12",
-          "title": "Hold Onto That Thought: Assessing KV Cache Compression on Reasoning",
-          "authors_display": "Liu, Minghui, Aadi Palnitkar, Tahseen Rabbani, Hyunwoo Jae, Kyle Rui Sang, Dixi Yao, Shayan Shabihi, Fuheng Zhao, Tian Li, Ce Zhang, Furong Huang, and Kunpeng Zhang",
+          "category": "conference",
+          "cv_label": "C139",
+          "title": "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning",
+          "authors_display": "Liu, Minghui, Aadi Palnitkar, Tahseen Rabbani, Kyle Rui Sang, Dixi Yao, Hyunwoo Jae, Shayan Shabihi, Kaiwen Chen, Fuheng Zhao, Kunpeng Zhang, Tian Li, Ce Zhang, and Furong Huang",
           "authors_inferred": [
             "Minghui Liu",
             "Aadi Palnitkar",
             "Tahseen Rabbani",
-            "Hyunwoo Jae",
             "Kyle Rui Sang",
             "Dixi Yao",
+            "Hyunwoo Jae",
             "Shayan Shabihi",
+            "Kaiwen Chen",
             "Fuheng Zhao",
+            "Kunpeng Zhang",
             "Tian Li",
             "Ce Zhang",
-            "Furong Huang",
-            "Kunpeng Zhang"
+            "Furong Huang"
           ],
-          "venue": ", 2025",
-          "year": 2025,
-          "first_or_last_author": false,
+          "venue": "Findings of the Association for Computational Linguistics: EACL, 2027",
+          "year": 2027,
+          "first_or_last_author": true,
           "links": [
             {
               "label": "arXiv",
               "url": "https://arxiv.org/abs/2512.12008"
             }
           ],
-          "source_file": "sections/publications-preprints.tex"
+          "source_file": "sections/publications-conf.tex"
         },
         {
           "category": "workshop",
@@ -7890,7 +7958,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C141",
+          "cv_label": "C142",
           "title": "ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models",
           "authors_display": "Liu, Sida, Feijiang Han, Sarah Wiegreffe, and Furong Huang",
           "authors_inferred": [
@@ -8688,7 +8756,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P28",
+          "cv_label": "P27",
           "title": "Ladders of Thought: A Self-Evolving Curriculum of Progressively Simplified Reasoning Traces",
           "authors_display": "Liu, Minghui, Thomas Magelinski, Dehao Yuan, Qi Yu, and Furong Huang",
           "authors_inferred": [
@@ -8906,7 +8974,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C144",
+          "cv_label": "C145",
           "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
           "authors_display": "Chen, Baicheng, Anirudh Satheesh, Lingzhi Yuan, Drew Gjerstad, Andrew Mendez, Ami Britti Antoni Gnanaraj, Mingyu Kang, Benjamin Leinwand, Andrew Adams Schoen, and Furong Huang",
           "authors_inferred": [
@@ -9685,7 +9753,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P26",
+          "cv_label": "P25",
           "title": "MathAdv: What Theorem Provers Know, Reason, Formalize, and Generalize",
           "authors_display": "Yuan, Jiaxin, Udari Madhushani Sehwag, Connor Martinez Lockhart, Xiaoyu Liu, Shayan Shabihi, Jiaqi Wang, Chenghao Deng, Xiayimei Han, Vlassis Mastrantonis, Dmitrii Gudin, Shaopeng Zhu, Abdirisak Mohamed, Bilal Aytekin, Jiewen Lang, Zezheng Song, and Furong Huang",
           "authors_inferred": [
@@ -10158,7 +10226,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P33",
+          "cv_label": "P32",
           "title": "Meta²: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents",
           "authors_display": "Yuan, Lingzhi, Yiguang Cai, Weize Liu, Siqi Yang, Feijiang Han, Yongkyun Lee, Udari Madhushani Sehwag, and Furong Huang",
           "authors_inferred": [
@@ -10967,7 +11035,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P24",
+          "cv_label": "P23",
           "title": "β-OPSD: Deriving with Policy Optimization, Training with Self-Distillation",
           "authors_display": "Xu, Jiawei, Minghui Liu, Juzheng Zhang, Tom Goldstein, and Furong Huang",
           "authors_inferred": [
@@ -11224,7 +11292,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P14",
+          "cv_label": "P13",
           "title": "PersonaLedger: Generating Realistic Financial Transactions with Persona Conditioned LLMs and Rule Grounded Feedback",
           "authors_display": "Yuan, Dehao, Tyler Farnan, Stefan Tesliuc, Doron L. Bergman, Yulun Wu, Xiaoyu Liu, Minghui Liu, James Montgomery, Nam H. Nguyen, C. Bayan Bruss, and Furong Huang",
           "authors_inferred": [
@@ -12493,7 +12561,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P15",
+          "cv_label": "P14",
           "title": "Provably Efficient Algorithms for S- and Non-Rectangular Robust MDPs with General Parameterization",
           "authors_display": "Satheesh, Anirudh, Ziyi Chen, Furong Huang, and Heng Huang",
           "authors_inferred": [
@@ -12558,7 +12626,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P13",
+          "cv_label": "P12",
           "title": "RAGPart & RAGMask: Retrieval-Stage Defenses Against Corpus Poisoning in Retrieval-Augmented Generation",
           "authors_display": "Pathmanathan, Pankayaraj, Michael-Andrei Panaitescu-Liess, Cho-Yu Jason Chiang, and Furong Huang",
           "authors_inferred": [
@@ -12977,7 +13045,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P31",
+          "cv_label": "P30",
           "title": "RoleFlow: Self-Evolving Multi-Role Agentic Collaboration via Structural Adaptation",
           "authors_display": "Ge, Yi, Pan Wang, Xuehao Cui, Zian Zeng, Xu Hu, Heng Huang, and Furong Huang",
           "authors_inferred": [
@@ -14191,7 +14259,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P18",
+          "cv_label": "P17",
           "title": "SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?",
           "authors_display": "Ho, Sy-Tuyen, Minghui Liu, Huy Nghiem, and Furong Huang",
           "authors_inferred": [
@@ -15009,7 +15077,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P20",
+          "cv_label": "P19",
           "title": "The Hidden Bias of Process Reward Models: PRISM for Rewarding the Right Reasoning",
           "authors_display": "Agrawal, Aakriti, Souradip Chakraborty, Armin Saghafian, Nihal Sharma, Rizal Fathony, Nam H. Nguyen, C. Bayan Bruss, Amrit Singh Bedi, and Furong Huang",
           "authors_inferred": [
@@ -15078,7 +15146,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P25",
+          "cv_label": "P24",
           "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
           "authors_display": "Baskar, Sarvesh, Zikui Cai, Shayan Shabihi, Anirudh Satheesh, Muhammad R. Islam, Udari Madhushani Sehwag, Tom Goldstein, and Furong Huang",
           "authors_inferred": [
@@ -15150,7 +15218,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P17",
+          "cv_label": "P16",
           "title": "TimeSqueeze: Dynamic Patching for Efficient Time Series Forecasting",
           "authors_display": "Ankireddy, Sravan Kumar, Nikita Seleznev, Nam H. Nguyen, Yulun Wu, Senthil Kumar, Furong Huang, and C. Bayan Bruss",
           "authors_inferred": [
@@ -16644,7 +16712,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P19",
+          "cv_label": "P18",
           "title": "VeriGate: Verifier-Gated Step-Level Supervision for GRPO",
           "authors_display": "Agrawal, Aakriti, Minghui Liu, and Furong Huang",
           "authors_inferred": [
@@ -16789,7 +16857,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P22",
+          "cv_label": "P21",
           "title": "Visual Contrastive Self-Distillation",
           "authors_display": "Liang, Yijun, Yunjie Tian, Yijiang Li, Yuqi Jia, Furong Huang, Tianyi Zhou, and Di Fu",
           "authors_inferred": [
@@ -17261,7 +17329,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P29",
+          "cv_label": "P28",
           "title": "What to Attend, What to Keep: Skill-Conditioned Visuotactile Representation with Progress-Guided Event Memory",
           "authors_display": "Shahidzadeh, Amir-Hossein, Seungjae Lee, Eadom Dessalene, Shanthosh Raaj Mohanram Mageswari, Soroush Etemad, Furong Huang, Cornelia Fermüller, and Yiannis Aloimonos",
           "authors_inferred": [
@@ -17390,7 +17458,7 @@
       "appearances": [
         {
           "category": "preprint",
-          "cv_label": "P27",
+          "cv_label": "P26",
           "title": "When AI Reviews Train AI Reviewers: Scientific-Judgment Collapse and Mitigation",
           "authors_display": "Ho, Sy-Tuyen, Minghui Liu, Hieu Tran, and Furong Huang",
           "authors_inferred": [
@@ -17678,7 +17746,7 @@
       "appearances": [
         {
           "category": "conference",
-          "cv_label": "C143",
+          "cv_label": "C144",
           "title": "Who Should Know What? Empirical Information Design for Multi-Agent LLM Economies",
           "authors_display": "Erdogan, Mete, Mirac Suzgun, Aneesh Pappu, Guowei Xu, Batu El, Andrew Adams Schoen, Furong Huang, John P Dickerson, Mert Pilanci, and James Zou",
           "authors_inferred": [

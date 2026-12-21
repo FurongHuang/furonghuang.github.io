@@ -816,6 +816,12 @@ areas:
           - label: Code
             href: https://github.com/umd-huang-lab/PROTECTED
 publication_overrides:
+  - title: "EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition"
+    pillar: world-models
+    thumbnail: /assets/projects/emorouter-overview.webp
+    social_links:
+      - label: Figure credits
+        url: https://furong-huang.com/assets/projects/research-figure-credits.html#emorouter
   - title: "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring"
     pillar: self-improvement
     thumbnail: /assets/projects/latentshield.webp
@@ -1014,7 +1020,7 @@ publication_overrides:
   - title: "GFairHint: Improving Individual Fairness for Graph Neural Networks via Fairness Hint"
     pillar: self-improvement
     thumbnail: /assets/projects/gfairhint.webp
-  - title: "Hold Onto That Thought: Assessing KV Cache Compression on Reasoning"
+  - title: "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning"
     pillar: reasoning-control
     thumbnail: /assets/projects/kv-cache-reasoning.webp
   - title: "Immune: Improving Safety Against Jailbreaks in Multi-modal LLMs via Inference-Time Alignment"

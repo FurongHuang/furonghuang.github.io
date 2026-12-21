@@ -1,0 +1,9 @@
+{
+  "pdf_sha256": "dee507b252a96c9cc338efb925a218026360c2c2a0bcc5a303923bd7a4f06b1c",
+  "publications_sha256": "8d72ff262820609baed36bf16ea97aaca48dd5a60fd68a4b5722d1b9073388a4",
+  "affected_ids": [
+    "emorouter-adaptive-modality-cascading-for-multimodal-fb5802ab",
+    "hold-onto-that-thought-assessing-kv-cache-compressio-3fc5203e"
+  ],
+  "reviewed_from": "a23021e6619a58c9ae467c7623f41981a626f39d"
+}

@@ -7,7 +7,6 @@ data-driven academic website built with Astro and deployed by GitHub Pages.
 
 ```bash
 npm install
-npm run sync
 npm run dev
 ```
 
@@ -16,24 +15,15 @@ The development server prints its local preview address, normally
 
 ## Updating CV and publication data
 
-The canonical CV repository remains the source of truth. From this repository,
-run:
+The public CV and Publications page are released together. Direct imports
+from the private CV, including `npm run sync`, are disabled. Use the
+CV-maintenance commands `make website-review` and `make website-stage` with
+an isolated, explicitly reviewed public PDF and publication database.
+Commit `cv-release.json` with the matching files. It contains public hashes,
+the baseline revision and the changed work IDs. Never regenerate it by hand.
 
-```bash
-npm run sync
-```
-
-That command copies the latest artifacts into the website:
-
-- `data/publications/publications.json` → `src/data/publications.json`
-- `output/Furong_Huang_CV_Full.pdf` → `public/Furong_Huang_CV.pdf`
-
-From the parent CV workspace, `make website-sync` also checks the newest arXiv
-works and selects an overview, teaser, or early figure from the paper when no
-curated visual exists. If no usable figure is available, it creates a designed
-title card; paper title pages are never used as thumbnails.
-Run `npm run sync:thumbnails` to perform the thumbnail step directly. Editorial
-thumbnail choices in `src/data/research.yaml` always override generated ones.
+Run `npm run sync:thumbnails` on reviewed website data as needed. Curated
+entries in `src/data/research.yaml` take precedence.
 The required selection criteria, review checklist, and override procedure are
 documented in [`THUMBNAIL_WORKFLOW.md`](THUMBNAIL_WORKFLOW.md). That workflow is
 a release requirement: extraction, margin normalization, contact-sheet review,
@@ -43,8 +33,11 @@ are pushed.
 The publication-history chart is rendered directly from the synchronized JSON
 during each Astro build; there is no separate image to update.
 
-If the CV and website repositories are not adjacent in the expected layout,
-set `CV_DATA_ROOT` to the CV repository path before running the command.
+The build rejects changes to either artifact without a matching release record.
+The Pages workflow checks the built PDF and browser results before deployment,
+then verifies the live PDF and Publications page and saves evidence. A failed
+live check fails the workflow after deployment. Run `make website-check` and
+`make website-verify` in CV-maintenance for local preview and live checks.
 
 ## Updating website content
 

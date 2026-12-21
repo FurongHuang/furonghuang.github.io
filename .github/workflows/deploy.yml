@@ -21,10 +21,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Check approved public files
+        run: python3 -B scripts/check_release.py lock
       - name: Build Astro site
         uses: withastro/action@v3
         with:
           node-version: 22
+      - name: Verify the built PDF and Publications page before deploying
+        run: bash scripts/ci-cv.sh preview
 
   deploy:
     environment:
@@ -36,3 +40,22 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify the live PDF and Publications page
+        run: bash scripts/ci-cv.sh live
+      - name: Keep evidence of both live checks
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-verification-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cv-evidence/
+          if-no-files-found: error

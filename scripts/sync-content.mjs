@@ -1,25 +1,3 @@
-import { copyFileSync, existsSync } from "node:fs";
-import { resolve } from "node:path";
-
-const repositoryRoot = resolve(import.meta.dirname, "..");
-const defaultCvRoot = resolve(repositoryRoot, "../..");
-const cvRoot = resolve(process.env.CV_DATA_ROOT || defaultCvRoot);
-
-const copies = [
-  [
-    resolve(cvRoot, "data/publications/publications.json"),
-    resolve(repositoryRoot, "src/data/publications.json")
-  ],
-  [
-    resolve(cvRoot, "output/Furong_Huang_CV_Full.pdf"),
-    resolve(repositoryRoot, "public/Furong_Huang_CV.pdf")
-  ]
-];
-
-for (const [source, destination] of copies) {
-  if (!existsSync(source)) {
-    throw new Error(`Required CV artifact not found: ${source}`);
-  }
-  copyFileSync(source, destination);
-  console.log(`Synced ${source} -> ${destination}`);
-}
+// Fail closed for existing bookmarks, scripts and stale CV_DATA_ROOT settings.
+console.error("Direct CV sync is disabled. Use make website-review in CV-maintenance with an isolated public PDF and publications.json.");
+process.exitCode = 2;

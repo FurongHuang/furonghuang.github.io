@@ -4,9 +4,9 @@ import { socialLinks } from "../data/site";
 const { compact = false } = Astro.props as { compact?: boolean };
 ---
 
-<div class:list={["social-links", { compact }]} role="group" aria-label="Furong Huang on other platforms">
+<div class:list={["social-links", { compact }]} role="group" aria-label="Furong Huang and Furong Lab on other platforms">
   {socialLinks.map((link) => (
-    <a href={link.href} target="_blank" rel="me noopener" aria-label={link.label}>
+    <a href={link.href} target="_blank" rel={link.rel ?? "me noopener"} aria-label={link.label}>
       <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
         <use href={`/assets/brand/social.svg#${link.id}`} />
       </svg>

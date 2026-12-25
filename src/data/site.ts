@@ -19,7 +19,6 @@ export const profile = {
   x: "https://twitter.com/furongh",
   linkedin: "https://www.linkedin.com/in/furong-huang",
   youtube: "https://www.youtube.com/@furongh",
-  github: "https://github.com/FurongHuang",
   huggingface: "https://huggingface.co/furonghuang-lab"
 };
 
@@ -143,7 +142,7 @@ export const socialLinks = [
   { id: "x", label: "X / Twitter", href: profile.x },
   { id: "linkedin", label: "LinkedIn", href: profile.linkedin },
   { id: "youtube", label: "YouTube", href: profile.youtube },
-  { id: "github", label: "GitHub", href: profile.github },
+  { id: "github", label: "Furong Lab on GitHub", href: "https://github.com/umd-huang-lab", rel: "noopener" },
   { id: "huggingface", label: "Hugging Face", href: profile.huggingface }
 ];
 

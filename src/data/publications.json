@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-24",
   "grain": "one work per normalized title plus reviewed title aliases; CV appearances are nested",
   "sources": {
     "full_cv_sections": [
@@ -15,8 +15,8 @@
     "overrides": "data/publications/publication-overrides.json"
   },
   "stats": {
-    "cv_appearances": 297,
-    "normalized_works": 261,
+    "cv_appearances": 298,
+    "normalized_works": 262,
     "my_ncbi_records": 74,
     "orcid_records": 109
   },
@@ -12962,6 +12962,92 @@
       },
       "flags": [
         "missing-from-my-ncbi"
+      ]
+    },
+    {
+      "id": "robotzero-learning-embodiment-agnostic-action-contac-735f793b",
+      "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+      "normalized_title": "robotzerolearningembodimentagnosticactioncontactworldmodelingfromhumanvideos",
+      "authors": [
+        "Jiayi Wu",
+        "Hadi Alzayer",
+        "Botao He",
+        "Zihao He",
+        "Cornelia Fermuller",
+        "Jia-Bin Huang",
+        "Furong Huang",
+        "Ruoshi Liu",
+        "Yiannis Aloimonos"
+      ],
+      "authors_source": "inferred-from-tex",
+      "year": 2026,
+      "category": "preprint",
+      "venue": ", 2026",
+      "identifiers": {
+        "arxiv": "2612.03019"
+      },
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.03019"
+        },
+        {
+          "label": "Project page",
+          "url": "https://jiayi-wu-leo.github.io/robotzero/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jiayi-wu-umd/RobotZero"
+        }
+      ],
+      "appearances": [
+        {
+          "category": "preprint",
+          "cv_label": "P33",
+          "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+          "authors_display": "Wu, Jiayi, Hadi Alzayer, Botao He, Zihao He, Cornelia Fermuller, Jia-Bin Huang, Furong Huang, Ruoshi Liu, and Yiannis Aloimonos",
+          "authors_inferred": [
+            "Jiayi Wu",
+            "Hadi Alzayer",
+            "Botao He",
+            "Zihao He",
+            "Cornelia Fermuller",
+            "Jia-Bin Huang",
+            "Furong Huang",
+            "Ruoshi Liu",
+            "Yiannis Aloimonos"
+          ],
+          "venue": ", 2026",
+          "year": 2026,
+          "first_or_last_author": false,
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.03019"
+            },
+            {
+              "label": "Project page",
+              "url": "https://jiayi-wu-leo.github.io/robotzero/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/jiayi-wu-umd/RobotZero"
+            }
+          ],
+          "source_file": "sections/publications-preprints.tex"
+        }
+      ],
+      "source_counts": {
+        "full_cv": 1,
+        "wordpress_bibtex": 0,
+        "my_ncbi": 0,
+        "orcid": 0
+      },
+      "flags": [
+        "missing-from-wordpress-bibtex",
+        "missing-from-my-ncbi",
+        "missing-from-orcid",
+        "authors-inferred-from-tex"
       ]
     },
     {

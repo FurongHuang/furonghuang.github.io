@@ -1,9 +1,8 @@
 {
-  "pdf_sha256": "dee507b252a96c9cc338efb925a218026360c2c2a0bcc5a303923bd7a4f06b1c",
-  "publications_sha256": "8d72ff262820609baed36bf16ea97aaca48dd5a60fd68a4b5722d1b9073388a4",
+  "pdf_sha256": "473e20bfac9e74c188301bfc7c79e48f46cf65d514303b857d2216d01360dead",
+  "publications_sha256": "f40df354e366cb52f1172a7a702f95b85ddcf811a990ec4b72f0397616e2b50e",
   "affected_ids": [
-    "emorouter-adaptive-modality-cascading-for-multimodal-fb5802ab",
-    "hold-onto-that-thought-assessing-kv-cache-compressio-3fc5203e"
+    "robotzero-learning-embodiment-agnostic-action-contac-735f793b"
   ],
-  "reviewed_from": "a23021e6619a58c9ae467c7623f41981a626f39d"
+  "reviewed_from": "37ff3a997ec258d0a0782aca20a28e1725efae3b"
 }
